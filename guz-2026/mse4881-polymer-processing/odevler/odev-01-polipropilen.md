@@ -1,8 +1,8 @@
 # Homework: Polypropylene (PP)
 
-MSE4881 Polymer Processing · [Name Surname] · [Student No] · Yıldız Technical University
+MSE4881 Polymer Processing · Yunus Yener · 2205C046 · Yıldız Technical University
 
-> Draft v2: v1 metni humanizer ile düzenlendi. Şekiller (Fig. 1, Fig. 2) ve tablo düzeni PDF'teki gibi kalacak, bu dosya sadece metni içeriyor.
+> PDF hali: `odev-01-polipropilen.pdf` (şekiller dahil).
 
 ## 1) Chemical structure of the polymer
 
