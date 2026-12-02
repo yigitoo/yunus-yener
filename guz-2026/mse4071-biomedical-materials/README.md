@@ -42,7 +42,7 @@
 
 ## Proje / Sunum
 
-- Grup sunumu: *Antibacterial and Antifouling Surfaces for Medical Devices*. Benim kısmım Bölüm 3 (Slayt 11–15): [konsept ve konuşma metni](odevler/sunum-polymers-nanotopography.md). Tarih bilinmiyor.
+- Grup sunumu: *Antibacterial and Antifouling Surfaces for Medical Devices*. Benim kısmım Bölüm 3 (Slayt 11–15): [konsept ve konuşma metni](odevler/sunum-polymers-nanotopography.md) · [akış ve geçişler](odevler/sunum-akis-ve-gecisler.md). Grup 5, "Week 3 after Midterm" (kesin tarih bilinmiyor).
 
 ## Sınav Hazırlık
 

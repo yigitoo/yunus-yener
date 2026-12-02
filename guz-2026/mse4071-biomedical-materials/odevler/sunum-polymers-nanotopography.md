@@ -3,7 +3,8 @@
 **Proje:** Antibacterial and Antifouling Surfaces for Medical Devices
 **Benim kısmım:** Slayt 11–15 · 5 dakika (~60 sn / slayt)
 **Önceki konuşmacı:** 2. kişi, Metallic Coatings (Ag, Cu)
-**Sonraki konuşmacı:** 4. kişi, Clinical Applications
+**Sonraki konuşmacı:** 4. kişi, Ece Güley Çelik (Clinical Applications)
+**Geçiş anlaşması:** [sunum-akis-ve-gecisler.md](sunum-akis-ve-gecisler.md)
 **Sunum tarihi:** bilinmiyor (öğrenince `TAKVIM.md`'ye eklenecek)
 
 ---
@@ -25,9 +26,9 @@ Cevap iki eksende ilerliyor, bölüm de bu iki eksene göre kurulu:
 
 **Görsel motif:** Her slaytta aynı küçük çubuk bakteri (*E. coli* gibi) yüzeye yaklaşıyor ve her slaytta başına başka bir şey geliyor: patlıyor, kayıp gidiyor, tutunamıyor, gerilip yırtılıyor. Slaytın köşesindeki küçük 2×2 matriste o slaytın kutusu yanıyor. Dinleyici hangi aşamada olduğunu hep görüyor; 15. slaytta matris tam ekran olup final tablosuna dönüşüyor.
 
-**Renk kodu (bütün grup kullanırsa daha iyi olur):**
-- Kırmızı → kill
-- Mavi → repel
+**Renk kodu (şablonun lacivert/turkuaz temasına uygun, bütün grup kullanırsa daha iyi olur):**
+- Mercan/turuncu → kill
+- Turkuaz → repel
 - Gri/metalik → 2. kişinin metal bölümü (geçişte göndermek için)
 
 ---
@@ -107,13 +108,15 @@ Cevap iki eksende ilerliyor, bölüm de bu iki eksene göre kurulu:
 ### Slayt 14 — Biomimetic and Mechanobactericidal Surfaces *(KILL × Physics)*
 
 **Ekranda (bölümün "wow" slaytı):**
-- Başlık: *Nature's Answer: Killing by Stretching*
+- Başlık: *Nature's Answer: Killing with Nanopillars*
 - Sol: **cicada** (ağustos böceği) kanadı SEM görüntüsü. Sağ: **dragonfly** (yusufçuk) kanadı SEM görüntüsü (makaleden alıp kaynak belirt)
-- Ortada 3 karelik animasyon: bakteri nanopillar'lara oturur → pillar'ların arasında membran **gerilir** → membran yırtılır (**rupture**) → lysis (hücre parçalanması)
+- Ortada 3 karelik animasyon ("most reported model" etiketiyle): bakteri nanopillar'lara oturur → pillar'ların arasında membran **gerilir** → membran yırtılır (**rupture**) → lysis (hücre parçalanması)
 - Küçük kutu: insan yapımı versiyonu **black silicon** (siyah silisyum) ve **TiO₂ nanopillar**
 - Alt bant: *"No chemicals, no release, no resistance mechanism"*
 
-**Anahtar fikir:** Bazı böcek kanatlarında, bakteriden çok daha küçük, sık dizilmiş **nanopillar** dizileri bulunur. Bakteri bu yüzeye oturduğunda membranı pillar'ların arasına sarkar ve gerilir. Gerilme kritik değeri aşınca membran yırtılır. Mekanizma **tamamen mekaniktir.**
+**Anahtar fikir:** Bazı böcek kanatlarında, bakteriden çok daha küçük, sık dizilmiş **nanopillar** dizileri bulunur. En yaygın açıklanan model şu: bakteri bu yüzeye oturduğunda membranı pillar'ların arasına sarkar ve gerilir, gerilme kritik değeri aşınca membran yırtılır.
+
+⚠ **Bu model her yüzey için geçerli değil.** TiO₂ nanopillar'larda hücre zarfı deforme olup pillar zarfa batıyor, ama lysis olmuyor; hücre ölümünde **oxidative stress** (ROS) rol oynuyor (Jenkins et al., 2020, *Nature Communications*). Yani mekanizma yüzeyin geometrisine ve malzemesine göre değişiyor. Sunumda "tek mekanizma" gibi anlatma.
 
 - Cicada kanadı (*Psaltoda claripennis*): Gram-negatif *P. aeruginosa*'yı dakikalar içinde öldürdüğü gösterildi (Ivanova et al., 2012). Pillar boyutu yaklaşık: ~200 nm yükseklik, ~60 nm uç çapı, ~170 nm aralık.
 - Dragonfly kanadı ve onu taklit eden **black silicon**: hem Gram-negatif hem Gram-pozitif bakteriyi öldürdü; buna **endospore** da dahil (Ivanova et al., 2013).
@@ -122,7 +125,7 @@ Cevap iki eksende ilerliyor, bölüm de bu iki eksene göre kurulu:
 - Zayıf nokta: Nanopillar'lar aşınma ve sterilizasyonda kırılabilir. Ölü hücre ve protein birikince pillar'lar gömülür. → 4. kişiye köprü.
 
 **Konuşma metni:**
-> "Nature already solved this. Look at the wing of a cicada under the electron microscope: it's covered with nanopillars about two hundred nanometres tall, much smaller than a bacterium. In 2012 Ivanova and co-workers showed that these wings kill *Pseudomonas aeruginosa* within minutes, using no chemistry at all. The bacterium sits on the pillars, its membrane sags into the gaps and stretches, and when the strain is too high it ruptures. Dragonfly wings, and black silicon that mimics them, have sharper and denser pillars and kill even Gram-positive bacteria and spores. This is called a *mechanobactericidal* surface. Its biggest advantage is that bacteria have no easy way to evolve resistance against being physically torn apart. Its biggest problem is durability: nanopillars can break or get buried under debris."
+> "Nature has already found an answer. Look at the wing of a cicada under the electron microscope: it's covered with nanopillars about two hundred nanometres tall, much smaller than a bacterium. In 2012 Ivanova and co-workers showed that these wings kill *Pseudomonas aeruginosa* within minutes, using no chemistry at all. In the most widely reported model, the bacterium sits on the pillars, its membrane sags into the gaps and stretches until it ruptures. But the mechanism depends on the surface: on titanium dioxide nanopillars, for example, the cell envelope is deformed and penetrated, and oxidative stress does part of the killing. Dragonfly wings, and black silicon that mimics them, have sharper and denser pillars and kill even Gram-positive bacteria and spores. This is called a *mechanobactericidal* surface. Its biggest advantage is that there is no single molecular target, so bacteria have no easy way to evolve resistance. Its biggest problem is durability: nanopillars can break or get buried under debris."
 
 ---
 
@@ -179,6 +182,7 @@ Künye bilgilerini kullanmadan önce makalenin kendisinden doğrula. Aşağıdak
 5. **Ivanova et al. (2012)**, *Small*. Cicada kanadı, Slayt 14.
 6. **Ivanova et al. (2013)**, *Nature Communications*. Dragonfly kanadı ve black silicon, Slayt 14.
 7. **Linklater et al. (2021)**, *Nature Reviews Microbiology*. Mechanobactericidal mekanizma review'u, Slayt 14–15.
+8. **Jenkins et al. (2020)**, *Nature Communications*. TiO₂ nanopillar'larda mekanizma: penetration ve oxidative stress, Slayt 14.
 
 Ders içi bağlantı: Ali Can Zaman'ın notundaki chitosan ve PEG/hydrogel kısmı ([not](../notlar/ali-can-zaman-03-polymeric-biomaterials.md)) ile silicone kateterdeki *nonspecific protein adsorption* sorunu. Silicone'un bu sorunu, Slayt 12'nin neden gerekli olduğunu gösteren güzel bir örnek.
 
@@ -191,6 +195,7 @@ Ders içi bağlantı: Ali Can Zaman'ın notundaki chitosan ve PEG/hydrogel kısm
 | *Why is zwitterionic better than PEG?* | Hydration iyonik solvation ile daha güçlüdür ve oksidatif bozunmaya karşı daha kararlıdır. |
 | *Do nanopillars also kill human cells?* | Memeli hücreleri çok daha büyük ve daha esnektir, ayrıca hücre iskeletleri vardır. Çoğu çalışmada osteoblast gibi hücreler bu yüzeylere tutunup çoğalabiliyor. Yine de konu hâlâ araştırılıyor. |
 | *Why are Gram-positive bacteria more resistant to nanopillars?* | Peptidoglycan duvarları kalın ve rijit olduğu için membran daha az gerilir. Daha sivri ve sık pillar gerekir. |
+| *Is the killing mechanism always membrane rupture?* | Hayır. En çok raporlanan model gerilme ve yırtılma, ama TiO₂ nanopillar'larda lysis olmadan zarf deformasyonu ve penetrasyon ile oxidative stress gösterildi (Jenkins et al., 2020). Mekanizma yüzeye bağlı. |
 | *Can bacteria become resistant to mechanobactericidal surfaces?* | Moleküler bir hedef olmadığı için klasik direnç mekanizması beklenmez. Ancak biyofilm matrisi veya yüzeyin kirlenmesi etkiyi düşürebilir. |
 
 ## 7. Çalışma Planı
@@ -208,4 +213,4 @@ Ders içi bağlantı: Ali Can Zaman'ın notundaki chitosan ve PEG/hydrogel kısm
 - **Antibacterial** ve **antifouling** arasındaki fark (kill ve repel)
 - PEG ve zwitterionic polimerlerin hydration mekanizması; PEG'in oksidatif bozunması
 - Yüzey özellik boyutunun bakteri boyutuna oranının tutunmaya etkisi
-- Mechanobactericidal yüzeylerin çalışma prensibi (cicada/dragonfly ve membran gerilmesi)
+- Mechanobactericidal yüzeylerin çalışma prensibi (cicada/dragonfly, membran gerilmesi modeli; TiO₂'de oxidative stress)
