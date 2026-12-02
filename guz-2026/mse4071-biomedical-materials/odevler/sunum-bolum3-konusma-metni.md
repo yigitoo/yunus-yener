@@ -1,9 +1,9 @@
 ---
 title: "Bölüm 3 — Konuşma Metni (Türkçe)"
-subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slayt 11–15 · Yunus Yener"
+subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slayt 11–16 · Yunus Yener"
 ---
 
-**Toplam süre:** 5 dakika (her slayt yaklaşık 1 dakika)
+**Toplam süre:** 5 dakika, 6 slayt (slayt başına 35–55 sn)
 **Benden önce:** Bengü (metal kaplamalar) · **Benden sonra:** Ece (klinik uygulamalar)
 
 > Bu metin anlamak ve prova etmek için Türkçe. İngilizce sunumda aynı akışı kullanacağız.
@@ -73,27 +73,36 @@ Bu yüzeyleri litografi, plazma aşındırma, anodizasyon ve hidrotermal yöntem
 
 ---
 
-## Slayt 14 · Doğadan İlham: Mekanik Öldürme · ~60 sn
+## Slayt 14 · Doğadan İlham: Böcek Kanatları · ~35 sn
 
 Yapılar bakteriden çok küçük olduğunda doğa bize ilginç bir cevap veriyor.
-**Ağustos böceği kanadını** elektron mikroskobunda incelediğinizde yüzeyin yaklaşık **200 nanometre** yüksekliğinde iğnelerle kaplı olduğunu görürsünüz. 2012'de Ivanova ve ekibi bu kanatların *Pseudomonas aeruginosa* bakterisini **dakikalar içinde** öldürdüğünü gösterdi. Ortada hiçbir kimyasal yok.
-
-En çok kabul gören açıklama üç adım:
-**bir,** bakteri iğnelerin üzerine oturur;
-**iki,** zarı iğnelerin arasına sarkar ve gerilir;
-**üç,** gerilme çok artınca zar yırtılır.
-Ama mekanizma her yüzeyde aynı değil. Örneğin TiO₂ iğnelerde zarın delinmesi ve **oksidatif stres** de rol oynuyor.
-
-**Yusufçuk kanadındaki** iğneler daha sivri ve daha sık. Bu yüzden zarı daha kalın olan Gram-pozitif bakterileri de öldürebiliyor. Bunun insan yapımı versiyonları da var: **black silicon** ve **TiO₂ nanopillar.**
-
-Bu yaklaşımın en büyük avantajı: kimyasal yok, salınım yok ve bakterinin buna karşı **direnç geliştirmesi çok zor.**
-En büyük sorunu ise dayanıklılık: bu nano iğneler **aşınabiliyor** ve sterilizasyon sırasında bozulabiliyor.
+**Ağustos böceği kanadını** elektron mikroskobunda incelediğinizde yüzeyin yaklaşık **200 nanometre** yüksekliğinde iğnelerle kaplı olduğunu görürsünüz. Bu iğneler bakteriden çok daha küçük.
+2012'de Ivanova ve ekibi bu kanatların *Pseudomonas aeruginosa* bakterisini **dakikalar içinde** öldürdüğünü gösterdi.
+**Yusufçuk kanadındaki** iğneler daha sivri ve daha sık; zarı daha kalın olan Gram-pozitif bakterileri de öldürebiliyor. Bugün bu yüzeylerin insan yapımı kopyaları da var: **black silicon** ve **TiO₂ nanopillar.**
+Buradaki en önemli nokta: **kimyasal yok, salınım yok. Bakteriyi yüzeyin şekli öldürüyor.**
+Peki nasıl?
 
 ▶ **Slayt 15**
 
 ---
 
-## Slayt 15 · Stratejilerin Karşılaştırması · ~55 sn
+## Slayt 15 · Nasıl Öldürüyor? · ~45 sn
+
+En çok kabul gören açıklama üç adımdan oluşuyor:
+**Bir:** bakteri iğnelerin üzerine oturur.
+**İki:** zarı iğnelerin arasına sarkar ve gerilir.
+**Üç:** gerilme çok artınca zar yırtılır ve hücre ölür.
+
+Ama mekanizma her yüzeyde aynı değil. Örneğin TiO₂ iğnelerde zarın delinmesi ve **oksidatif stres** de rol oynuyor.
+
+Bu yaklaşımın en büyük avantajı: hedef tek bir molekül değil, bu yüzden bakterinin buna karşı **direnç geliştirmesi çok zor.**
+En büyük sorunu ise dayanıklılık: bu nano iğneler **aşınabiliyor** ve sterilizasyon sırasında bozulabiliyor.
+
+▶ **Slayt 16**
+
+---
+
+## Slayt 16 · Stratejilerin Karşılaştırması · ~50 sn
 
 Şimdi gördüğümüz her şeyi yan yana koyalım.
 - **Katyonik polimerler** temasla öldürüyor ama ölü hücrelerle örtülüyor.
@@ -112,7 +121,8 @@ Ama buraya kadar gösterdiğim her şey **laboratuvarda** ölçüldü. Peki bu y
 
 - Her slaytta **kalın** yazılı cümleleri mutlaka söyle; diğerlerini kendi cümlelerinle anlatabilirsin.
 - Süre tutarak bir kez sesli oku. 5 dakikayı geçersen ilk kısaltılacak yerler: Slayt 13'teki üretim yöntemleri ve Slayt 14'teki yusufçuk kısmı.
-- Slayt 14'te ekrandaki **1-2-3 çizimini** eliyle göstererek anlat; dinleyici en çok bunu hatırlar.
+- Slayt 14 hızlı geçer (~35 sn); asıl açıklama Slayt 15'te.
+- Slayt 15'te ekrandaki **1-2-3 çizimini** eliyle göstererek anlat; dinleyici en çok bunu hatırlar.
 
 ## Olası sorular
 
