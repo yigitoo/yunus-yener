@@ -22,7 +22,7 @@ Benim kısmımda şu soruyu soruyoruz: **Bir şey salmadan bakteriyle savaşabil
 
 ---
 
-## Slayt 11 · Antibakteriyel Polimerler · ~55 sn
+## Slayt 11 · Antibakteriyel Polimerler · ~50 sn
 
 İlk yöntem, bakteriyi **temasla öldüren** polimerler.
 Bakterinin dış zarı **negatif** yüklüdür. Yüzeye **pozitif** yüklü bir polimer bağlarsak bakteri elektrostatik olarak yüzeye çekilir. Polimer zinciri bakteri zarına girer, zarı bozar ve hücrenin içi dışarı sızar. Bakteri ölür.
@@ -39,7 +39,7 @@ O zaman başka bir fikir: bakteriyi öldürmek yerine **hiç yapıştırmasak** 
 
 ---
 
-## Slayt 12 · Yapışmayı Önleyen Polimerler · ~55 sn
+## Slayt 12 · Yapışmayı Önleyen Polimerler · ~50 sn
 
 Emre'nin anlattığı gibi, bakteri yüzeye doğrudan yapışmaz. Önce yüzeyi **proteinler** kaplar, bakteri bu protein tabakasına tutunur.
 O hâlde proteinin yüzeye yapışmasını engellersek **bakterinin tutunacak yeri kalmaz.**
@@ -57,7 +57,7 @@ Buraya kadar kimya kullandık. Şimdi soru şu: **kimyaya hiç dokunmadan, sadec
 
 ---
 
-## Slayt 13 · Yüzey Nanotopografisi · ~55 sn
+## Slayt 13 · Yüzey Nanotopografisi · ~50 sn
 
 Evet, yapabiliriz. Burada belirleyici olan şey, yüzeydeki yapıların **bakteriye göre boyutu.** Bir bakteri yaklaşık bir ila iki mikrometre.
 
