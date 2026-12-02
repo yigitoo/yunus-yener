@@ -1,4 +1,4 @@
-# Homework: Polypropylene (PP)
+# Polypropylene (PP)
 
 MSE4881 Polymer Processing · Yunus Yener · 2205C046 · Yıldız Technical University
 
