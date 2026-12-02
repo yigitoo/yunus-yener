@@ -31,7 +31,7 @@ PP is a synthetic, organic, linear, semi-crystalline thermoplastic. With PE, PVC
 
 ## 3) Processing techniques and additives
 
-PP has a low melt viscosity and stays thermally stable in the melt, so it is easy to process. Processing temperatures are about 200-260 °C. The main techniques are:
+PP has a low melt viscosity and, with a suitable antioxidant package, tolerates processing temperatures of about 200-260 °C, so it is easy to process. The main techniques are:
 
 - Injection moulding: the most widely used method, for housings, caps, crates, furniture and automotive parts.
 - Extrusion: pipes, sheets, and cast or biaxially oriented (BOPP) packaging films.
