@@ -1,6 +1,7 @@
 # Polypropylene (PP)
 
-MSE4881 Polymer Processing · Yunus Yener · 2205C046 · Yıldız Technical University
+**Yunus Yener**, Student No: 2205C046  
+MSE4881 Polymer Processing, Yıldız Technical University
 
 > PDF hali: `odev-01-polipropilen.pdf` (şekiller dahil).
 
@@ -22,11 +23,11 @@ PP is a synthetic, organic, linear and semi-crystalline **thermoplastic**. Toget
 
 | Property group | Typical value / behaviour (isotactic homopolymer)* |
 |---|---|
-| Physical | Density ≈ 0.90-0.91 g/cm³, the lowest of the commodity plastics · crystallinity ≈ 40-60 % · water absorption < 0.01 % |
-| Mechanical | Tensile strength ≈ 30-40 MPa · elastic modulus ≈ 1.1-1.6 GPa · elongation at break > 100 % · good fatigue resistance (used for living hinges) · low notched impact strength, worst below 0 °C |
-| Thermal | Tm ≈ 160-165 °C · Tg ≈ -10 to 0 °C · heat deflection temperature ≈ 100 °C (0.45 MPa) · continuous use up to ≈ 100 °C · burns unless flame retardants are added |
+| Physical | Density ≈ 0.90-0.91 g/cm³ (the lowest of the commodity plastics); crystallinity ≈ 40-60 %; water absorption < 0.01 % |
+| Mechanical | Tensile strength ≈ 30-40 MPa; elastic modulus ≈ 1.1-1.6 GPa; elongation at break > 100 %; good fatigue resistance (used for living hinges); low notched impact strength, worst below 0 °C |
+| Thermal | Tm ≈ 160-165 °C; Tg ≈ -10 to 0 °C; heat deflection temperature ≈ 100 °C (0.45 MPa); continuous use up to ≈ 100 °C; burns unless flame retardants are added |
 | Optical | Translucent to opaque, because the crystals scatter light. Clarifying (nucleating) agents and random copolymers make it clearer. |
-| Chemical | Resists water, acids, bases and many solvents very well · degrades under UV light and oxidation unless stabilized |
+| Chemical | Very good resistance to water, acids, bases and many solvents; degrades under UV light and oxidation unless stabilized |
 | Electrical | Very good electrical insulator |
 
 *Typical literature ranges. Exact values depend on the grade and should be taken from the producer's datasheet.
