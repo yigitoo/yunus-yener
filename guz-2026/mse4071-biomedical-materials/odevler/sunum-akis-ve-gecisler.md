@@ -1,14 +1,15 @@
 # Grup Sunumu — Akış ve Geçiş Taslağı
 
 **Konu:** Antibacterial and Antifouling Surfaces for Medical Devices
-**Grup 5:** Emre Öner · Yunus Yener · Bengü Seydioğlu · Ece Güley Çelik (listeye sonradan eklendi)
+**Grup 5:** 1. Emre Öner · 2. Bengü Seydioğlu · 3. Yunus Yener · 4. Ece Güley Çelik (listeye sonradan eklendi)
+**Türkçe slayt taslağı:** [sunum-turkce-taslak.md](sunum-turkce-taslak.md)
 **Zaman:** Hoca listesinde "Week 3 after Midterm". Kesin tarih bilinmiyor, teyit edilecek.
 **Şablon:** Lacivert arka plan, turkuaz/yeşil vurgu, Montserrat başlık
 
 | Bölüm | Kişi | Slayt | Konu |
 |---|---|---|---|
-| 1 | bilinmiyor | 1–5 | Background, Problem, History |
-| 2 | bilinmiyor | 6–10 | Metallic Coatings |
+| 1 | Emre Öner | 1–5 | Background, Problem, History |
+| 2 | Bengü Seydioğlu | 6–10 | Metallic Coatings |
 | 3 | **Yunus** | 11–15 | Polymers and Surface Nanotopography |
 | 4 | **Ece Güley Çelik** | 16–20 | Clinical Applications, Challenges, Future |
 
@@ -46,7 +47,7 @@
 
 ---
 
-## 3. 2. Kişiden Ricalar (Metallic Coatings → bana devir)
+## 3. Bengü'den Ricalar (2. kişi, Metallic Coatings → bana devir)
 
 ### Mutlaka bahsetmesi gerekenler
 
