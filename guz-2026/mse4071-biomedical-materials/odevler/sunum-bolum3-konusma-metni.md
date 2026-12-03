@@ -4,17 +4,15 @@ subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slayt 1
 ---
 
 **Toplam süre:** 5 dakika, 6 slayt (slayt başına 35–55 sn)
-**Benden önce:** Bengü (metal kaplamalar) · **Benden sonra:** Ece (klinik uygulamalar)
 
 > Bu metin anlamak ve prova etmek için Türkçe. İngilizce sunumda aynı akışı kullanacağız.
 > **Kalın** yerler vurgulanacak cümleler. ▶ işareti slayt değiştirme anı.
 
 ---
 
-## Açılış (Bengü'den devralırken) · ~10 sn
+## Açılış · ~10 sn
 
-Teşekkürler Bengü.
-Bengü bize metal kaplamaların **iyon salarak** bakteriyi öldürdüğünü gösterdi. Ama salınan iyon zamanla tükeniyor ve yüksek dozda bizim hücrelerimize de zarar verebiliyor.
+Gümüş ve bakır gibi birçok antibakteriyel kaplama, bakteriyi **iyon salarak** öldürür. Ama salınan iyon zamanla tükeniyor ve yüksek dozda bizim hücrelerimize de zarar verebiliyor.
 Benim kısmımda şu soruyu soruyoruz: **Bir şey salmadan bakteriyle savaşabilir miyiz?**
 Önce polimerlere, sonra yüzeyin şekline bakacağız.
 
@@ -41,7 +39,7 @@ O zaman başka bir fikir: bakteriyi öldürmek yerine **hiç yapıştırmasak** 
 
 ## Slayt 12 · Yapışmayı Önleyen Polimerler · ~50 sn
 
-Emre'nin anlattığı gibi, bakteri yüzeye doğrudan yapışmaz. Önce yüzeyi **proteinler** kaplar, bakteri bu protein tabakasına tutunur.
+Bir cihaz vücuda girdiğinde bakteri yüzeye doğrudan yapışmaz. Önce yüzeyi **proteinler** kaplar, bakteri bu protein tabakasına tutunur.
 O hâlde proteinin yüzeye yapışmasını engellersek **bakterinin tutunacak yeri kalmaz.**
 
 Bunu **suyla** yapıyoruz.
@@ -62,12 +60,12 @@ Buraya kadar kimya kullandık. Şimdi soru şu: **kimyaya hiç dokunmadan, sadec
 Evet, yapabiliriz. Burada belirleyici olan şey, yüzeydeki yapıların **bakteriye göre boyutu.** Bir bakteri yaklaşık bir ila iki mikrometre.
 
 Üç durumu karşılaştıralım:
-- Yüzeydeki pürüzler bakteriden **büyükse**, çukurlar bakteriye **saklanacak yer** olur ve tutunma **artar.** Emre'nin dediği gibi, pürüzlü yüzeylerin daha kolay enfekte olmasının sebebi bu.
+- Yüzeydeki pürüzler bakteriden **büyükse**, çukurlar bakteriye **saklanacak yer** olur ve tutunma **artar.** Pürüzlü yüzeylerin daha kolay enfekte olmasının sebebi bu.
 - Yapılar **bakteri boyutundaysa**, bakteri sadece tepelere değebilir. Temas noktası azalır, tutunma da **azalır.**
 - Yapılar bakteriden **çok daha küçükse** ne olur? Onu bir sonraki slaytta göreceğiz.
 
 Bir de **superhydrophobic** yüzeyler var: pürüzlerin arasında hava kalır, tıpkı lotus yaprağı gibi. Bakteri neredeyse havaya oturmuş olur.
-Bu yüzeyleri litografi, plazma aşındırma, anodizasyon ve hidrotermal yöntemlerle üretebiliyoruz. Örneğin anodizasyonla titanyum üzerinde **TiO₂ nanotüpler** oluşturuluyor; Ece implantlar kısmında buna değinecek.
+Bu yüzeyleri litografi, plazma aşındırma, anodizasyon ve hidrotermal yöntemlerle üretebiliyoruz. Örneğin anodizasyonla titanyum üzerinde **TiO₂ nanotüpler** oluşturuluyor; bu yüzeyler implantlarda kullanılıyor.
 
 ▶ **Slayt 14**
 
@@ -113,8 +111,8 @@ En büyük sorunu ise dayanıklılık: bu nano iğneler **aşınabiliyor** ve st
 
 Yani **tek bir kazanan yok.** Literatürdeki eğilim bunları birleştirmek: **önce bakteriyi iten, yine de yapışanı öldüren** yüzeyler.
 
-**Geçiş (Ece'ye):**
-Ama buraya kadar gösterdiğim her şey **laboratuvarda** ölçüldü. Peki bu yüzeyler bir hastanın vücudunda, bir **kateterde** ya da bir **kalça implantında** ne kadar dayanıyor? Bunu bize Ece anlatacak.
+**Kapanış:**
+Ama buraya kadar gösterdiğim her şey **laboratuvarda** ölçüldü. Peki bu yüzeyler bir hastanın vücudunda, bir **kateterde** ya da bir **kalça implantında** ne kadar dayanıyor? Sıradaki soru bu.
 
 ---
 

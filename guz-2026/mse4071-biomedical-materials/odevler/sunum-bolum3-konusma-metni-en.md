@@ -4,17 +4,15 @@ subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slides 
 ---
 
 **Total time:** 5 minutes, 6 slides
-**Before me:** Bengü (metallic coatings) · **After me:** Ece (clinical applications)
 
 > **Bold** = key sentences, say them as written. ▶ = change slide.
 > Türkçe karşılığı için: `sunum-bolum3-konusma-metni.docx`
 
 ---
 
-## Opening (taking over from Bengü) · ~10 s
+## Opening · ~10 s
 
-Thank you, Bengü.
-Bengü showed us that metal coatings kill bacteria by **releasing ions**. But these ions run out over time, and at high doses they can also harm our own cells.
+Many antibacterial coatings, such as silver or copper, kill bacteria by **releasing ions**. But these ions run out over time, and at high doses they can also harm our own cells.
 So in my part, the question is: **can we fight bacteria without releasing anything?**
 First we will look at polymers, and then at the shape of the surface.
 
@@ -41,7 +39,7 @@ So, a different idea: what if we **don't let bacteria attach at all**?
 
 ## Slide 12 · Antifouling Polymers · ~50 s
 
-As Emre explained, bacteria first attach to a layer of **proteins** on the surface.
+When a device enters the body, its surface is quickly covered by a layer of **proteins**, and bacteria attach to this layer.
 So if proteins cannot attach, **bacteria have nothing to hold on to.**
 
 We do this with **water**.
@@ -66,7 +64,7 @@ Yes. The key is the **size of the features compared to the bacterium**, which is
 - And if they are **much smaller**? That is the next slide.
 
 **Superhydrophobic** surfaces also trap air between the features, like a lotus leaf.
-These surfaces are made by lithography, etching or anodization. Anodization creates **TiO₂ nanotubes** on titanium, which Ece will mention for implants.
+These surfaces are made by lithography, etching or anodization. Anodization creates **TiO₂ nanotubes** on titanium, which are used on implants.
 
 ▶ **Slide 14**
 
@@ -112,8 +110,8 @@ Now let's put everything side by side.
 
 So **there is no single winner.** The trend is to combine them: surfaces that **first repel bacteria, then kill the ones that still attach.**
 
-**Transition to Ece:**
-But all of this was measured **in the lab**. How do these surfaces work inside a patient, on a **catheter** or a **hip implant**? Ece will tell us.
+**Closing:**
+But all of this was measured **in the lab**. How do these surfaces work inside a patient, on a **catheter** or a **hip implant**? That is the next question.
 
 ---
 
