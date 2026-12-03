@@ -42,7 +42,7 @@
 
 ## Proje / Sunum
 
-- Grup sunumu: *Antibacterial and Antifouling Surfaces for Medical Devices*. Benim kısmım Bölüm 3 (Slayt 11–16, 6 slayt): [konsept ve konuşma metni](odevler/sunum-polymers-nanotopography.md) · [akış ve geçişler](odevler/sunum-akis-ve-gecisler.md) · [Türkçe taslak](odevler/sunum-turkce-taslak.md) · [slaytlar (TR)](odevler/sunum-bolum3-tr.pptx) · [konuşma metni](odevler/sunum-bolum3-konusma-metni.md) · [slides (EN)](odevler/sunum-bolum3-en.pptx) · [speaker script (EN)](odevler/sunum-bolum3-konusma-metni-en.md) · [rapor (EN)](odevler/rapor-bolum3-en.md). Grup 5, "Week 3 after Midterm" (kesin tarih bilinmiyor).
+- Grup sunumu: *Antibacterial and Antifouling Surfaces for Medical Devices*. Benim kısmım Bölüm 3 (Slayt 11–16, 6 slayt): [konsept ve konuşma metni](odevler/sunum-polymers-nanotopography.md) · [akış ve geçişler](odevler/sunum-akis-ve-gecisler.md) · [Türkçe taslak](odevler/sunum-turkce-taslak.md) · [slaytlar (TR)](odevler/sunum-bolum3-tr.pptx) · [konuşma metni](odevler/sunum-bolum3-konusma-metni.md) · [slides (EN)](odevler/sunum-bolum3-en.pptx) · [speaker script (EN)](odevler/sunum-bolum3-konusma-metni-en.md) · [rapor (EN)](odevler/rapor-bolum3-en.md) · [grup raporu (EN)](odevler/rapor-grup-en.md). Grup 5, "Week 3 after Midterm" (kesin tarih bilinmiyor).
 
 ## Sınav Hazırlık
 
