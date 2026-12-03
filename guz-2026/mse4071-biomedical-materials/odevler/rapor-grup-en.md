@@ -113,7 +113,9 @@ Overall, a **release-controlled silver coating** is the most prudent first choic
 
 # 5. Polymers and Surface Nanotopography
 
-This section addresses whether bacteria can be controlled **without releasing anything** from the surface.
+This section addresses whether bacteria can be controlled **without releasing anything** from the surface (Hasan et al., 2013).
+
+In both polymer strategies below, the polymer chains are fixed to the device surface rather than mixed into it. This is done either by attaching pre-made chains to the surface (*grafting-to*) or by growing the chains directly from initiators on the surface (*grafting-from*), often using an anchor layer such as a silane or polydopamine. Grafting-from gives denser brushes, which is important for antifouling performance.
 
 ## 5.1 Contact-killing (antibacterial) polymers
 
@@ -176,7 +178,7 @@ Central venous catheters (CVCs) are widely used but can cause catheter-related b
 - **Chlorhexidine + silver sulfadiazine (CSS)**: a surface coating with broad-spectrum antimicrobial activity.
 - **Minocycline + rifampin (MR)**: antibiotic-impregnated catheters that reduce early colonisation.
 
-Both are release-based strategies, which connects them to the principles discussed in Section 4.
+Both are release-based strategies, which connects them to the principles discussed in Section 4 (Kadirvelu et al., 2024).
 
 ## 6.2 Orthopaedic and dental implants
 
