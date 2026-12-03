@@ -26,7 +26,7 @@ Deneyler Cuma günleri. Her deneyin hocası/asistanı ayrı; kapakta "Supervisor
 | 06.11.2026 | Exp 4 | The Sol-Gel Technique | Assoc.Prof.Dr. Suna AVCIOĞLU / Res.Asst. Serra ERSOY | KMC-310 | ✅ [bilgisayar](exp4-sol-gel-yunus-yener.pdf) |
 | 13.11.2026 | Exp 1 | Precipitation Hardening | Assoc.Prof.Dr. Yaman ERARSLAN / Res.Asst. Aybike Lara PEKER | KMC-109 | 🟡 [taslak](exp1/exp1-precipitation-hardening-yunus-yener.pdf) · [Excel](exp1/exp1-brinell-data.xlsx) |
 | 20.11.2026 | — | Vize haftası (deney yok) | | | |
-| 27.11.2026 | Exp 2 | Ceramic Production via Casting Slurry into Plaster Mold | Prof.Dr. Nilgün KUŞKONMAZ / Res.Asst. Mustafa BORUCU | KMD-302B | ⏳ |
+| 27.11.2026 | Exp 2 | Ceramic Production via Casting Slurry into Plaster Mold | Prof.Dr. Nilgün KUŞKONMAZ / Res.Asst. Mustafa BORUCU | KMD-302B | 🟡 [taslak](exp2/exp2-ceramic-slurry-yunus-yener.pdf) · [Excel](exp2/exp2-slurry-data.xlsx) · [quiz](exp2/exp2-prelab-quiz.png) |
 | 04.12.2026 | Exp 10 | Waste Metal Recycling and Casting | Assist.Prof.Dr. Serhat ACAR / Res.Asst. Oğuler SAZCI | KMC-107 | ⏳ |
 | 11.12.2026 | Exp 5 | Glass Production | Prof.Dr. Miray ÇELİKBİLEK ERSUNDU / Res.Asst. Utku EKİM | KMC-106 | ⏳ |
 | 18.12.2026 | Exp 9 | Pyrometallurgy | Assoc.Prof.Dr. Yahya BAYRAK / Res.Asst. Berk ÇOBAN | KMC-204 | ⏳ |
