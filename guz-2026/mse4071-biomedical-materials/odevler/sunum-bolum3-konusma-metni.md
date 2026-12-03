@@ -1,6 +1,6 @@
 ---
 title: "Bölüm 3 — Konuşma Metni (Türkçe)"
-subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slayt 11–16 · Yunus Yener"
+subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slayt 13–18 · Yunus Yener"
 ---
 
 **Toplam süre:** 5 dakika, 6 slayt (slayt başına 35–55 sn)
@@ -16,11 +16,11 @@ Gümüş ve bakır gibi birçok antibakteriyel kaplama, bakteriyi **iyon salarak
 Benim kısmımda şu soruyu soruyoruz: **Bir şey salmadan bakteriyle savaşabilir miyiz?**
 Önce polimerlere, sonra yüzeyin şekline bakacağız.
 
-▶ **Slayt 11**
+▶ **Slayt 13**
 
 ---
 
-## Slayt 11 · Antibakteriyel Polimerler · ~50 sn
+## Slayt 13 · Antibakteriyel Polimerler · ~50 sn
 
 İlk yöntem, bakteriyi **temasla öldüren** polimerler.
 Bakterinin dış zarı **negatif** yüklüdür. Yüzeye **pozitif** yüklü bir polimer bağlarsak bakteri elektrostatik olarak yüzeye çekilir. Polimer zinciri bakteri zarına girer, zarı bozar ve hücrenin içi dışarı sızar. Bakteri ölür.
@@ -33,11 +33,11 @@ Buna **contact-killing**, yani temasla öldürme diyoruz. Burada hiçbir şey sa
 Bu yöntemin bir sorunu var: **ölen bakteriler yüzeyde kalıyor** ve zamanla aktif yüzeyi örtüyor.
 O zaman başka bir fikir: bakteriyi öldürmek yerine **hiç yapıştırmasak** nasıl olur?
 
-▶ **Slayt 12**
+▶ **Slayt 14**
 
 ---
 
-## Slayt 12 · Yapışmayı Önleyen Polimerler · ~50 sn
+## Slayt 14 · Yapışmayı Önleyen Polimerler · ~50 sn
 
 Bir cihaz vücuda girdiğinde bakteri yüzeye doğrudan yapışmaz. Önce yüzeyi **proteinler** kaplar, bakteri bu protein tabakasına tutunur.
 O hâlde proteinin yüzeye yapışmasını engellersek **bakterinin tutunacak yeri kalmaz.**
@@ -51,11 +51,11 @@ PEG bu alanda altın standart. Ama vücutta zamanla **oksitlenip bozunuyor.**
 Bu yaklaşımın sınırı şu: bakteriyi **öldürmüyor**, sadece uzak tutuyor.
 Buraya kadar kimya kullandık. Şimdi soru şu: **kimyaya hiç dokunmadan, sadece yüzeyin şeklini değiştirerek** aynı şeyi yapabilir miyiz?
 
-▶ **Slayt 13**
+▶ **Slayt 15**
 
 ---
 
-## Slayt 13 · Yüzey Nanotopografisi · ~50 sn
+## Slayt 15 · Yüzey Nanotopografisi · ~50 sn
 
 Evet, yapabiliriz. Burada belirleyici olan şey, yüzeydeki yapıların **bakteriye göre boyutu.** Bir bakteri yaklaşık bir ila iki mikrometre.
 
@@ -67,11 +67,11 @@ Evet, yapabiliriz. Burada belirleyici olan şey, yüzeydeki yapıların **bakter
 Bir de **superhydrophobic** yüzeyler var: pürüzlerin arasında hava kalır, tıpkı lotus yaprağı gibi. Bakteri neredeyse havaya oturmuş olur.
 Bu yüzeyleri litografi, plazma aşındırma, anodizasyon ve hidrotermal yöntemlerle üretebiliyoruz. Örneğin anodizasyonla titanyum üzerinde **TiO₂ nanotüpler** oluşturuluyor; bu yüzeyler implantlarda kullanılıyor.
 
-▶ **Slayt 14**
+▶ **Slayt 16**
 
 ---
 
-## Slayt 14 · Doğadan İlham: Böcek Kanatları · ~35 sn
+## Slayt 16 · Doğadan İlham: Böcek Kanatları · ~35 sn
 
 Yapılar bakteriden çok küçük olduğunda doğa bize ilginç bir cevap veriyor.
 **Ağustos böceği kanadını** elektron mikroskobunda incelediğinizde yüzeyin yaklaşık **200 nanometre** yüksekliğinde iğnelerle kaplı olduğunu görürsünüz. Bu iğneler bakteriden çok daha küçük.
@@ -81,11 +81,11 @@ Yapılar bakteriden çok küçük olduğunda doğa bize ilginç bir cevap veriyo
 Buradaki en önemli nokta: **kimyasal yok, salınım yok. Bakteriyi yüzeyin şekli öldürüyor.**
 Peki nasıl?
 
-▶ **Slayt 15**
+▶ **Slayt 17**
 
 ---
 
-## Slayt 15 · Nasıl Öldürüyor? · ~45 sn
+## Slayt 17 · Nasıl Öldürüyor? · ~45 sn
 
 En çok kabul gören açıklama üç adımdan oluşuyor:
 **Bir:** bakteri iğnelerin üzerine oturur.
@@ -97,11 +97,11 @@ Ama mekanizma her yüzeyde aynı değil. Örneğin TiO₂ iğnelerde zarın deli
 Bu yaklaşımın en büyük avantajı: hedef tek bir molekül değil, bu yüzden bakterinin buna karşı **direnç geliştirmesi çok zor.**
 En büyük sorunu ise dayanıklılık: bu nano iğneler **aşınabiliyor** ve sterilizasyon sırasında bozulabiliyor.
 
-▶ **Slayt 16**
+▶ **Slayt 18**
 
 ---
 
-## Slayt 16 · Stratejilerin Karşılaştırması · ~50 sn
+## Slayt 18 · Stratejilerin Karşılaştırması · ~50 sn
 
 Şimdi gördüğümüz her şeyi yan yana koyalım.
 - **Katyonik polimerler** temasla öldürüyor ama ölü hücrelerle örtülüyor.
@@ -119,9 +119,9 @@ Ama buraya kadar gösterdiğim her şey **laboratuvarda** ölçüldü. Peki bu y
 ## Prova notları
 
 - Her slaytta **kalın** yazılı cümleleri mutlaka söyle; diğerlerini kendi cümlelerinle anlatabilirsin.
-- Süre tutarak bir kez sesli oku. 5 dakikayı geçersen ilk kısaltılacak yerler: Slayt 13'teki üretim yöntemleri ve Slayt 14'teki yusufçuk kısmı.
-- Slayt 14 hızlı geçer (~35 sn); asıl açıklama Slayt 15'te.
-- Slayt 15'te ekrandaki **1-2-3 çizimini** eliyle göstererek anlat; dinleyici en çok bunu hatırlar.
+- Süre tutarak bir kez sesli oku. 5 dakikayı geçersen ilk kısaltılacak yerler: Slayt 15'teki üretim yöntemleri ve Slayt 16'teki yusufçuk kısmı.
+- Slayt 16 hızlı geçer (~35 sn); asıl açıklama Slayt 17'te.
+- Slayt 17'te ekrandaki **1-2-3 çizimini** eliyle göstererek anlat; dinleyici en çok bunu hatırlar.
 
 ## Olası sorular
 

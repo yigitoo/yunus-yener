@@ -1,6 +1,6 @@
 ---
 title: "Part 3 — Speaker Script (English)"
-subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slides 11–16 · Yunus Yener"
+subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slides 13–18 · Yunus Yener"
 ---
 
 **Total time:** 5 minutes, 6 slides
@@ -16,11 +16,11 @@ Many antibacterial coatings, such as silver or copper, kill bacteria by **releas
 So in my part, the question is: **can we fight bacteria without releasing anything?**
 First we will look at polymers, and then at the shape of the surface.
 
-▶ **Slide 11**
+▶ **Slide 13**
 
 ---
 
-## Slide 11 · Antibacterial Polymers · ~50 s
+## Slide 13 · Antibacterial Polymers · ~50 s
 
 The first approach is polymers that **kill bacteria on contact**.
 The outer membrane of a bacterium is **negatively** charged. If we attach a **positively** charged polymer to the surface, the bacterium is pulled towards it. The polymer chains break the membrane, and the bacterium dies.
@@ -33,11 +33,11 @@ In **quaternary ammonium** polymers, the charge is permanent, so they work at bo
 The main problem: **dead bacteria stay on the surface** and cover the active sites.
 So, a different idea: what if we **don't let bacteria attach at all**?
 
-▶ **Slide 12**
+▶ **Slide 14**
 
 ---
 
-## Slide 12 · Antifouling Polymers · ~50 s
+## Slide 14 · Antifouling Polymers · ~50 s
 
 When a device enters the body, its surface is quickly covered by a layer of **proteins**, and bacteria attach to this layer.
 So if proteins cannot attach, **bacteria have nothing to hold on to.**
@@ -51,11 +51,11 @@ PEG is the gold standard, but in the body it **slowly oxidizes.**
 The limitation: these surfaces **don't kill** bacteria; they only keep them away.
 So far we used chemistry. **Can we do the same just by changing the shape of the surface?**
 
-▶ **Slide 13**
+▶ **Slide 15**
 
 ---
 
-## Slide 13 · Surface Nanotopography · ~50 s
+## Slide 15 · Surface Nanotopography · ~50 s
 
 Yes. The key is the **size of the features compared to the bacterium**, which is about one to two micrometres.
 
@@ -66,11 +66,11 @@ Yes. The key is the **size of the features compared to the bacterium**, which is
 **Superhydrophobic** surfaces also trap air between the features, like a lotus leaf.
 These surfaces are made by lithography, etching or anodization. Anodization creates **TiO₂ nanotubes** on titanium, which are used on implants.
 
-▶ **Slide 14**
+▶ **Slide 16**
 
 ---
 
-## Slide 14 · Biomimetic Surfaces · ~35 s
+## Slide 16 · Biomimetic Surfaces · ~35 s
 
 Here, nature gives us an answer.
 A **cicada wing** is covered with pillars about **200 nanometres** tall, much smaller than a bacterium.
@@ -80,11 +80,11 @@ In 2012, Ivanova and her team showed that these wings kill *Pseudomonas aerugino
 The key point is: **no chemicals, no release. The shape of the surface kills the bacteria.**
 But how?
 
-▶ **Slide 15**
+▶ **Slide 17**
 
 ---
 
-## Slide 15 · How Do They Kill? · ~45 s
+## Slide 17 · How Do They Kill? · ~45 s
 
 The most widely accepted explanation has three steps:
 **One:** the bacterium lands on the pillars.
@@ -96,11 +96,11 @@ But this depends on the surface: on TiO₂ pillars, **oxidative stress** also pl
 The big advantage: there is no molecular target, so it is **very hard for bacteria to develop resistance.**
 The big problem is durability: the pillars can **wear down** or be damaged during sterilization.
 
-▶ **Slide 16**
+▶ **Slide 18**
 
 ---
 
-## Slide 16 · Performance Comparison · ~50 s
+## Slide 18 · Performance Comparison · ~50 s
 
 Now let's put everything side by side.
 - **Cationic polymers** kill, but get covered by dead cells.
