@@ -7,16 +7,12 @@ subtitle: "Polymers and Surface Nanotopography · Slides 13–18 · Yunus Yener"
 
 > **Bold** = important sentences, say them as written. ▶ = change slide.
 
----
-
 ## Opening · ~10 s
 
 In my part, I will talk about **polymers** and **surface nanotopography**.
 These surfaces fight bacteria **without releasing anything**.
 
 ▶ **Slide 13**
-
----
 
 ## Slide 13 · Antibacterial Polymers · ~50 s
 
@@ -40,8 +36,6 @@ There is one problem: **dead bacteria stay on the surface** and cover it.
 
 ▶ **Slide 14**
 
----
-
 ## Slide 14 · Antifouling Polymers · ~50 s
 
 The second idea is different. **We do not kill the bacteria. We stop them from attaching.**
@@ -62,8 +56,6 @@ The limitation: these surfaces **do not kill** bacteria. They only keep them awa
 
 ▶ **Slide 15**
 
----
-
 ## Slide 15 · Surface Nanotopography · ~50 s
 
 Now, no chemistry. **Only the shape of the surface.**
@@ -80,8 +72,6 @@ We can make these surfaces with lithography, etching or anodization.
 
 ▶ **Slide 16**
 
----
-
 ## Slide 16 · Biomimetic Surfaces · ~40 s
 
 Nature already has this idea.
@@ -97,8 +87,6 @@ Today we can also make copies, like **black silicon** and **TiO₂ nanopillars**
 
 ▶ **Slide 17**
 
----
-
 ## Slide 17 · How Do They Kill? · ~45 s
 
 It happens in three steps.
@@ -113,11 +101,10 @@ This is the most common model. On some surfaces, like TiO₂, other effects also
 
 ▶ **Slide 18**
 
----
-
 ## Slide 18 · Performance Comparison · ~45 s
 
 Let's compare all of them.
+
 - **Cationic polymers** kill bacteria, but dead cells cover them.
 - **PEG** and **zwitterionic** polymers keep the surface clean, but they do not kill.
 - **Nanotopography** works only at the right size.
@@ -130,26 +117,3 @@ But all these results come from the lab. The real test is inside the patient.
 
 Thank you.
 
----
-
-## Pronunciation tips
-
-| Word | Say it like |
-|---|---|
-| chitosan | KAI-toh-san |
-| quaternary | KWOT-er-nair-ee |
-| zwitterionic | tsvit-er-eye-ON-ik |
-| nanotopography | nano-toh-POG-ruh-fee |
-| biomimetic | bye-oh-mih-MET-ik |
-| superhydrophobic | soo-per-hy-dro-FOH-bik |
-| cicada | sih-KAY-da |
-
-## Possible questions
-
-| Question | Short answer |
-|---|---|
-| Why is chitosan weak at body pH? | It is positive only below about pH 6.5. At pH 7.4, it loses its charge. |
-| Do positive polymers harm human cells? | Human cells are less negative, so they are safer. But at high doses, yes, they can be toxic. |
-| Why is zwitterionic better than PEG? | It holds water more strongly and does not break down as fast. |
-| Do nanopillars kill human cells too? | Human cells are much bigger and softer. In most studies, they can still grow on these surfaces. |
-| How do you attach the polymer to the surface? | We bond the chains to the surface, or we grow them directly from the surface. |
