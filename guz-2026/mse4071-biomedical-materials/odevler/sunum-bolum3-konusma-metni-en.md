@@ -1,20 +1,18 @@
 ---
 title: "Part 3 — Speaker Script (English)"
-subtitle: "Antibacterial and Antifouling Surfaces for Medical Devices · Slides 13–18 · Yunus Yener"
+subtitle: "Polymers and Surface Nanotopography · Slides 13–18 · Yunus Yener"
 ---
 
-**Total time:** 5 minutes, 6 slides
+**Total time:** about 5 minutes, 6 slides
 
-> **Bold** = key sentences, say them as written. ▶ = change slide.
-> Türkçe karşılığı için: `sunum-bolum3-konusma-metni.docx`
+> **Bold** = important sentences, say them as written. ▶ = change slide.
 
 ---
 
 ## Opening · ~10 s
 
-Many antibacterial coatings, such as silver or copper, kill bacteria by **releasing ions**. But these ions run out over time, and at high doses they can also harm our own cells.
-So in my part, the question is: **can we fight bacteria without releasing anything?**
-First we will look at polymers, and then at the shape of the surface.
+In my part, I will talk about **polymers** and **surface nanotopography**.
+These surfaces fight bacteria **without releasing anything**.
 
 ▶ **Slide 13**
 
@@ -22,16 +20,23 @@ First we will look at polymers, and then at the shape of the surface.
 
 ## Slide 13 · Antibacterial Polymers · ~50 s
 
-The first approach is polymers that **kill bacteria on contact**.
-The outer membrane of a bacterium is **negatively** charged. If we attach a **positively** charged polymer to the surface, the bacterium is pulled towards it. The polymer chains break the membrane, and the bacterium dies.
-We call this **contact-killing**, because nothing is released.
+The first idea is a polymer that **kills bacteria on contact**.
 
-There are two main examples.
-**Chitosan** is a natural, biocompatible polymer made from chitin. But its positive charge is strong only in acidic conditions, so at body pH it is less effective.
-In **quaternary ammonium** polymers, the charge is permanent, so they work at body pH too. However, at high doses they can be toxic to our cells.
+A bacterium has a **negative** charge on its outer membrane.
+We put a **positive** polymer on the surface.
+The bacterium is pulled to the surface.
+The polymer damages the membrane, and the bacterium dies.
+This is called **contact-killing**. Nothing is released.
 
-The main problem: **dead bacteria stay on the surface** and cover the active sites.
-So, a different idea: what if we **don't let bacteria attach at all**?
+Here are two examples.
+**Chitosan** is a natural polymer. It comes from chitin. It is safe for the body.
+But it works well only in acidic conditions. At body pH, it is weaker.
+
+**Quaternary ammonium** polymers have a permanent positive charge.
+So they also work at body pH.
+But at high doses, they can harm our cells.
+
+There is one problem: **dead bacteria stay on the surface** and cover it.
 
 ▶ **Slide 14**
 
@@ -39,17 +44,21 @@ So, a different idea: what if we **don't let bacteria attach at all**?
 
 ## Slide 14 · Antifouling Polymers · ~50 s
 
-When a device enters the body, its surface is quickly covered by a layer of **proteins**, and bacteria attach to this layer.
-So if proteins cannot attach, **bacteria have nothing to hold on to.**
+The second idea is different. **We do not kill the bacteria. We stop them from attaching.**
 
-We do this with **water**.
-**PEG** chains bind water around them and form a **hydration layer**. Proteins cannot push this water away, so they bounce off, and so do bacteria.
-PEG is the gold standard, but in the body it **slowly oxidizes.**
+In the body, proteins cover the surface first.
+Then bacteria attach to these proteins.
+So, **no protein means no bacteria.**
 
-**Zwitterionic** polymers carry both positive and negative charges. They bind water even more tightly and are more stable.
+How do we stop proteins? **With water.**
+**PEG** chains hold water around them. This is called a **hydration layer**.
+Proteins cannot pass this water layer, so they bounce off. Bacteria bounce off too.
+PEG is the gold standard, but it **slowly breaks down** in the body.
 
-The limitation: these surfaces **don't kill** bacteria; they only keep them away.
-So far we used chemistry. **Can we do the same just by changing the shape of the surface?**
+**Zwitterionic** polymers have both positive and negative charges.
+They hold water even better, and they last longer.
+
+The limitation: these surfaces **do not kill** bacteria. They only keep them away.
 
 ▶ **Slide 15**
 
@@ -57,28 +66,34 @@ So far we used chemistry. **Can we do the same just by changing the shape of the
 
 ## Slide 15 · Surface Nanotopography · ~50 s
 
-Yes. The key is the **size of the features compared to the bacterium**, which is about one to two micrometres.
+Now, no chemistry. **Only the shape of the surface.**
 
-- If the features are **larger**, the valleys become **hiding places**, and adhesion **increases**. That is why rough surfaces get infected more easily.
-- If they are about the **same size**, the bacterium only touches the tips, so adhesion **decreases.**
-- And if they are **much smaller**? That is the next slide.
+What matters is the **size** of the features compared to the bacterium.
+A bacterium is about one to two micrometres long.
 
-**Superhydrophobic** surfaces also trap air between the features, like a lotus leaf.
-These surfaces are made by lithography, etching or anodization. Anodization creates **TiO₂ nanotubes** on titanium, which are used on implants.
+- If the features are **bigger** than the bacterium, it hides in the gaps. **More** bacteria attach.
+- If the features are **the same size**, the bacterium touches only the tops. **Fewer** bacteria attach.
+- If the features are **much smaller**, something surprising happens. We will see it on the next slide.
+
+Some surfaces also trap air, like a lotus leaf. These are called **superhydrophobic** surfaces.
+We can make these surfaces with lithography, etching or anodization.
 
 ▶ **Slide 16**
 
 ---
 
-## Slide 16 · Biomimetic Surfaces · ~35 s
+## Slide 16 · Biomimetic Surfaces · ~40 s
 
-Here, nature gives us an answer.
-A **cicada wing** is covered with pillars about **200 nanometres** tall, much smaller than a bacterium.
-*(Point to the photo.)* Here you see a real cicada and its wing under the electron microscope. **This is a bacterium sitting on the nanopillars.**
-In 2012, Ivanova and her team showed that these wings kill *Pseudomonas aeruginosa* **within minutes.**
-**Dragonfly wings** have sharper, denser pillars and also kill Gram-positive bacteria. We now have man-made copies too, like **black silicon** and **TiO₂ nanopillars.**
-The key point is: **no chemicals, no release. The shape of the surface kills the bacteria.**
-But how?
+Nature already has this idea.
+A **cicada wing** is covered with very small pillars, about **200 nanometres** tall.
+*(Point to the photo.)* Here you see a real cicada and its wing under a microscope.
+**This is a bacterium sitting on the pillars.**
+
+In 2012, scientists showed that these wings kill bacteria **in a few minutes**.
+**Dragonfly wings** have sharper pillars, and they kill even more types of bacteria.
+Today we can also make copies, like **black silicon** and **TiO₂ nanopillars**.
+
+**No chemicals, no release. The shape of the surface kills the bacteria.**
 
 ▶ **Slide 17**
 
@@ -86,32 +101,34 @@ But how?
 
 ## Slide 17 · How Do They Kill? · ~45 s
 
-The most widely accepted explanation has three steps:
-**One:** the bacterium lands on the pillars.
-**Two:** its membrane sinks between the pillars and stretches.
-**Three:** when the stretching is too high, the membrane ruptures and the cell dies.
+It happens in three steps.
+**One:** the bacterium sits on the pillars.
+**Two:** its membrane goes down between the pillars and stretches.
+**Three:** the membrane tears, and the cell dies.
 
-But this depends on the surface: on TiO₂ pillars, **oxidative stress** also plays a role.
+This is the most common model. On some surfaces, like TiO₂, other effects also play a role.
 
-The big advantage: there is no molecular target, so it is **very hard for bacteria to develop resistance.**
-The big problem is durability: the pillars can **wear down** or be damaged during sterilization.
+**The big advantage:** this is a physical attack, so it is **very hard for bacteria to become resistant**.
+**The big problem:** the pillars can **wear down** or get damaged during sterilization.
 
 ▶ **Slide 18**
 
 ---
 
-## Slide 18 · Performance Comparison · ~50 s
+## Slide 18 · Performance Comparison · ~45 s
 
-Now let's put everything side by side.
-- **Cationic polymers** kill, but get covered by dead cells.
-- **PEG** and **zwitterionic** polymers keep surfaces clean, but don't kill.
+Let's compare all of them.
+- **Cationic polymers** kill bacteria, but dead cells cover them.
+- **PEG** and **zwitterionic** polymers keep the surface clean, but they do not kill.
 - **Nanotopography** works only at the right size.
-- **Nanopillars** kill without chemicals, but are fragile and hard to produce.
+- **Nanopillars** kill without chemicals, but they are fragile and hard to produce.
 
-So **there is no single winner.** The trend is to combine them: surfaces that **first repel bacteria, then kill the ones that still attach.**
+So, **there is no perfect solution.**
+The best idea is to combine them: **a surface that pushes bacteria away and kills the ones that still attach.**
 
-**Closing:**
-But all of this was measured **in the lab**. How do these surfaces work inside a patient, on a **catheter** or a **hip implant**? That is the next question.
+But all these results come from the lab. The real test is inside the patient.
+
+Thank you.
 
 ---
 
@@ -124,16 +141,15 @@ But all of this was measured **in the lab**. How do these surfaces work inside a
 | zwitterionic | tsvit-er-eye-ON-ik |
 | nanotopography | nano-toh-POG-ruh-fee |
 | biomimetic | bye-oh-mih-MET-ik |
-| mechanobactericidal | MEK-uh-no-bak-teer-ih-SY-dal |
-| *Pseudomonas aeruginosa* | soo-DOM-oh-nas air-oo-jih-NO-sa |
+| superhydrophobic | soo-per-hy-dro-FOH-bik |
 | cicada | sih-KAY-da |
 
 ## Possible questions
 
 | Question | Short answer |
 |---|---|
-| Why is chitosan weak at body pH? | Its amine groups are positively charged only below about pH 6.5. At 7.4, the charge drops. |
-| Don't positive polymers harm human cells too? | Human cell membranes are less negative, which gives some selectivity. But at high charge density they can be toxic. |
-| Why is zwitterionic better than PEG? | It binds water more tightly and resists oxidation better. |
-| Do nanopillars kill human cells too? | Human cells are much larger and more flexible; in most studies they can still attach and grow on these surfaces. This is still being researched. |
-| Is the mechanism always membrane rupture? | No. It is the most accepted model, but on TiO₂ pillars penetration and oxidative stress also play a role (Jenkins et al., 2020). |
+| Why is chitosan weak at body pH? | It is positive only below about pH 6.5. At pH 7.4, it loses its charge. |
+| Do positive polymers harm human cells? | Human cells are less negative, so they are safer. But at high doses, yes, they can be toxic. |
+| Why is zwitterionic better than PEG? | It holds water more strongly and does not break down as fast. |
+| Do nanopillars kill human cells too? | Human cells are much bigger and softer. In most studies, they can still grow on these surfaces. |
+| How do you attach the polymer to the surface? | We bond the chains to the surface, or we grow them directly from the surface. |
