@@ -77,6 +77,7 @@ Bu yüzeyleri litografi, plazma aşındırma, anodizasyon ve hidrotermal yöntem
 
 Yapılar bakteriden çok küçük olduğunda doğa bize ilginç bir cevap veriyor.
 **Ağustos böceği kanadını** elektron mikroskobunda incelediğinizde yüzeyin yaklaşık **200 nanometre** yüksekliğinde iğnelerle kaplı olduğunu görürsünüz. Bu iğneler bakteriden çok daha küçük.
+*(Fotoğrafı göster.)* Üstte gerçek bir ağustos böceği, altta kanadının elektron mikroskobu görüntüsü. **Ortadaki şekil, nano iğnelerin üzerine oturmuş bir bakteri.**
 2012'de Ivanova ve ekibi bu kanatların *Pseudomonas aeruginosa* bakterisini **dakikalar içinde** öldürdüğünü gösterdi.
 **Yusufçuk kanadındaki** iğneler daha sivri ve daha sık; zarı daha kalın olan Gram-pozitif bakterileri de öldürebiliyor. Bugün bu yüzeylerin insan yapımı kopyaları da var: **black silicon** ve **TiO₂ nanopillar.**
 Buradaki en önemli nokta: **kimyasal yok, salınım yok. Bakteriyi yüzeyin şekli öldürüyor.**

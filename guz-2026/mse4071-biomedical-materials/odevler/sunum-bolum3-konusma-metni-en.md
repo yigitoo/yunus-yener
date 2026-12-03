@@ -76,6 +76,7 @@ These surfaces are made by lithography, etching or anodization. Anodization crea
 
 Here, nature gives us an answer.
 A **cicada wing** is covered with pillars about **200 nanometres** tall, much smaller than a bacterium.
+*(Point to the photo.)* Here you see a real cicada and its wing under the electron microscope. **This is a bacterium sitting on the nanopillars.**
 In 2012, Ivanova and her team showed that these wings kill *Pseudomonas aeruginosa* **within minutes.**
 **Dragonfly wings** have sharper, denser pillars and also kill Gram-positive bacteria. We now have man-made copies too, like **black silicon** and **TiO₂ nanopillars.**
 The key point is: **no chemicals, no release. The shape of the surface kills the bacteria.**
