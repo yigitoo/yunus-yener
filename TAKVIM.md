@@ -13,7 +13,7 @@
 | 20.11.2026 | Tümü | Vize haftası | ✅ |
 | 27.11.2026 | MSE4121 | Lab Deneyi — Exp 2 Ceramic Slip Casting (KMD-302B) | ⏳ |
 | 04.12.2026 | MSE4121 | Lab Deneyi — Exp 10 Waste Metal Recycling (KMC-107) | ⏳ |
-| 07.12.2026 | MSE4951 | Ödev — İniş takımı poryası (%10, 2. vize yerine; ders saatinde elden teslim) | 🟡 |
+| 07.12.2026 | MSE4951 | Ödev — İniş takımı poryası (%10, 2. vize yerine; ders saatinde elden teslim; ⚠️ tarih pazartesi, ders çarşamba: teyit edilecek) | 🟡 |
 | 11.12.2026 | MSE4121 | Lab Deneyi — Exp 5 Glass Production (KMC-106) | ⏳ |
 | 18.12.2026 | MSE4121 | Lab Deneyi — Exp 9 Pyrometallurgy (KMC-204) | ⏳ |
 | 25.12.2026 | MSE4121 | Lab telafi (make-up) haftası | ⏳ |

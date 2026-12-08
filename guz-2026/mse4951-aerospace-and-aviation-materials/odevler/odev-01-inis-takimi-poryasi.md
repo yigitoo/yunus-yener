@@ -3,6 +3,7 @@
 - **Hoca:** Dr. Öğr. Üyesi Ahmet Sağın
 - **Ağırlık:** %10 — 2. vize yerine ödev teslimi
 - **Teslim:** 7 Aralık, ders saatinde elden. Ders saati dışında (kapı altı vb.) verilen kabul edilmez.
+  - ⚠️ 07.12.2026 pazartesi, MSE4951 ise çarşamba günü. Kesin teslim günü hocaya sorulacak (bilinmiyor).
 - **Format:** en fazla tek yaprak, numara + isim yazılacak, bilgisayar çıktısı veya el yazısı olabilir, şeffaf dosya istemiyor.
 
 ## Sorular
