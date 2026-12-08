@@ -1,4 +1,4 @@
-**Yunus Yener – 2205C046 – MSE4951 Aerospace and Aviation Materials – Asst. Prof. Dr. Ahmet Sağın**
+**Yunus Yener – 2205C046 – MSE4951 Aerospace and Aviation Materials – Dr. Ahmet Sağın**
 
 # The Wheel Hub ("Porya") in Passenger Aircraft Landing Gear
 
