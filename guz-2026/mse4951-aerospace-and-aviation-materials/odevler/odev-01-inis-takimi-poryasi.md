@@ -14,5 +14,5 @@
 
 ## Dosyalar
 
-- [odev-01-inis-takimi-poryasi-en.docx](odev-01-inis-takimi-poryasi-en.docx): teslim edilecek sürüm (yeni format, tek sayfa A4)
+- [odev-01-inis-takimi-poryasi-en.docx](odev-01-inis-takimi-poryasi-en.docx): teslim edilecek sürüm (yeni format, siyah-beyaz, 2 sayfa A4)
 - [odev-01-inis-takimi-poryasi-en.pdf](odev-01-inis-takimi-poryasi-en.pdf): çıktı almak için PDF
