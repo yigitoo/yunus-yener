@@ -15,7 +15,7 @@
 | Bileşen | Ağırlık | Not |
 |---------|---------|-----|
 | Vize | % | |
-| Ödev / Quiz | % | |
+| Ödev / Quiz | %10 | 2. vize yerine ödev: [odev-01](odevler/odev-01-inis-takimi-poryasi.md) |
 | Lab | % | |
 | Final | % | |
 
