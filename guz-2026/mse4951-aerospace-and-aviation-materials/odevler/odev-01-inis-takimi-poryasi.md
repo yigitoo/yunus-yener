@@ -37,7 +37,7 @@ Kaynak: [3, 5, 6, 7]
 2. **Yorulma dayanımı:** Tekerlek her dönüşte bir yük çevrimi görür, ömrü boyunca milyonlarca çevrim oluşur. Çatlaklar genellikle lastiğin oturduğu yüzeyde ve cıvata deliklerinde başlar [4, 8].
 3. **Tokluk ve kolay muayene:** Basınçlı lastik ile jant birlikte bir basınçlı kap gibidir; jantın kırılması patlamaya yol açar. Malzeme, çatlak büyümeden bakımda (eddy current muayenesi) fark edilecek kadar tok olmalıdır [1].
 4. **Isıya dayanım:** Kalkışın iptal edildiği durumlarda fren diskleri 1000 °C'nin üzerine çıkabilir. Alüminyum 150–200 °C üzerinde dayanımını hızla kaybeder. Bu yüzden fren ile jant arasına ısı kalkanı konur ve jantta belirli sıcaklıkta eriyerek lastiğin havasını kontrollü boşaltan eriyebilir tapalar (fusible plugs) bulunur [4, 9].
-5. **Aşırı basınca karşı güvenlik:** Lastik fazla şişirilirse patlamayı önleyecek bir basınç tahliye sistemi bulunmalıdır (14 CFR §25.731) [4].
+5. **Aşırı basınca karşı güvenlik:** Lastik fazla şişirilirse patlamayı önleyecek bir basınç tahliye sistemi bulunmalıdır (ABD havacılık yönetmeliği 14 CFR 25.731. madde) [4].
 6. **Korozyon direnci:** Alüminyum–bakır alaşımları oyuk korozyonuna ve gerilmeli korozyon çatlamasına yatkındır; pistteki buz çözücü kimyasallar bunu artırır. Bu nedenle kaplama ve boya şarttır [3, 5].
 7. **Sertifikasyon:** Tekerlekler TSO-C135 (FAA) / ETSO-C135a (EASA) standardına göre yük, yuvarlanma, basınç ve fren enerjisi testlerinden geçmek zorundadır [8].
 
@@ -48,7 +48,7 @@ Kaynak: [3, 5, 6, 7]
 1. FAA, *Aviation Maintenance Technician Handbook – Airframe*, Vol. 2, FAA-H-8083-31A, Chapter 13 "Aircraft Landing Gear Systems", 2018.
 2. N. S. Currey, *Aircraft Landing Gear Design: Principles and Practices*, AIAA Education Series, Washington DC, 1988. ISBN 978-0-930403-41-6.
 3. ASM Handbook, Vol. 2: *Properties and Selection: Nonferrous Alloys and Special-Purpose Materials*, ASM International, 1990. ISBN 978-0-87170-378-1.
-4. 14 CFR Part 25 (Airworthiness Standards: Transport Category Airplanes), §25.731 Wheels, §25.735 Brakes and braking systems.
+4. 14 CFR Part 25 (Airworthiness Standards: Transport Category Airplanes), 25.731 (Wheels) ve 25.735 (Brakes) maddeleri.
 5. A. P. Mouritz, *Introduction to Aerospace Materials*, Woodhead Publishing, Cambridge, 2012. ISBN 978-1-85573-946-8.
 6. ASM Handbook, Vol. 1: *Properties and Selection: Irons, Steels, and High-Performance Alloys*, ASM International, 1990. ISBN 978-0-87170-377-4.
 7. *Metallic Materials Properties Development and Standardization (MMPDS)* Handbook (eski MIL-HDBK-5), Battelle Memorial Institute / FAA.
