@@ -1,4 +1,4 @@
-**Yunus Yener – 2205C046 – MSE4951 Aerospace and Aviation Materials – Dr. Öğr. Üyesi Ahmet Sağın**
+**Yunus Yener – 2205C046 – MSE4951 Aerospace and Aviation Materials**
 
 # Yolcu Uçaklarının İniş Takımlarında Porya
 
