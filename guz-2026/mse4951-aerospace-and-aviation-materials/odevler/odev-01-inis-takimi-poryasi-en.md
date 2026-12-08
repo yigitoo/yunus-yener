@@ -1,6 +1,6 @@
 **Yunus Yener – 2205C046 – MSE4951 Aerospace and Aviation Materials – Dr. Ahmet Sağın**
 
-# The Wheel Hub ("Porya") in Passenger Aircraft Landing Gear
+# Examination of Hub Components in Passenger Aircraft Landing Gear
 
 ## 1. What Is the Wheel Hub?
 
