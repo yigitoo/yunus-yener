@@ -1,4 +1,8 @@
-**Yunus Yener – 2205C046 – MSE4951 Aerospace and Aviation Materials – Dr. Ahmet Sağın**
+**Name Surname:** Yunus Yener
+
+**No:** 2205C046
+
+MSE4951 Aerospace and Aviation Materials – Asst. Prof. Dr. Ahmet Sağın
 
 # Examination of Hub Components in Passenger Aircraft Landing Gear
 
