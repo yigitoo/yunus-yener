@@ -10,7 +10,7 @@ Medical devices such as catheters, orthopaedic implants and dental implants are 
 
 Metallic coatings based on silver and copper kill bacteria by **releasing ions**. This approach is effective, but it has three main weaknesses: the ion reservoir is depleted over time, high ion concentrations can be cytotoxic to human cells, and there are concerns about bacterial resistance.
 
-This part of the report therefore addresses a different question: **can bacteria be controlled without releasing anything from the surface?** Two non-release strategies are discussed:
+This report therefore addresses a different question: **can bacteria be controlled without releasing anything from the surface?** Two non-release strategies are discussed:
 
 1. **Polymer chemistry**: surfaces that kill bacteria on contact, and surfaces that prevent attachment (antifouling).
 2. **Surface geometry**: nanoscale topography, including bio-inspired surfaces that kill bacteria mechanically.
@@ -19,8 +19,8 @@ The strategies can be placed in a simple classification:
 
 | | Kill (bactericidal) | Repel (anti-adhesive / antifouling) |
 |---|---|---|
-| **Release-based** | Ag⁺, Cu²⁺ ion release (Part 2) | rare |
-| **Contact / non-release** | Cationic polymers, nanopillars (this part) | PEG, zwitterionic polymers, topography (this part) |
+| **Release-based** | Ag⁺, Cu²⁺ ion release | rare |
+| **Contact / non-release** | Cationic polymers, nanopillars | PEG, zwitterionic polymers, topography |
 
 # 2. Antibacterial (Contact-Killing) Polymers
 
@@ -56,6 +56,15 @@ Antifouling polymers achieve this with a tightly bound **hydration layer**. For 
 
 Antifouling surfaces **do not kill** bacteria; they only reduce attachment. Any bacteria that do attach, for example where the coating is damaged, can still grow into a biofilm.
 
+## 3.4 Attaching polymers to the surface
+
+In both contact-killing and antifouling strategies, the polymer must be fixed to the device surface so that it is not washed away. Two routes are used:
+
+- **Grafting-to**: pre-made polymer chains with a reactive end group are bonded to the surface. This is simple, but already-attached chains block new ones, so the brush density is limited.
+- **Grafting-from**: initiator molecules are first bonded to the surface, and the chains are then grown directly from it (surface-initiated polymerisation). This gives much denser brushes, which is important for antifouling performance.
+
+An intermediate anchor layer is often used to bond the polymer to the substrate, for example a **silane** layer on oxide surfaces such as glass or TiO₂, or a **polydopamine** layer, which adheres to almost any material.
+
 # 4. Surface Nanotopography
 
 ## 4.1 Size relative to the bacterium
@@ -70,7 +79,15 @@ The physical shape of the surface can also control bacterial adhesion without an
 
 ## 4.2 Fabrication
 
-Typical fabrication routes include lithography, plasma (reactive ion) etching, anodization and hydrothermal synthesis. For example, anodization of titanium produces **TiO₂ nanotube** arrays, and hydrothermal treatment can produce **TiO₂ nanopillars**, both of which are relevant for orthopaedic and dental implants.
+Nanostructured surfaces can be produced by **top-down** methods, which remove or shape material, or by **bottom-up** methods, which grow structures on the surface:
+
+- **Lithography** (e.g. electron-beam lithography, nanoimprint lithography): precise, well-ordered patterns; slow and expensive for large areas.
+- **Plasma (reactive ion) etching**: etches dense nanopillar arrays into silicon, producing **black silicon**.
+- **Anodization**: electrochemical oxidation of titanium produces ordered **TiO₂ nanotube** arrays.
+- **Hydrothermal synthesis**: grows **TiO₂ nanopillars** on titanium in a heated alkaline solution.
+- **Glancing angle deposition (GLAD)**: a vapour deposition method in which the substrate is tilted so that columns grow; used to produce cicada-wing-inspired surfaces (Qu et al., 2023).
+
+Anodization and hydrothermal treatment are particularly relevant for titanium orthopaedic and dental implants.
 
 # 5. Biomimetic Mechanobactericidal Surfaces
 
@@ -122,7 +139,7 @@ No single strategy is ideal. Contact-killing surfaces become masked, antifouling
 
 Polymers and surface nanotopography offer antibacterial strategies that do not rely on releasing ions or drugs. Cationic polymers kill bacteria on contact through electrostatic membrane disruption; PEG and zwitterionic polymers prevent protein and bacterial attachment through a hydration layer; and nanotopography controls adhesion through feature size, with nanopillar surfaces killing bacteria mechanically. Each approach has a clear limitation, so multifunctional "repel and kill" surfaces are the most promising direction.
 
-All of the results discussed here were obtained in the laboratory. Whether these surfaces keep their performance inside a patient, on a catheter or a hip implant, after sterilization and long-term use, is the subject of the next part (Clinical Applications).
+Finally, most of the results discussed here were obtained in the laboratory. The real test for these surfaces is whether they keep their performance inside a patient, on a catheter or a hip implant, after sterilization and long-term use.
 
 # References
 
