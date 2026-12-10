@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soft malzeme makale seçenekleri</title>
+<meta name="claude:search" content="Grup sunumu için en kolay dört soft malzeme türünü ve her biri için doğrulanmış birer makaleyi karşılaştıran tek tablo. Her satırda malzemenin nasıl çalıştığı, kullanım örneği, makale künyesi, zorluk ve neden seçileceği var. Oylama ya da seçim tablosu, literatür seçim listesi.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: one decision table for a student group
+   IDEA a ruled lab selection sheet with a pick column
+   PICTURE the table itself, recommended row highlighted
+   COLOUR white, gel cyan header band, deep teal ink, magenta pick
+   TYPE Figtree 800 + Figtree
+   LAYOUT title band, full-width table; table scrolls sideways on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a1c);--ink:light-dark(#0f2a2c,#e6f4f3);--mute:light-dark(#4f6668,#9db7b6);--gel:light-dark(#c9efec,#143a3c);--line:light-dark(#d6e4e3,#24403f);--teal:light-dark(#1d6f73,#7fd6d0);--pick:light-dark(#d2246c,#ff5fa0);--hi:light-dark(#fff0f6,#2a1520)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,3vw,40px) max(4vw,16px)}
+.top{background:var(--gel)}
+.wrap{max-width:1400px;margin:0 auto}
+h1{font-size:clamp(28px,3.6vw,42px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
+.top p{margin:0;max-width:85ch;font-size:16px}
+.top b{color:var(--pick)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:1100px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{font-weight:800;font-size:20px;color:var(--teal);width:36px}
+.m{font-weight:800;font-size:17px;line-height:1.2}
+.m small{display:block;font-weight:400;font-size:14px;color:var(--mute);margin-top:2px}
+.cite{font-size:13.5px}
+.cite i{font-style:italic}
+.doi{color:var(--teal);font-size:13px;white-space:nowrap}
+.d{display:flex;gap:4px;margin-bottom:4px}
+.d span{width:14px;height:8px;border-radius:4px;background:var(--line)}
+.d span.on{background:var(--teal)}
+.dl{font-weight:700;white-space:nowrap;font-size:14px}
+.box{width:26px;height:26px;border:2px solid var(--ink);border-radius:6px;margin:auto}
+tr.best td{background:var(--hi)}
+tr.best .box{border-color:var(--pick);background:var(--pick)}
+.badge{display:inline-block;background:var(--pick);color:#fff;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;margin-top:6px}
+.foot{font-size:13px;color:var(--mute);padding-top:14px}
+</style>
+</head>
+<body>
+<section class="band top"><div class="wrap">
+<h1>Soft malzeme sunumu: hangisini seçelim?</h1>
+<p>MSE4911 Functional Materials grup sunumu için en kolay dört malzeme türü ve her biri için anlatılacak birer makale. Tablo en kolaydan zora sıralı. Benim önerim <b>1 numara: tough hydrogel</b>. Herkes bir numara söylesin, çoğunluk hangisini seçerse onu yapalım.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Malzeme</th><th>Nasıl çalışır</th><th>Nerede kullanılır</th><th>Anlatılacak makale</th><th>Zorluk</th><th>Neden seçilir</th><th>Seçim</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<p class="foot">Makalelerin hepsi orijinal araştırma makalesi ve künyelerinin tamamı Crossref'te doğrulandı (10 Aralık 2026). Atıf sayıları Crossref'ten alındı. Zorluk puanları tahmini. DOI linklerini okul ağından açın.</p>
+</div></section>
+<script>
+{
+const R=[
+['Tough hydrogel','Tok hidrojel','İki ağ birlikte çalışır. İyonik ağ kopup enerji yutar, kovalent ağ jeli bir arada tutar.','Yapay kıkırdak, yara örtüsü','Sun, Zhao, … Suo','Highly stretchable and tough hydrogels','Nature 489, 133–136 (2012)','10.1038/nature11409',5511,1,'Kolay','Tek fikir, kimyası hafif. Boyunun ~20 katına uzuyor, fotoğrafları çok çarpıcı.'],
+['Shape memory polymer','Şekil hafızalı polimer','Isıtılıp şekil verilir, soğutulunca geçici şekle kilitlenir, tekrar ısıtılınca eski şekline döner.','Stent, kendi düğümünü atan dikiş','Lendlein, Langer','Biodegradable, elastic shape-memory polymers for potential biomedical applications','Science 296, 1673–1676 (2002)','10.1126/science.1066102',2037,2,'Kolay','NiTi (şekil hafızalı alaşım) ile kıyaslanır, metalurjiye en yakın konu.'],
+['Self-healing elastomer','Kendini onaran kauçuk','Zincirler hidrojen bağlarıyla tutunur. Kesilen parçalar bastırılınca bağlar yeniden kurulur.','Kaplamalar, esnek elektronik','Cordier, Tournilhac, Soulié-Ziakovic, Leibler','Self-healing and thermoreversible rubber from supramolecular assembly','Nature 451, 977–980 (2008)','10.1038/nature06669',2980,3,'Orta','Kes-yapıştır fikri herkesin anlayacağı kadar sezgisel. Kimya kısmı biraz ağır.'],
+['Dielectric elastomer','Dielektrik elastomer','İki elektrot arasındaki yumuşak film, voltaj verilince incelir ve yana doğru genişler.','Yapay kas, soft robot','Pelrine, Kornbluh, Pei, Joseph','High-speed electrically actuated elastomers with strain greater than 100%','Science 287, 836–839 (2000)','10.1126/science.287.5454.836',3079,3,'Orta','Dersin dielektrik konusuyla (permittivity) birebir örtüşüyor.']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rows').innerHTML=R.map((r,i)=>`<tr class="${i?'':'best'}">
+<td class="n">${i+1}</td>
+<td><div class="m">${esc(r[0])}<small>${esc(r[1])}</small></div>${i?'':'<span class="badge">Önerilen</span>'}</td>
+<td>${esc(r[2])}</td>
+<td>${esc(r[3])}</td>
+<td class="cite">${esc(r[4])}, <i>“${esc(r[5])}”</i>, ${esc(r[6])}<br><a class="doi" href="https://doi.org/${esc(r[7])}" target="_blank" rel="noopener">doi.org/${esc(r[7])}</a> · ${r[8].toLocaleString('tr-TR')} atıf</td>
+<td><div class="d">${[1,2,3,4,5].map(k=>`<span class="${k<=r[9]?'on':''}"></span>`).join('')}</div><span class="dl">${esc(r[10])}</span></td>
+<td>${esc(r[11])}</td>
+<td><div class="box"></div></td>
+</tr>`).join('');
+}
+</script>
+</body>
+</html>
