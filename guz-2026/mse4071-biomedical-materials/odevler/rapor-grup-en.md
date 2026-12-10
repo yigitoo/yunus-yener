@@ -1,14 +1,12 @@
 ---
 title: "Antibacterial and Antifouling Surfaces for Medical Devices"
 subtitle: "MSE4071 Biomedical Materials · Group 5 Report"
-author: "Emre Öner · Bengü Seydioğlu · Yunus Yener · Ece Güley Çelik"
+author: "Emre Öner (2205C031) · Bengü Seydioğlu (2205C003) · Yunus Yener (2205C046) · Ece Gülay Çelik (2205C047)"
 ---
-
-# Abstract
 
 Medical devices such as catheters and implants are a major source of healthcare-associated infections, because their surfaces allow bacteria to attach and form biofilms. This report reviews surface engineering strategies that prevent bacterial colonisation. After describing the clinical problem, the biofilm lifecycle and the surface properties that control adhesion, the strategies are classified by their mode of action. Metallic coatings (silver, copper, zinc) that kill bacteria by releasing ions are discussed first, followed by non-release strategies: contact-killing and antifouling polymers, and surface nanotopography, including bio-inspired mechanobactericidal surfaces. Clinical applications in central venous catheters and orthopaedic and dental implants, together with the methods used to test antibacterial performance and safety, are then presented. The report concludes that no single strategy is sufficient, and that future devices will need multifunctional surfaces that combine antibacterial performance, biocompatibility and long-term stability.
 
-# 1. Introduction
+# Antibacterial and Antifouling Surfaces: Two Core Approaches
 
 Implanted and indwelling medical devices provide non-shedding surfaces on which bacteria can easily attach. Once a device is colonised, the infection is difficult to treat and often requires removal of the device. Surface engineering addresses this problem with two fundamental approaches (Banerjee et al., 2011; Cloutier et al., 2015):
 
@@ -20,9 +18,9 @@ Implanted and indwelling medical devices provide non-shedding surfaces on which 
 
 The report is organised in four parts that follow the group presentation: (1) background and the biofilm problem, (2) metallic coatings, (3) polymers and surface nanotopography, and (4) clinical applications, challenges and future directions.
 
-# 2. Background: Device-Associated Infections and Biofilms
+# Medical Device-Associated Infections and Biofilms
 
-## 2.1 Clinical scale of the problem
+## Medical Device-Associated Infections
 
 Biofilms are involved in a large share of bacterial infections; a frequently quoted estimate is about 65%. Device-associated infections are a major part of healthcare-associated infections (HAIs). In U.S. hospitals, HAIs were estimated to cause on the order of 100,000 deaths per year (Klevens et al., 2007), and catheters account for a large proportion of hospital infections.
 
@@ -33,7 +31,7 @@ The devices most commonly affected are:
 - **Orthopaedic and dental implants**: hip and knee prostheses and titanium screws can develop late, deep tissue infections.
 - **Endotracheal tubes and stents**: prolonged mucosal contact encourages polymicrobial colonisation.
 
-## 2.2 Bacterial adhesion and the biofilm lifecycle
+## Bacterial Adhesion and the Biofilm Lifecycle
 
 Biofilm formation proceeds in four stages (Donlan, 2001; Costerton et al., 1999; Katsikogianni & Missirlis, 2004):
 
@@ -46,7 +44,7 @@ Mature biofilms can be up to about 1,000 times more tolerant to antibiotics than
 
 Before bacteria arrive, proteins from the body adsorb onto the device within seconds to minutes and form a **conditioning film**. Bacteria adhere to this protein layer rather than to the bare material.
 
-## 2.3 Influence of surface properties
+## Influence of Surface Properties on Bacterial Adhesion
 
 Four surface properties strongly influence bacterial adhesion (Katsikogianni & Missirlis, 2004):
 
@@ -55,14 +53,14 @@ Four surface properties strongly influence bacterial adhesion (Katsikogianni & M
 - **Hydrophobicity**: water-repelling polymers interact readily with hydrophobic bacterial membranes, promoting adhesion.
 - **Surface free energy**: controls the formation of the protein conditioning film; a moderate surface energy of about 20–30 mN/m has been associated with minimal adhesion.
 
-## 2.4 Historical development
+## Historical Development of Antibacterial Surfaces
 
 - **Ancient era**: silver and copper vessels were used to keep drinking water clean.
 - **Late 1800s**: Lister introduced antiseptic surgical practice.
 - **1950s–1990s**: antibiotic-releasing and silver-coated catheters appeared.
 - **2000s–today**: zwitterionic polymer brushes and biomimetic bactericidal nanostructures are being developed.
 
-# 3. Classification of Antibacterial Strategies
+# Classification of Antibacterial Strategies
 
 Antibacterial surfaces can be classified by how they affect bacteria:
 
@@ -78,32 +76,32 @@ Antibacterial surfaces can be classified by how they affect bacteria:
 
 An important point for interpreting experiments is that **finding fewer attached bacteria does not prove that the missing bacteria were killed**. A surface may simply prevent attachment.
 
-A second useful distinction is whether the surface **releases** an agent (e.g. metal ions, antibiotics) or acts **without release** (contact-killing polymers, antifouling polymers, nanotopography). Section 4 covers release-based metallic coatings; Section 5 covers non-release strategies.
+A second useful distinction is whether the surface **releases** an agent (e.g. metal ions, antibiotics) or acts **without release** (contact-killing polymers, antifouling polymers, nanotopography). Metallic coatings are release-based; polymers and nanotopography are non-release strategies.
 
-# 4. Metallic Coatings
+# Metallic Coatings: Silver, Copper and Zinc
 
-## 4.1 Silver-based coatings
+## Silver-Based Coatings
 
 Silver nanoparticles release silver ions (Ag⁺) that interact with and damage cell membranes and cellular proteins. Direct contact between particles and cells enhances this effect (Bondarenko et al., 2013). However, the antibacterial activity is governed mainly by the released ions: **the concentration of silver in the system is more important than the presence of silver itself** (Xiu et al., 2012). For this reason, controlling the release rate is central to coating design (Liu et al., 2010).
 
-## 4.2 Copper-based coatings
+## Copper-Based Coatings
 
 Copper can be present in different forms, including metallic copper (Cu⁰), Cu₂O and CuO. Cu₂O retains an activity similar to metallic copper, while CuO is less effective at killing bacteria. Dry metallic copper surfaces kill bacteria rapidly on contact (Espírito Santo et al., 2011). Copper ions can also inactivate enzymes that contain iron–sulphur clusters. Showing that a copper surface is antimicrobial does not necessarily mean that reactive oxygen species (ROS) are responsible for the effect.
 
-## 4.3 Mechanisms and manufacturing methods
+## Coating Mechanisms and Manufacturing Methods
 
 - **Sputtering (silver)**: silver atoms are ejected from a target and adsorb on the substrate, first forming islands and then larger clusters that grow into a continuous film.
 - **Sputtering (copper)**: copper oxides may also form, depending on the oxygen present during deposition.
 - **Electrodeposition (copper)**: copper is deposited when electrons are transferred to an immersed conductive substrate (Cu²⁺ + 2e⁻ → Cu⁰).
 - **Plasma electrolytic oxidation (PEO)**: silver (and other elements) can be incorporated into an oxide coating grown on the substrate, for example on titanium (Durdu et al., 2022).
 
-## 4.4 Comparative evaluation
+## Comparative Evaluation of Metallic Coatings
 
 In a comparison of Ag-, Cu- and Zn-containing oxide coatings on titanium, silver had the strongest effect against *E. coli* and *S. aureus*, followed by zinc and then copper (Durdu et al., 2022). The activity of copper-containing coatings also depends strongly on the test environment: the log reduction of *S. aureus* for a copper-containing oxide relative to a copper-free oxide was 2.0 at 4 h, 4.8 at 24 h and 3.6 at 72 h, but only 0.67 at 72 h when the medium was renewed every 24 h. Of the three metals, copper showed the greatest sensitivity to the environment.
 
 Results from different studies are obtained under different conditions and **should not be combined into a "league table"** of effectiveness.
 
-## 4.5 Which option is most efficient?
+## Which Metallic Coating Is Most Efficient?
 
 - **Controlled-release silver**: good activity against a wide range of bacteria at low loadings; release rate can be tuned.
 - **Copper-containing coatings**: low cost and relatively simple manufacturing.
@@ -111,13 +109,13 @@ Results from different studies are obtained under different conditions and **sho
 
 Overall, a **release-controlled silver coating** is the most prudent first choice for a broad-spectrum antibacterial coating on a medical device. The common weaknesses of all metallic coatings are that the ion reservoir is depleted over time and that high ion concentrations can be cytotoxic to human cells.
 
-# 5. Polymers and Surface Nanotopography
+# Polymers and Surface Nanotopography: Fighting Bacteria Without Release
 
 This section addresses whether bacteria can be controlled **without releasing anything** from the surface (Hasan et al., 2013).
 
 In both polymer strategies below, the polymer chains are fixed to the device surface rather than mixed into it. This is done either by attaching pre-made chains to the surface (*grafting-to*) or by growing the chains directly from initiators on the surface (*grafting-from*), often using an anchor layer such as a silane or polydopamine. Grafting-from gives denser brushes, which is important for antifouling performance.
 
-## 5.1 Contact-killing (antibacterial) polymers
+## Contact-Killing Cationic Polymers
 
 The bacterial cell envelope carries a net negative charge. A **cationic polymer** immobilised on the surface attracts bacteria electrostatically, and the polymer chains disrupt the membrane, causing leakage of cell contents and death. Because the polymer is attached to the surface, nothing is released (Tiller et al., 2001).
 
@@ -126,26 +124,26 @@ The bacterial cell envelope carries a net negative charge. A **cationic polymer*
 
 **Limitation**: dead bacteria accumulate and cover the active sites.
 
-## 5.2 Antifouling polymers
+## Antifouling Polymers and the Hydration Layer
 
-Since bacteria attach to the protein conditioning film (Section 2.2), preventing protein adsorption removes their anchor. Antifouling polymers bind a tight **hydration layer**; a protein must displace this water to adsorb, which is energetically unfavourable (Ostuni et al., 2001; Banerjee et al., 2011).
+Since bacteria attach to the protein conditioning film (see Bacterial Adhesion and the Biofilm Lifecycle), preventing protein adsorption removes their anchor. Antifouling polymers bind a tight **hydration layer**; a protein must displace this water to adsorb, which is energetically unfavourable (Ostuni et al., 2001; Banerjee et al., 2011).
 
 - **Poly(ethylene glycol) (PEG)**: the gold standard; binds water through hydrogen bonding, but undergoes oxidative degradation in the body.
 - **Zwitterionic polymers**: carry both positive and negative charges, bind water more tightly through ionic solvation, and are more stable, giving "ultralow fouling" surfaces (Jiang & Cao, 2010).
 
 **Limitation**: antifouling surfaces do not kill bacteria; they only keep them away.
 
-## 5.3 Surface nanotopography
+## Feature Size and Surface Nanotopography
 
 The shape of the surface can control adhesion without changing its chemistry. The key parameter is the **feature size relative to the bacterium** (about 1–2 µm):
 
 - **Larger than the bacterium**: valleys act as hiding places; adhesion increases.
 - **Comparable to the bacterium**: only the tops of the features are contacted; adhesion decreases.
-- **Much smaller than the bacterium**: in some geometries the surface becomes bactericidal (Section 5.4).
+- **Much smaller than the bacterium**: in some geometries the surface becomes bactericidal (see Biomimetic and Mechanobactericidal Surfaces).
 
 **Superhydrophobic** surfaces trap air between features (lotus effect). Fabrication methods include lithography, plasma etching, anodization and hydrothermal synthesis; for example, anodization of titanium produces TiO₂ nanotubes.
 
-## 5.4 Biomimetic mechanobactericidal surfaces
+## Biomimetic and Mechanobactericidal Surfaces
 
 Cicada wings are covered with nanopillars about 200 nm high and kill *Pseudomonas aeruginosa* within minutes purely through their structure (Ivanova et al., 2012). Dragonfly wings, with sharper and denser pillars, and their synthetic analogue **black silicon** also kill Gram-positive bacteria (Ivanova et al., 2013). Other synthetic versions include TiO₂ nanopillars and cicada-inspired surfaces produced by glancing angle deposition (Qu et al., 2023).
 
@@ -155,7 +153,7 @@ The most widely accepted killing model has three steps: the bacterium **sits** o
 
 Because killing is physical, there is no single molecular target, so resistance is very difficult to develop. The main drawbacks are sensitivity to wear and sterilisation, and difficult large-scale production.
 
-## 5.5 Comparison of strategies
+## Performance Comparison of Alternative Surface Strategies
 
 | Strategy | Efficacy | Biocompatibility | Durability | Main limitation |
 |---|---|---|---|---|
@@ -169,18 +167,18 @@ Because killing is physical, there is no single molecular target, so resistance 
 
 No single strategy wins; the trend is to combine repelling and killing functions on one surface.
 
-# 6. Clinical Applications
+# Clinical Applications of Antibacterial Surfaces
 
-## 6.1 Infection-resistant central venous catheters
+## Infection-Resistant Central Venous Catheters
 
 Central venous catheters (CVCs) are widely used but can cause catheter-related bloodstream infections (CRBSI). Two antimicrobial approaches are in clinical use:
 
 - **Chlorhexidine + silver sulfadiazine (CSS)**: a surface coating with broad-spectrum antimicrobial activity.
 - **Minocycline + rifampin (MR)**: antibiotic-impregnated catheters that reduce early colonisation.
 
-Both are release-based strategies, which connects them to the principles discussed in Section 4 (Kadirvelu et al., 2024).
+Both are release-based strategies, which connects them to the principles discussed for metallic coatings (Kadirvelu et al., 2024).
 
-## 6.2 Orthopaedic and dental implants
+## Infection-Resistant Orthopaedic and Dental Implants
 
 In orthopaedic and dental implants, bacterial colonisation can lead to persistent infections, such as periprosthetic joint infection (PJI) and peri-implantitis, and to implant failure (Bohara & Suthakorn, 2022; Teulé-Trull et al., 2025). Surface strategies include:
 
@@ -188,7 +186,7 @@ In orthopaedic and dental implants, bacterial colonisation can lead to persisten
 - **Antibacterial polymers**: chitosan and QAC for contact-killing.
 - **Nanostructured and bio-inspired surfaces**: to reduce bacterial adhesion.
 
-## 6.3 Performance evaluation and testing
+## Performance Evaluation and Testing
 
 Antibacterial performance and material safety are evaluated with complementary tests:
 
@@ -203,7 +201,7 @@ Antibacterial performance and material safety are evaluated with complementary t
 
 In a typical test, a coated metal coupon is immersed in a bacterial suspension and the surface is then examined by counting and microscopy. Results depend strongly on the test conditions and on the intended clinical application.
 
-# 7. Current Challenges and Limitations
+# Current Challenges and Limitations
 
 1. **Biocompatibility**: antibacterial agents may also affect surrounding human cells.
 2. **Long-term durability**: wear, corrosion and sterilisation can weaken or damage coatings.
@@ -212,13 +210,13 @@ In a typical test, a coated metal coupon is immersed in a bacterial suspension a
 
 Performance always depends on the material, the device and the clinical environment.
 
-# 8. Future Directions
+# Future Directions: Multifunctional, Smart and Tissue-Integrating Surfaces
 
 - **Multifunctional coatings** that combine anti-adhesive and antibacterial functions.
 - **Smart, responsive surfaces** that are activated by local pH changes or bacterial enzymes.
 - **Tissue-integrating surfaces** that balance infection control with healing and osseointegration.
 
-# 9. Conclusion
+# Balancing Antibacterial Performance, Biocompatibility and Stability
 
 Device-associated infections are driven by bacterial adhesion and biofilm formation, which depend on surface roughness, wettability and surface energy. Metallic coatings, particularly release-controlled silver, are effective and already used clinically, but their ion reservoirs are finite and high doses are cytotoxic. Non-release strategies offer alternatives: cationic polymers kill on contact, antifouling polymers prevent attachment through a hydration layer, and nanostructured surfaces control adhesion or kill bacteria mechanically. Each approach has a clear limitation, and laboratory performance does not guarantee clinical success. Future medical devices must therefore combine antibacterial performance, biocompatibility and long-term stability in multifunctional surfaces.
 
