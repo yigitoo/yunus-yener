@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soft malzeme makale seçenekleri</title>
-<meta name="claude:search" content="Grup sunumu için yedi soft malzeme türünü ve her biri için doğrulanmış birer makaleyi karşılaştıran tek tablo. Her satırda malzemenin nasıl çalıştığı, kullanım örneği, makale künyesi, zorluk ve neden seçileceği var. Oylama ya da seçim tablosu, literatür seçim listesi.">
+<meta name="claude:search" content="Grup sunumu için en kolay dört soft malzeme türünü ve her biri için doğrulanmış birer makaleyi karşılaştıran tek tablo. Her satırda malzemenin nasıl çalıştığı, kullanım örneği, makale künyesi, zorluk ve neden seçileceği var. Oylama ya da seçim tablosu, literatür seçim listesi.">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: one decision table for a student group
@@ -48,7 +48,7 @@ tr.best .box{border-color:var(--pick);background:var(--pick)}
 <body>
 <section class="band top"><div class="wrap">
 <h1>Soft malzeme sunumu: hangisini seçelim?</h1>
-<p>MSE4911 Functional Materials grup sunumu için yedi malzeme türü ve her biri için anlatılacak birer makale. Tablo en kolaydan en zora sıralı. Benim önerim <b>1 numara: tough hydrogel</b>. Herkes bir numara söylesin, çoğunluk hangisini seçerse onu yapalım.</p>
+<p>MSE4911 Functional Materials grup sunumu için en kolay dört malzeme türü ve her biri için anlatılacak birer makale. Tablo en kolaydan zora sıralı. Benim önerim <b>1 numara: tough hydrogel</b>. Herkes bir numara söylesin, çoğunluk hangisini seçerse onu yapalım.</p>
 </div></section>
 <section class="band"><div class="wrap">
 <div class="scroll"><table>
@@ -63,10 +63,7 @@ const R=[
 ['Tough hydrogel','Tok hidrojel','İki ağ birlikte çalışır. İyonik ağ kopup enerji yutar, kovalent ağ jeli bir arada tutar.','Yapay kıkırdak, yara örtüsü','Sun, Zhao, … Suo','Highly stretchable and tough hydrogels','Nature 489, 133–136 (2012)','10.1038/nature11409',5511,1,'Kolay','Tek fikir, kimyası hafif. Boyunun ~20 katına uzuyor, fotoğrafları çok çarpıcı.'],
 ['Shape memory polymer','Şekil hafızalı polimer','Isıtılıp şekil verilir, soğutulunca geçici şekle kilitlenir, tekrar ısıtılınca eski şekline döner.','Stent, kendi düğümünü atan dikiş','Lendlein, Langer','Biodegradable, elastic shape-memory polymers for potential biomedical applications','Science 296, 1673–1676 (2002)','10.1126/science.1066102',2037,2,'Kolay','NiTi (şekil hafızalı alaşım) ile kıyaslanır, metalurjiye en yakın konu.'],
 ['Self-healing elastomer','Kendini onaran kauçuk','Zincirler hidrojen bağlarıyla tutunur. Kesilen parçalar bastırılınca bağlar yeniden kurulur.','Kaplamalar, esnek elektronik','Cordier, Tournilhac, Soulié-Ziakovic, Leibler','Self-healing and thermoreversible rubber from supramolecular assembly','Nature 451, 977–980 (2008)','10.1038/nature06669',2980,3,'Orta','Kes-yapıştır fikri herkesin anlayacağı kadar sezgisel. Kimya kısmı biraz ağır.'],
-['Dielectric elastomer','Dielektrik elastomer','İki elektrot arasındaki yumuşak film, voltaj verilince incelir ve yana doğru genişler.','Yapay kas, soft robot','Pelrine, Kornbluh, Pei, Joseph','High-speed electrically actuated elastomers with strain greater than 100%','Science 287, 836–839 (2000)','10.1126/science.287.5454.836',3079,3,'Orta','Dersin dielektrik konusuyla (permittivity) birebir örtüşüyor.'],
-['Ionic conductor gel','İyonik iletken jel','Tuzlu su içeren jel elektriği iyonlarla iletir. Esnek ve şeffaf elektrot olarak çalışır.','Şeffaf hoparlör, yapay deri','Keplinger, Sun, Foo, Rothemund, Whitesides, Suo','Stretchable, transparent, ionic conductors','Science 341, 984–987 (2013)','10.1126/science.1240228',1748,3,'Orta','Elektriksel iletim konusuna bağlanıyor. Şeffaf hoparlör demosu etkileyici.'],
-['Magnetic soft material','Manyetik yumuşak malzeme','Elastomere mıknatıslı parçacıklar eklenip 3D basılır. Dış manyetik alanla saniyede şekil değiştirir.','Soft robot, tıbbi mikro cihaz','Kim, Yuk, Zhao, Chester, Zhao','Printing ferromagnetic domains for untethered fast-transforming soft materials','Nature 558, 274–279 (2018)','10.1038/s41586-018-0185-0',2202,4,'Orta–zor','Manyetik malzemeler konusuna bağlanıyor. Videoları çok etkileyici ama makale 6 sayfa.'],
-['Liquid crystal elastomer','Sıvı kristal elastomer','Moleküller belli yönde dizilir. Isıtılınca düzen bozulur ve malzeme programlandığı gibi şekil değiştirir.','Isıyla çalışan aktüatör','Ware, McConney, Wie, Tondiglia, White','Voxelated liquid crystal elastomers','Science 347, 982–984 (2015)','10.1126/science.1261019',1182,5,'Zor','Kısa ama sıvı kristal fiziği gerektiriyor. Anlatması en zoru.']
+['Dielectric elastomer','Dielektrik elastomer','İki elektrot arasındaki yumuşak film, voltaj verilince incelir ve yana doğru genişler.','Yapay kas, soft robot','Pelrine, Kornbluh, Pei, Joseph','High-speed electrically actuated elastomers with strain greater than 100%','Science 287, 836–839 (2000)','10.1126/science.287.5454.836',3079,3,'Orta','Dersin dielektrik konusuyla (permittivity) birebir örtüşüyor.']
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('rows').innerHTML=R.map((r,i)=>`<tr class="${i?'':'best'}">
