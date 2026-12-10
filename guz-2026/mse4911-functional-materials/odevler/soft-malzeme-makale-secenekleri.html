@@ -4,190 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soft malzeme makale seçenekleri</title>
-<meta name="claude:search" content="Bir grup sunumu için üç soft malzeme makalesinin yan yana karşılaştırması: tok hidrojel, şekil hafızalı polimer ve kendini onaran kauçuk. Her makalenin mekanizması küçük bir çizimle gösterilir; zorluk, atıf sayısı, sayfa, dersle bağlantı ve riskler satır satır karşılaştırılır. Makale seçim tablosu, literatür karşılaştırma kartı.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="claude:search" content="Grup sunumu için yedi soft malzeme türünü ve her biri için doğrulanmış birer makaleyi karşılaştıran tek tablo. Her satırda malzemenin nasıl çalıştığı, kullanım örneği, makale künyesi, zorluk ve neden seçileceği var. Oylama ya da seçim tablosu, literatür seçim listesi.">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a decision sheet for a student group, clear and friendly
-   IDEA a lab bench comparison card: three specimens side by side, each tagged
-   PICTURE each paper's mechanism drawn large at the top of its column
-   COLOUR white ground, gel cyan field, deep teal ink, magenta accent for the pick
-   TYPE Figtree 800 display + Figtree text
-   LAYOUT title + verdict band, then three columns whose rows line up; one column on phone */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0c1a1c);
---ink:light-dark(#0f2a2c,#e6f4f3);
---mute:light-dark(#4f6668,#9db7b6);
---gel:light-dark(#c9efec,#123638);
---gel2:light-dark(#8fdcd6,#1f5a5c);
---line:light-dark(#d6e4e3,#24403f);
---card:light-dark(#ffffff,#102326);
---pick:light-dark(#d2246c,#ff5fa0);
---chain:light-dark(#1d6f73,#7fd6d0);
---ion:light-dark(#d2246c,#ff5fa0);
-}
+/* VOICE work: one decision table for a student group
+   IDEA a ruled lab selection sheet with a pick column
+   PICTURE the table itself, recommended row highlighted
+   COLOUR white, gel cyan header band, deep teal ink, magenta pick
+   TYPE Figtree 800 + Figtree
+   LAYOUT title band, full-width table; table scrolls sideways on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a1c);--ink:light-dark(#0f2a2c,#e6f4f3);--mute:light-dark(#4f6668,#9db7b6);--gel:light-dark(#c9efec,#143a3c);--line:light-dark(#d6e4e3,#24403f);--teal:light-dark(#1d6f73,#7fd6d0);--pick:light-dark(#d2246c,#ff5fa0);--hi:light-dark(#fff0f6,#2a1520)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,3vw,40px) max(4vw,16px)}
 .top{background:var(--gel)}
-.top .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
-h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance;font-weight:800}
-.lede{margin:0;max-width:60ch;font-size:17px}
-.verdict{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.verdict b{color:var(--pick)}
-.verdict p{margin:6px 0 0}
-.verdict .k{font-size:14px;color:var(--mute);margin:0}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:8px}
-.card{display:grid;grid-row:span 9;grid-template-rows:subgrid;row-gap:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.card.best{border:2px solid var(--pick);box-shadow:0 0 0 4px color-mix(in srgb,var(--pick) 14%,transparent)}
-.card>*{padding:12px 18px;border-top:1px solid var(--line)}
-.card>.pic{border-top:0;padding:0;background:var(--gel);position:relative;aspect-ratio:16/10}
-.pic svg{position:absolute;inset:0;width:100%;height:100%}
-.tag{position:absolute;left:12px;top:12px;background:var(--pick);color:#fff;font-weight:800;font-size:13px;padding:4px 10px;border-radius:99px}
-.tag.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.head h2{font-size:22px;line-height:1.15;margin:4px 0 2px;letter-spacing:-.01em}
-.head .tr{color:var(--mute);margin:0;font-size:15px}
-.cite{font-size:14px}
+.wrap{max-width:1400px;margin:0 auto}
+h1{font-size:clamp(28px,3.6vw,42px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
+.top p{margin:0;max-width:85ch;font-size:16px}
+.top b{color:var(--pick)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:1100px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{font-weight:800;font-size:20px;color:var(--teal);width:36px}
+.m{font-weight:800;font-size:17px;line-height:1.2}
+.m small{display:block;font-weight:400;font-size:14px;color:var(--mute);margin-top:2px}
+.cite{font-size:13.5px}
 .cite i{font-style:italic}
-.cite a{word-break:break-all;color:var(--chain)}
-.lbl{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
-.meter{display:flex;gap:5px;align-items:center}
-.meter span{width:22px;height:10px;border-radius:5px;background:var(--line)}
-.meter span.on{background:var(--chain)}
-.meter em{font-style:normal;font-weight:700;margin-left:8px;white-space:nowrap}
-.cnt{font-size:26px;font-weight:800;line-height:1;white-space:nowrap}
-.bar{height:8px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--chain);border-radius:4px}
-ul{margin:0;padding-left:18px}
-li{margin:3px 0}
-.risk{color:var(--mute)}
-.why{font-size:15px}
-.out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
-.out h3{font-size:20px;margin:0 0 6px}
-.out p{margin:0 0 8px}
-.foot{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
-.ok{display:inline-block;background:var(--gel);color:var(--ink);font-size:13px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap}
-svg text{font:600 13px Figtree,sans-serif}
-@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}.card{grid-row:auto;grid-template-rows:none}.top .wrap,.out{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:no-preference){.stretch{animation:st 3.2s ease-in-out infinite alternate}@keyframes st{from{transform:scaleX(.82)}to{transform:scaleX(1.06)}}}
+.doi{color:var(--teal);font-size:13px;white-space:nowrap}
+.d{display:flex;gap:4px;margin-bottom:4px}
+.d span{width:14px;height:8px;border-radius:4px;background:var(--line)}
+.d span.on{background:var(--teal)}
+.dl{font-weight:700;white-space:nowrap;font-size:14px}
+.box{width:26px;height:26px;border:2px solid var(--ink);border-radius:6px;margin:auto}
+tr.best td{background:var(--hi)}
+tr.best .box{border-color:var(--pick);background:var(--pick)}
+.badge{display:inline-block;background:var(--pick);color:#fff;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;margin-top:6px}
+.foot{font-size:13px;color:var(--mute);padding-top:14px}
 </style>
 </head>
 <body>
-
-<section class="band top">
-<div class="wrap">
-<div>
-<h1>Soft malzeme sunumu: hangi makaleyi seçelim?</h1>
-<p class="lede">MSE4911 Functional Materials grup sunumu için üç aday. Üçü de 4 sayfalık, çok atıf almış klasik makaleler ve künyelerinin hepsi Crossref'te doğrulandı. Hangisi bize daha kolay gelir, birlikte karar verelim.</p>
-</div>
-<div class="verdict">
-<p class="k">Benim önerim</p>
-<p><b>Tough hydrogel (Sun et al., Nature 2012).</b> Tek bir fikir anlatıyor, kimyası hafif, fotoğrafları çarpıcı ve tartışmasız bir soft malzeme.</p>
-</div>
-</div>
-</section>
-
-<section class="band">
-<div class="wrap">
-<div class="cards" id="cards"></div>
-</div>
-</section>
-
-<section class="band" style="padding-top:0">
-<div class="wrap out">
-<div>
-<h3>Neden bu üçü?</h3>
-<p>Üçünde de makale kısa, mekanizma tek cümleyle anlatılabiliyor ve sonuç gözle görülüyor: uzayan jel, kendi düğümünü atan iplik, kendini yapıştıran kauçuk. Hepsi review değil, orijinal araştırma makalesi. "Bir makale seç, anlat" formatına da bu yüzden uygunlar.</p>
-<p>Science ve Nature makalelerinde asıl veri genelde Supplementary Information'da oluyor. Hangisini seçersek onu da indirelim.</p>
-</div>
-<div>
-<h3>Elenen: White et al. 2001</h3>
-<p><i>Autonomic healing of polymer composites</i>, Nature 409, 794–797. Konusu çok kolay: mikrokapsüller kırılıyor, içlerinden onarıcı sıvı akıyor. Ama malzeme bir epoksi kompozit, yani soft malzeme sayılmaz. Hoca "bu konu dışı" diyebilir, o yüzden riskli.</p>
-</div>
-</div>
-</section>
-
-<section class="band foot">
-<div class="wrap">
-Künyeler ve atıf sayıları Crossref veritabanından alındı (10 Aralık 2026). Zorluk puanları bizim tahminimiz. Makaleleri açmak için DOI linkine okul ağından ya da YTÜ kütüphanesinin uzaktan erişim hizmetinden girin.
-</div>
-</section>
-
+<section class="band top"><div class="wrap">
+<h1>Soft malzeme sunumu: hangisini seçelim?</h1>
+<p>MSE4911 Functional Materials grup sunumu için yedi malzeme türü ve her biri için anlatılacak birer makale. Tablo en kolaydan en zora sıralı. Benim önerim <b>1 numara: tough hydrogel</b>. Herkes bir numara söylesin, çoğunluk hangisini seçerse onu yapalım.</p>
+</div></section>
+<section class="band"><div class="wrap">
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Malzeme</th><th>Nasıl çalışır</th><th>Nerede kullanılır</th><th>Anlatılacak makale</th><th>Zorluk</th><th>Neden seçilir</th><th>Seçim</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<p class="foot">Makalelerin hepsi orijinal araştırma makalesi ve künyelerinin tamamı Crossref'te doğrulandı (10 Aralık 2026). Atıf sayıları Crossref'ten alındı. Zorluk puanları tahmini. DOI linklerini okul ağından açın.</p>
+</div></section>
 <script>
 {
-const P=[
-{id:'gel',best:true,tag:'Önerilen',name:'Tough hydrogels',tr:'Tok hidrojeller',
- cite:'Sun, J.-Y., Zhao, X., Illeperuma, W. R. K., Chaudhuri, O., Oh, K. H., Mooney, D. J., Vlassak, J. J., Suo, Z.',
- title:'Highly stretchable and tough hydrogels',journal:'Nature 489, 133–136 (2012)',doi:'10.1038/nature11409',
- diff:1,diffT:'Kolay',cites:5511,
- idea:'İki ağ birlikte çalışıyor. Alginat ağı (iyonik bağlı, Ca²⁺) zorlanınca kopup enerji yutuyor, poliakrilamid ağı (kovalent bağlı) jeli bir arada tutuyor.',
- why:['Boyunun yaklaşık 20 katına uzuyor, çentikliyken bile','Fracture toughness (kırılma tokluğu) konusu, malzemeciye tanıdık','Fotoğrafları ve grafikleri doğrudan slayta konur'],
- link:'Mekanik özellikler ve tokluk derslerine bağlanıyor',
- risk:'Fracture energy ölçüm yöntemi (pure shear test) biraz açıklama ister.'},
-{id:'smp',tag:'Güçlü aday',name:'Shape memory polymers',tr:'Şekil hafızalı polimerler',
- cite:'Lendlein, A., Langer, R.',
- title:'Biodegradable, elastic shape-memory polymers for potential biomedical applications',journal:'Science 296, 1673–1676 (2002)',doi:'10.1126/science.1066102',
- diff:2,diffT:'Kolay–orta',cites:2037,
- idea:'Malzeme T_trans üstünde şekillendirilip soğutularak geçici şekle kilitleniyor. Tekrar ısıtılınca switching segment (anahtar segment) gevşiyor ve kalıcı şekline dönüyor.',
- why:['Vücut sıcaklığında kendi kendine düğüm atan dikiş ipliği çok akılda kalıcı','NiTi gibi şekil hafızalı alaşımlarla karşılaştırma slaytı yapılabilir','Biomedical Materials dersiyle de örtüşüyor'],
- link:'Metalurji tarafına en iyi bağlanan seçenek (SMA ile kıyas)',
- risk:'Sentez kısmında polimer kimyası var, yüzeysel geçilebilir.'},
-{id:'heal',tag:'Yedek',name:'Self-healing rubber',tr:'Kendini onaran kauçuk',
- cite:'Cordier, P., Tournilhac, F., Soulié-Ziakovic, C., Leibler, L.',
- title:'Self-healing and thermoreversible rubber from supramolecular assembly',journal:'Nature 451, 977–980 (2008)',doi:'10.1038/nature06669',
- diff:3,diffT:'Orta',cites:2980,
- idea:'Zincirler kovalent bağlar yerine hidrojen bağlarıyla bir arada duruyor. Kesilen parçalar oda sıcaklığında birbirine bastırılınca bağlar yeniden kuruluyor.',
- why:['Fikri herkesin anlayacağı kadar sezgisel','Kesip yapıştırma deneyi sunumda etkileyici durur','Konu güncel: kendini onaran malzemeler'],
- link:'Polimer yapısı ve bağ türlerine bağlanıyor',
- risk:'Supramolecular chemistry (supramoleküler kimya) kısmı diğer ikisinden ağır.'}
+const R=[
+['Tough hydrogel','Tok hidrojel','İki ağ birlikte çalışır. İyonik ağ kopup enerji yutar, kovalent ağ jeli bir arada tutar.','Yapay kıkırdak, yara örtüsü','Sun, Zhao, … Suo','Highly stretchable and tough hydrogels','Nature 489, 133–136 (2012)','10.1038/nature11409',5511,1,'Kolay','Tek fikir, kimyası hafif. Boyunun ~20 katına uzuyor, fotoğrafları çok çarpıcı.'],
+['Shape memory polymer','Şekil hafızalı polimer','Isıtılıp şekil verilir, soğutulunca geçici şekle kilitlenir, tekrar ısıtılınca eski şekline döner.','Stent, kendi düğümünü atan dikiş','Lendlein, Langer','Biodegradable, elastic shape-memory polymers for potential biomedical applications','Science 296, 1673–1676 (2002)','10.1126/science.1066102',2037,2,'Kolay','NiTi (şekil hafızalı alaşım) ile kıyaslanır, metalurjiye en yakın konu.'],
+['Self-healing elastomer','Kendini onaran kauçuk','Zincirler hidrojen bağlarıyla tutunur. Kesilen parçalar bastırılınca bağlar yeniden kurulur.','Kaplamalar, esnek elektronik','Cordier, Tournilhac, Soulié-Ziakovic, Leibler','Self-healing and thermoreversible rubber from supramolecular assembly','Nature 451, 977–980 (2008)','10.1038/nature06669',2980,3,'Orta','Kes-yapıştır fikri herkesin anlayacağı kadar sezgisel. Kimya kısmı biraz ağır.'],
+['Dielectric elastomer','Dielektrik elastomer','İki elektrot arasındaki yumuşak film, voltaj verilince incelir ve yana doğru genişler.','Yapay kas, soft robot','Pelrine, Kornbluh, Pei, Joseph','High-speed electrically actuated elastomers with strain greater than 100%','Science 287, 836–839 (2000)','10.1126/science.287.5454.836',3079,3,'Orta','Dersin dielektrik konusuyla (permittivity) birebir örtüşüyor.'],
+['Ionic conductor gel','İyonik iletken jel','Tuzlu su içeren jel elektriği iyonlarla iletir. Esnek ve şeffaf elektrot olarak çalışır.','Şeffaf hoparlör, yapay deri','Keplinger, Sun, Foo, Rothemund, Whitesides, Suo','Stretchable, transparent, ionic conductors','Science 341, 984–987 (2013)','10.1126/science.1240228',1748,3,'Orta','Elektriksel iletim konusuna bağlanıyor. Şeffaf hoparlör demosu etkileyici.'],
+['Magnetic soft material','Manyetik yumuşak malzeme','Elastomere mıknatıslı parçacıklar eklenip 3D basılır. Dış manyetik alanla saniyede şekil değiştirir.','Soft robot, tıbbi mikro cihaz','Kim, Yuk, Zhao, Chester, Zhao','Printing ferromagnetic domains for untethered fast-transforming soft materials','Nature 558, 274–279 (2018)','10.1038/s41586-018-0185-0',2202,4,'Orta–zor','Manyetik malzemeler konusuna bağlanıyor. Videoları çok etkileyici ama makale 6 sayfa.'],
+['Liquid crystal elastomer','Sıvı kristal elastomer','Moleküller belli yönde dizilir. Isıtılınca düzen bozulur ve malzeme programlandığı gibi şekil değiştirir.','Isıyla çalışan aktüatör','Ware, McConney, Wie, Tondiglia, White','Voxelated liquid crystal elastomers','Science 347, 982–984 (2015)','10.1126/science.1261019',1182,5,'Zor','Kısa ama sıvı kristal fiziği gerektiriyor. Anlatması en zoru.']
 ];
-const max=Math.max(...P.map(p=>p.cites));
-
-const pics={
-gel:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" aria-label="İki ağlı hidrojelin gerilmesi">
-<g class="stretch" style="transform-origin:160px 100px">
-${[50,85,120,155].map((y,i)=>`<path d="M40 ${y} ${Array.from({length:12},(_,k)=>`Q${52+k*20} ${y+(k%2?-14:14)} ${62+k*20} ${y}`).join(' ')}" fill="none" stroke="var(--chain)" stroke-width="4" stroke-linecap="round"/>`).join('')}
-${[[70,67],[130,102],[190,67],[250,102],[100,137],[220,137],[160,67],[280,137]].map(([x,y],i)=>`<line x1="${x}" y1="${y-10}" x2="${x}" y2="${y+10}" stroke="var(--ion)" stroke-width="3" stroke-dasharray="${i%3==0?'3 5':'0'}"/><circle cx="${x}" cy="${y}" r="6" fill="var(--ion)"/>`).join('')}
-</g>
-<path d="M14 100h18M306 100h-18" stroke="var(--ink)" stroke-width="3"/>
-<path d="M32 100l-10-6v12zM288 100l10-6v12z" fill="var(--ink)"/>
-<text x="160" y="190" text-anchor="middle" fill="var(--ink)">iyonik bağlar kopar, zincirler tutar</text>
-</svg>`,
-smp:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" aria-label="Şekil hafızalı polimerin şekil değişimi">
-<rect x="22" y="70" width="80" height="16" rx="8" fill="var(--chain)"/>
-<path d="M120 78h28" stroke="var(--ink)" stroke-width="3"/><path d="M156 78l-10-6v12z" fill="var(--ink)"/>
-<path d="M172 96c0-40 60-40 60-8s-44 30-44 0 34-30 46-10" fill="none" stroke="var(--chain)" stroke-width="16" stroke-linecap="round"/>
-<path d="M236 130c-30 40-120 40-150 6" fill="none" stroke="var(--pick)" stroke-width="3"/><path d="M86 136l2 12 9-8z" fill="var(--pick)"/>
-<text x="62" y="58" text-anchor="middle" fill="var(--ink)">kalıcı şekil</text>
-<text x="208" y="40" text-anchor="middle" fill="var(--ink)">geçici şekil</text>
-<text x="160" y="186" text-anchor="middle" fill="var(--pick)">ısıt (T &gt; T_trans): geri döner</text>
-</svg>`,
-heal:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet" aria-label="Hidrojen bağlarıyla kendini onaran kauçuk">
-<path d="M30 60h110l-12 30 12 30H30z" fill="var(--chain)"/>
-<path d="M290 60H180l-12 30 12 30h110z" fill="var(--chain)" opacity=".85"/>
-${[66,78,90,102,114].map(y=>`<path d="M${140-(Math.abs(y-90)/30)*12+4} ${y}h${16+((Math.abs(y-90)/30)*24)-8}" stroke="var(--pick)" stroke-width="3" stroke-dasharray="3 4"/>`).join('')}
-<text x="160" y="152" text-anchor="middle" fill="var(--ink)">kesik yüzeyler bastırılır</text>
-<text x="160" y="174" text-anchor="middle" fill="var(--pick)">hidrojen bağları yeniden kurulur</text>
-</svg>`};
-
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('cards').innerHTML=P.map(p=>`
-<article class="card${p.best?' best':''}">
-<div class="pic">${pics[p.id]}<span class="tag${p.best?'':' alt'}">${esc(p.tag)}</span></div>
-<div class="head"><h2>${esc(p.name)}</h2><p class="tr">${esc(p.tr)}</p></div>
-<div class="cite"><span class="lbl">Makale</span>${esc(p.cite)} <i>“${esc(p.title)}”</i>, ${esc(p.journal)}.<br><a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">doi.org/${esc(p.doi)}</a> <span class="ok">Crossref ✓</span></div>
-<div><span class="lbl">Zorluk</span><div class="meter">${[1,2,3,4,5].map(i=>`<span class="${i<=p.diff?'on':''}"></span>`).join('')}<em>${esc(p.diffT)}</em></div></div>
-<div><span class="lbl">Atıf sayısı</span><span class="cnt">${p.cites.toLocaleString('tr-TR')}</span><div class="bar"><i style="width:${(p.cites/max*100).toFixed(0)}%"></i></div></div>
-<div class="why"><span class="lbl">Ana fikir</span>${esc(p.idea)}</div>
-<div class="why"><span class="lbl">Neden seçilir</span><ul>${p.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul></div>
-<div class="why"><span class="lbl">Dersle bağlantı</span>${esc(p.link)}</div>
-<div class="why risk"><span class="lbl">Zor kısmı</span>${esc(p.risk)}</div>
-</article>`).join('');
+document.getElementById('rows').innerHTML=R.map((r,i)=>`<tr class="${i?'':'best'}">
+<td class="n">${i+1}</td>
+<td><div class="m">${esc(r[0])}<small>${esc(r[1])}</small></div>${i?'':'<span class="badge">Önerilen</span>'}</td>
+<td>${esc(r[2])}</td>
+<td>${esc(r[3])}</td>
+<td class="cite">${esc(r[4])}, <i>“${esc(r[5])}”</i>, ${esc(r[6])}<br><a class="doi" href="https://doi.org/${esc(r[7])}" target="_blank" rel="noopener">doi.org/${esc(r[7])}</a> · ${r[8].toLocaleString('tr-TR')} atıf</td>
+<td><div class="d">${[1,2,3,4,5].map(k=>`<span class="${k<=r[9]?'on':''}"></span>`).join('')}</div><span class="dl">${esc(r[10])}</span></td>
+<td>${esc(r[11])}</td>
+<td><div class="box"></div></td>
+</tr>`).join('');
 }
 </script>
 </body>
