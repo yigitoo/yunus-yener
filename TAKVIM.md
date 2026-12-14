@@ -4,6 +4,7 @@
 
 | Tarih | Ders | Etkinlik | Durum |
 |-------|------|----------|-------|
+| 14.12.2026 19:00 | MSE4931 Ferroalloy | Vize 2 (FeB, FeTi, FeW) | 🟡 |
 
 ## Bahar 2027
 
