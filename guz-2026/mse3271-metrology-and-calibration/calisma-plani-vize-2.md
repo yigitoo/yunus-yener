@@ -2,7 +2,7 @@
 
 > Kapsam (Yunus, 15.12.2026): **sadece** Lecture 7 (mikrometre + açı/alan ölçümü), basınç ve sıcaklık.
 > Sınav tarihi: **bilinmiyor**.
-> ⚠️ Gelen `8_temperature.pdf` dosyası `pressure.pdf` ile **birebir aynı** (içinde sıcaklık yok). Doğru sıcaklık slaytı bekleniyor.
+> Sıcaklık slaytı geldi (50 slayt, ikinci gönderim).
 
 ## Hocanın sınav formatı (1. vize, 18.11.2026 kağıdından)
 
@@ -23,7 +23,7 @@ OTURUM 1  Mikrometre ★★          PDF 7, slayt 2–39    → türler, hassasi
 OTURUM 2  Açı ölçümü ★           PDF 7, slayt 40–71   → derece/dakika/saniye, iletkiler, verniyerli iletki OKUMA
 OTURUM 3  Sine bar + diğerleri   PDF 7, slayt 72–93   → sine bar (sin θ = h/L), planimetre, gönye, komparatör, klinometre
 OTURUM 4  Basınç ★               Basınç PDF, 27 slayt → birimler/dönüşüm, statik-dinamik, cihazlar, manometreler (P = ρgh), Bourdon
-OTURUM 5  Sıcaklık               (slayt bekleniyor)
+OTURUM 5  Sıcaklık ★              Sıcaklık PDF, 50 slayt → ölçekler, mekanik sensörler (bimetal, sıvılı, dolgulu), pirometre, RTD (R = R₀(1+αT)), termistör, IC sensör, termokupl (Seebeck)
 OTURUM 6  Tekrar + deneme         CS'ler + çıkmış final kağıdındaki ilgili sorular (sine bar, klinometre, manometre, eğik manometre, sıcaklık)
 ```
 
@@ -41,11 +41,11 @@ OTURUM 6  Tekrar + deneme         CS'ler + çıkmış final kağıdındaki ilgil
 | 2 | Açı ölçümü | PDF 7 s.40–71 | ⏳ | ⏳ |
 | 3 | Sine bar, planimetre, diğerleri | PDF 7 s.72–93 | ⏳ | ⏳ |
 | 4 | Basınç | Basınç PDF | ⏳ | ⏳ |
-| 5 | Sıcaklık | slayt bekleniyor | ⏸ | ⏸ |
+| 5 | Sıcaklık | Sıcaklık PDF (50 slayt) | ⏳ | ⏳ |
 | 6 | Tekrar + deneme | hepsi | ⏳ | ⏳ |
 
 ## Netleşmesi gerekenler
 
-- [ ] Doğru **sıcaklık** slaytı (gelen dosya basınç slaytının kopyası)
+- [x] Sıcaklık slaytı geldi
 - [ ] 2. vize **tarihi**
 - [ ] Çıkmış final kağıdında **kuvvet (load cell)** ve **nem (humidity)** soruları var; bu konular 2. vizeye dahil mi?

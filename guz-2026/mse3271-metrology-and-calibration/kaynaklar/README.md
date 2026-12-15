@@ -30,7 +30,7 @@
 | 6 | 6_MSE3271_Lecture-6_NED.pdf | Measurement equipments in part manufacturing: yöntemler, Go/No-Go, vernier caliper |
 | 7 | 7_micrometer.pdf | Lecture 7 (93 slayt): mikrometre türleri ve okuma (2–39), açı ölçümü ve verniyerli iletki (40–71), planimetre (72–79), sine bar, gönye, komparatör, klinometre (80–93) |
 | 8 | pressure.pdf | Basınç (27 slayt): birimler, statik/dinamik, Bourdon, strain/quartz/piezoresistive gage, manometreler |
-| 8 | 8_temperature.pdf | ⚠️ Gelen dosya pressure.pdf ile birebir aynı; doğru sıcaklık slaytı bekleniyor |
+| 8 | 8_temperature.pdf | Sıcaklık (50 slayt): ısı transferi, tarihçe, sıcaklık ölçekleri, bimetal/sıvılı/dolgulu termometreler, pirometre, RTD, termistör (Steinhart-Hart), IC sensör, termokupl (Seebeck, buz banyosu) |
 
 ## Makaleler / Standartlar
 
