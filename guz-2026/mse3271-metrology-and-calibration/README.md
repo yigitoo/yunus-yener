@@ -9,7 +9,7 @@
 | **Gün / Saat / Derslik** | Çarşamba 11:00–12:50 · KMF KMB-317 |
 | **Ofis saati / iletişim** | |
 | **Kaynak kitap** | Regtien et al., *Measurement Science for Engineers*; JCGM 200:2008 (VIM) — (detay: [kaynaklar](kaynaklar/README.md)) |
-| **Çalışma planı** | [calisma-plani.md](calisma-plani.md) |
+| **Çalışma planı** | [1. vize](calisma-plani.md) · [2. vize](calisma-plani-vize-2.md) |
 
 ## Değerlendirme
 

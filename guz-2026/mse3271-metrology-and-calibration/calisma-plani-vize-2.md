@@ -1,0 +1,39 @@
+# MSE3271 — 2. Vize Çalışma Planı
+
+> Kapsam (Yunus, 15.12.2026): **sadece** Lecture 7 (mikrometre + açı/alan ölçümü), basınç ve sıcaklık.
+> Sınav tarihi: **bilinmiyor**.
+> ⚠️ Gelen `8_temperature.pdf` dosyası `pressure.pdf` ile **birebir aynı** (içinde sıcaklık yok). Doğru sıcaklık slaytı bekleniyor.
+
+## Şema
+
+```
+OTURUM 1  Mikrometre ★★          PDF 7, slayt 2–39    → türler, hassasiyet, OKUMA (çıkmışta 5 soru)
+OTURUM 2  Açı ölçümü ★           PDF 7, slayt 40–71   → derece/dakika/saniye, iletkiler, verniyerli iletki OKUMA
+OTURUM 3  Sine bar + diğerleri   PDF 7, slayt 72–93   → sine bar (sin θ = h/L), planimetre, gönye, komparatör, klinometre
+OTURUM 4  Basınç ★               Basınç PDF, 27 slayt → birimler/dönüşüm, statik-dinamik, cihazlar, manometreler (P = ρgh), Bourdon
+OTURUM 5  Sıcaklık               (slayt bekleniyor)
+OTURUM 6  Tekrar + deneme         CS'ler + çıkmış final kağıdındaki ilgili sorular (sine bar, klinometre, manometre, eğik manometre, sıcaklık)
+```
+
+## Her oturumda
+
+1. Orta uzunlukta anlatım (önemli konu → açıklama + formül + çözümlü örnek)
+2. 3–5 soru, Yunus çözer
+3. Cheat sheet PDF (`sinavlar/cs-lecture-...pdf`): kart tasarımı, mini test + cevap anahtarı
+
+## Durum
+
+| # | Konu | Kaynak | Anlatım | CS |
+|---|------|--------|---------|----|
+| 1 | Mikrometre | PDF 7 s.2–39 | ⏳ | ⏳ |
+| 2 | Açı ölçümü | PDF 7 s.40–71 | ⏳ | ⏳ |
+| 3 | Sine bar, planimetre, diğerleri | PDF 7 s.72–93 | ⏳ | ⏳ |
+| 4 | Basınç | Basınç PDF | ⏳ | ⏳ |
+| 5 | Sıcaklık | slayt bekleniyor | ⏸ | ⏸ |
+| 6 | Tekrar + deneme | hepsi | ⏳ | ⏳ |
+
+## Netleşmesi gerekenler
+
+- [ ] Doğru **sıcaklık** slaytı (gelen dosya basınç slaytının kopyası)
+- [ ] 2. vize **tarihi**
+- [ ] Çıkmış final kağıdında **kuvvet (load cell)** ve **nem (humidity)** soruları var; bu konular 2. vizeye dahil mi?

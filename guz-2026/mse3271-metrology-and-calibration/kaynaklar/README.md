@@ -28,6 +28,9 @@
 | 3 | 3_MES_2721_Lecture_Notes_3_2026(s).pdf | Measurement Techniques and Evaluation: measurement types (direct/indirect, absolute/comparative, static/dynamic), measurement results, true/conventional quantity value, uncertainty Type A/B, measuring devices ve özellikleri (resolution, sensitivity, measuring interval…) (iki parça tek ders; 123 sayfa) |
 | 4–5 | 4-5__MSE_3271_Lecture-4_5_NED(s).pdf | Measurement Statistics: veri türleri, ölçek (nominal/ordinal/interval/ratio), mean/median/mode, variance, std. deviation, normal dağılım, z-score, z tablosu (iki dosya tek ders; 117 sayfa) |
 | 6 | 6_MSE3271_Lecture-6_NED.pdf | Measurement equipments in part manufacturing: yöntemler, Go/No-Go, vernier caliper |
+| 7 | 7_micrometer.pdf | Lecture 7 (93 slayt): mikrometre türleri ve okuma (2–39), açı ölçümü ve verniyerli iletki (40–71), planimetre (72–79), sine bar, gönye, komparatör, klinometre (80–93) |
+| 8 | pressure.pdf | Basınç (27 slayt): birimler, statik/dinamik, Bourdon, strain/quartz/piezoresistive gage, manometreler |
+| 8 | 8_temperature.pdf | ⚠️ Gelen dosya pressure.pdf ile birebir aynı; doğru sıcaklık slaytı bekleniyor |
 
 ## Makaleler / Standartlar
 
