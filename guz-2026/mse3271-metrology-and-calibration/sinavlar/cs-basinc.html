@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CS Basinc Tanimlar</title>
+<style>
+:root{
+  --ink:#1b2430; --muted:#5b6673; --line:#dfe5ea; --card:#ffffff; --soft:#f4f7f9;
+  --acc:#b3261e; --acc2:#7f1d1d; --accSoft:#fdecea; --warn:#b4471b; --warnSoft:#fdf1ea; --star:#b3261e;
+}
+@page{size:A4;margin:11mm 10mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter","Inter Display",system-ui,sans-serif;font-size:8.6pt;line-height:1.38;color:var(--ink);background:#fff}
+.hero{background:linear-gradient(120deg,var(--acc2),var(--acc));color:#fff;border-radius:9px;padding:11px 15px 10px;margin-bottom:9px}
+.hero .kick{font-size:7.2pt;letter-spacing:.14em;opacity:.85;text-transform:uppercase}
+.hero h1{font-family:"Inter Display","Inter",sans-serif;font-size:19pt;margin:2px 0 3px;font-weight:800}
+.hero .src{font-size:8pt;opacity:.92}
+.sec{display:flex;align-items:center;gap:7px;margin:11px 0 6px;border-bottom:1px solid var(--line);padding-bottom:3px;break-after:avoid}
+.sec .b{background:var(--acc);color:#fff;font-weight:800;font-size:8pt;width:17px;height:17px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.sec h2{font-family:"Inter Display","Inter",sans-serif;font-size:11.5pt;margin:0;color:var(--acc2)}
+.star{color:var(--star)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.span{grid-column:1/-1}
+.card{border:1px solid var(--line);border-radius:7px;padding:6px 8px 6px;background:var(--card);break-inside:avoid}
+.card.top{border-top:3px solid var(--acc)}
+.card h3{font-size:8.9pt;margin:0 0 4px;color:var(--acc);display:flex;align-items:baseline;gap:5px}
+.card h3 .ref{margin-left:auto;font-weight:500;color:var(--muted);font-size:7.2pt;white-space:nowrap}
+p{margin:2px 0}
+ul{margin:2px 0;padding-left:14px} li{margin:1px 0}
+table{width:100%;border-collapse:collapse;margin:3px 0}
+th{background:var(--accSoft);color:var(--acc2);text-align:left;font-weight:700;padding:2.5px 5px;font-size:8pt}
+td{padding:2.5px 5px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.kv td:first-child{width:23%;font-weight:700;color:var(--acc2);font-size:7.6pt;text-transform:uppercase;letter-spacing:.02em}
+.tree{font-family:"DejaVu Sans Mono",monospace;font-size:7.4pt;background:var(--soft);border-radius:5px;padding:5px 7px;white-space:pre;line-height:1.3;margin:3px 0}
+.f{font-family:"DejaVu Sans Mono",monospace;font-size:7.9pt;background:var(--soft);border-left:3px solid var(--acc);border-radius:3px;padding:4px 7px;margin:3px 0;white-space:pre-wrap}
+.tpl{font-family:"DejaVu Sans Mono",monospace;font-size:7.5pt;background:#fff;border:1px dashed #b9c6cf;border-radius:4px;padding:4px 7px;margin:3px 0;white-space:pre}
+.note{background:var(--warnSoft);border-left:3px solid var(--warn);border-radius:3px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.tip{background:var(--accSoft);border-radius:4px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.trap{border:1px solid #f0c8b3;background:var(--warnSoft);border-radius:7px;padding:6px 9px;break-inside:avoid}
+.trap h3{color:var(--warn);margin:0 0 3px;font-size:9pt}
+.quiz ol{padding-left:17px;margin:2px 0} .quiz li{margin:2.5px 0}
+.ans td:first-child{width:18px;font-weight:800;color:var(--acc)}
+b{font-weight:700}
+.pb{break-before:page}
+.foot{margin-top:7px;text-align:center;color:var(--muted);font-size:7pt}
+sub,sup{font-size:.72em}
+</style>
+<style>body{font-size:7.3pt;line-height:1.25}.hero{padding:8px 13px 7px;margin-bottom:6px}.hero h1{font-size:16pt}.card{padding:5px 7px}.card h3{margin-bottom:2px}.cols{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;grid-auto-flow:column;gap:6px;align-items:stretch}.cols>.card{margin:0;break-inside:avoid}td{padding:1.5px 4px}.split{break-inside:auto!important}td.th{width:54px;padding:2px;text-align:center;vertical-align:middle}td.th img{max-width:52px;max-height:24px;display:block;margin:1px auto;border-radius:3px}.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:6px}.galt{grid-column:1/-1;font-weight:700;color:var(--acc);font-size:8pt;border-top:1px solid var(--line);padding-top:4px}.gal figure{margin:0;text-align:center;border:1px solid var(--line);border-radius:4px;padding:2px}.gal img{max-width:100%;height:46px;object-fit:contain;display:block;margin:0 auto}.gal figcaption{font-size:6.8pt;font-weight:700;color:var(--acc2)}.pics{display:flex;gap:6px;justify-content:center;align-items:center}.pics img{max-width:49%;object-fit:contain;border:1px solid var(--line);border-radius:4px}.cap{font-size:6.8pt;color:var(--muted);text-align:center;margin-top:2px}</style></head><body>
+<div class="hero">
+  <div class="kick">MSE3271 · Metrology and Calibration · 2. vize</div>
+  <h1>CS · Pressure · Tanımlar</h1>
+  <div class="src">Basınç PDF'i, slayt 1–27 · her terim tek cümle · <b>bold</b> = sınavda yakalanacak kelime · resimler hocanın slaytlarından</div>
+</div>
+
+<div class="cols">
+
+<div class="card">
+  <h3>Bourdon tube (Bourdon tüpü) <span class="ref">slayt 10, 24–25</span></h3>
+  <div class="pics"><img src="cs-img/pr-bourdon-labeled.jpg" style="height:118px"><img src="cs-img/pr-bourdon-types.jpg" style="height:118px"></div>
+  <p class="cap">Sol: <b>original / deformed state</b>, <b>indicating needle</b> · Sağ: <b>C-type</b>, <b>helical</b>, <b>spiral</b></p>
+</div>
+
+<div class="card">
+  <h3>Pressure basics <span class="ref">slayt 2–5</span></h3>
+  <table class="kv">
+    <tr><td>Pressure</td><td><b>Force per unit area</b> (normal force), exerted by a fluid on a surface: <b>P = F / A</b>. (basınç)</td></tr>
+    <tr><td>Units</td><td><b>Pa = N/m²</b> · <b>bar = 10⁵ Pa = 100 kPa</b> · <b>mbar = 100 Pa = 1 hPa</b> · <b>psi = lbf/in²</b> · mmHg (Torr), inHg. (h = hecto = ×100)</td></tr>
+    <tr><td>1 atm</td><td>= <b>101.3 kPa</b> = <b>14.7 psi</b> = <b>760 mmHg</b> = 29.92 inHg = <b>10.3 m water</b> = <b>1013 mbar</b></td></tr>
+    <tr><td>Absolute</td><td><b>P<sub>abs</sub> = P<sub>atm</sub> + P<sub>gage</sub></b>. (mutlak basınç)</td></tr>
+    <tr><td>Gage pressure</td><td>Pressure <b>above atmospheric</b>, shown by the gauge. (gösterge basıncı)</td></tr>
+    <tr><td>Slayt hatası</td><td>Slayt 5'te "1 bar = 100 Pa" yazıyor; doğrusu <b>1 bar = 100 kPa</b> (slayt 3).</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Static / dynamic / total + classification <span class="ref">slayt 6–9</span></h3>
+  <table class="kv">
+    <tr><td>Static</td><td>Force is <b>constant</b>; fluid <b>at rest</b>; measured <b>perpendicular</b> to the surface, <b>independent of flow direction</b>. (statik)</td></tr>
+    <tr><td>Dynamic</td><td>Force is <b>varying</b>; caused by <b>fluid movement</b>; measured <b>parallel to flow</b>, <b>depends on velocity</b>. (dinamik)</td></tr>
+    <tr><td>Total</td><td>= <b>stagnation pressure</b> = <b>static + dynamic</b>. (toplam / durma basıncı)</td></tr>
+    <tr><td>Mechanical · static</td><td><b>Manometer</b>: U-tube, well type, inclined</td></tr>
+    <tr><td>Mechanical · dynamic</td><td><b>Force summing devices</b>: <b>diaphragm</b> (flat, corrugated, capsule) · <b>bellows</b> · <b>Bourdon tube</b> (C-type, helical, spiral)</td></tr>
+    <tr><td>Electromechanical</td><td><b>Potentiometer</b>, <b>photoelectric</b>, <b>capacitive</b>, <b>piezoelectric</b>, <b>inductive</b></td></tr>
+    <tr><td>Bourdon tube</td><td><b>Elastic transducer</b>; one end <b>fixed and open</b> (pressure in), other end <b>free and closed</b>; bent like a <b>circular arc</b>; <b>non-circular cross-section</b>.</td></tr>
+    <tr><td>Bourdon (+)</td><td><b>High pressure</b>, <b>low cost</b>, <b>simple construction</b>, good accuracy <b>except at low pressure</b>.</td></tr>
+    <tr><td>Bourdon (−)</td><td>Susceptible to <b>shock and vibration</b>, <b>hysteresis</b>; <b>low spring gradient</b> limits precision use to <b>3 N/mm²</b>.</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Manometer (manometre) <span class="ref">slayt 14–23</span></h3>
+  <div class="pics"><img src="cs-img/pr-u-tube-labeled.jpg" style="height:118px"><img src="cs-img/pr-piezometer.jpg" style="height:118px"></div>
+  <p class="cap">Sol: <b>U-tube</b>: unknown pressure, fluid of interest, reference fluid, <b>gage pressure ΔP = P − P<sub>0</sub> = ρgh</b> · Sağ: <b>piezometer tube</b> on a pipe</p>
+</div>
+
+<div class="card">
+  <h3>Pressure measuring devices <span class="ref">slayt 10–13</span></h3>
+  <table class="kv">
+    <tr><td>Bourdon gage</td><td><b>Change in curvature</b> of the tube ∝ <b>pressure difference</b> inside/outside; <b>tire pressure</b>, tank walls.</td><td class="th"><img src="cs-img/pr-bourdon-gage.jpg"></td></tr>
+    <tr><td>Strain gage</td><td><b>ΔP → ΔResistance → ΔVoltage</b>; <b>internal combustion engines</b>, automotive.</td><td class="th"><img src="cs-img/pr-strain-gage.jpg"></td></tr>
+    <tr><td>Quartz gage</td><td><b>Piezoelectric</b>: <b>ΔP → ΔCharge → ΔVoltage</b>; <b>high accuracy, repeatability, resolution</b> (quartz clock).</td><td class="th"><img src="cs-img/pr-quartz.jpg"></td></tr>
+    <tr><td>Piezoresistive</td><td><b>Digital manometer</b>: ΔP → ΔCharge → <b>ΔResistance</b> → ΔVoltage; <b>small pressure differentials</b> (indoor vs outdoor).</td><td class="th"><img src="cs-img/pr-piezoresistive.jpg"></td></tr>
+  </table>
+  <table style="margin-top:4px">
+    <tr><th>Type of pressure</th><th>Instrument to be used (slayt 27)</th></tr>
+    <tr><td><b>Low pressure</b></td><td><b>Manometer</b></td></tr>
+    <tr><td><b>High and medium</b></td><td>Bourdon tube, diaphragm, bellows gauge</td></tr>
+    <tr><td><b>Low / ultra high vacuum</b></td><td><b>McLeod</b>, <b>thermal conductivity</b>, <b>ionisation</b> gauges</td></tr>
+    <tr><td><b>Very high pressure</b></td><td>Bourdon tube, diaphragm, <b>bulk modulus</b> gauge</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h3>Manometer: definitions <span class="star">★</span></h3>
+  <table class="kv">
+    <tr><td>Manometer</td><td>Measures pressure at a point in a fluid by <b>balancing the column of fluid</b> by the same or another column. (manometre)</td></tr>
+    <tr><td>Principle</td><td><b>Hydrostatic law: ΔP = ρ g h</b> (ρ: density, g: 9.81 m/s², h: height difference).</td></tr>
+    <tr><td>Types</td><td><b>Simple</b>: piezometer, U-tube, single column (vertical, inclined) · <b>Differential</b>: U-tube, inverted U-tube.</td></tr>
+    <tr><td>U-tube</td><td>U-shaped tube filled with <b>manometric fluid</b> (<b>water</b> or <b>mercury</b>): density easily known, <b>do not stick to the tube</b>.</td></tr>
+    <tr><td>Simple</td><td>Glass tube, one end to the <b>measuring point</b>, other end <b>open to atmosphere</b>.</td></tr>
+    <tr><td>Piezometer</td><td><b>Simplest manometer</b>; glass tube in the <b>wall of a vessel or pipe</b>; <b>moderate liquid pressures</b>.</td></tr>
+    <tr><td>Inclined</td><td>One arm <b>inclined at a small angle</b> → small vertical change = large displacement → <b>higher sensitivity</b>.</td></tr>
+    <tr><td>Advantages</td><td><b>Easy to fabricate, inexpensive</b>, <b>good accuracy</b>, <b>high sensitivity</b>, little maintenance, <b>low pressure / low differential pressure</b>.</td></tr>
+  </table>
+  <div class="pics" style="margin-top:3px"><img src="cs-img/pr-manometer-types.jpg" style="height:44px"></div>
+</div>
+
+</div>
+</body></html>
