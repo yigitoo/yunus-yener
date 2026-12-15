@@ -48,4 +48,4 @@ OTURUM 6  Tekrar + deneme         CS'ler + çıkmış final kağıdındaki ilgil
 
 - [x] Sıcaklık slaytı geldi
 - [ ] 2. vize **tarihi**
-- [ ] Çıkmış final kağıdında **kuvvet (load cell)** ve **nem (humidity)** soruları var; bu konular 2. vizeye dahil mi?
+- [x] Kuvvet ve nem 2. vizede yok (geçen yılın finalinde vardı); kapsam sadece PDF 7, basınç, sıcaklık
