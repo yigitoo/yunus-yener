@@ -23,7 +23,7 @@ OTURUM 1  Mikrometre ★★          PDF 7, slayt 2–39    → türler, hassasi
 OTURUM 2  Açı ölçümü ★           PDF 7, slayt 40–71   → derece/dakika/saniye, iletkiler, verniyerli iletki OKUMA
 OTURUM 3  Sine bar + diğerleri   PDF 7, slayt 72–93   → sine bar (sin θ = h/L), planimetre, gönye, komparatör, klinometre
 OTURUM 4  Basınç ★               Basınç PDF, 27 slayt → birimler/dönüşüm, statik-dinamik, cihazlar, manometreler (P = ρgh), Bourdon
-OTURUM 5  Sıcaklık ★              Sıcaklık PDF, 50 slayt → ölçekler, mekanik sensörler (bimetal, sıvılı, dolgulu), pirometre, RTD (R = R₀(1+αT)), termistör, IC sensör, termokupl (Seebeck)
+OTURUM 5  Sıcaklık ★              Sıcaklık PDF, 50 slayt → ölçekler, mekanik sensörler (bimetal, sıvılı, dolgulu), pirometre, RTD (R = R₀[1 + α(T − T₀)], Pt: α = 0.00385 /°C), termistör, IC sensör, termokupl (Seebeck)
 OTURUM 6  Tekrar + deneme         CS'ler + çıkmış final kağıdındaki ilgili sorular (sine bar, klinometre, manometre, eğik manometre, sıcaklık)
 ```
 
