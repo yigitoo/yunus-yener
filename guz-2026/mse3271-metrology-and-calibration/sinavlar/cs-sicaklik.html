@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CS Sicaklik Tanimlar</title>
+<style>
+:root{
+  --ink:#1b2430; --muted:#5b6673; --line:#dfe5ea; --card:#ffffff; --soft:#f4f7f9;
+  --acc:#b3261e; --acc2:#7f1d1d; --accSoft:#fdecea; --warn:#b4471b; --warnSoft:#fdf1ea; --star:#b3261e;
+}
+@page{size:A4;margin:11mm 10mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter","Inter Display",system-ui,sans-serif;font-size:8.6pt;line-height:1.38;color:var(--ink);background:#fff}
+.hero{background:linear-gradient(120deg,var(--acc2),var(--acc));color:#fff;border-radius:9px;padding:11px 15px 10px;margin-bottom:9px}
+.hero .kick{font-size:7.2pt;letter-spacing:.14em;opacity:.85;text-transform:uppercase}
+.hero h1{font-family:"Inter Display","Inter",sans-serif;font-size:19pt;margin:2px 0 3px;font-weight:800}
+.hero .src{font-size:8pt;opacity:.92}
+.sec{display:flex;align-items:center;gap:7px;margin:11px 0 6px;border-bottom:1px solid var(--line);padding-bottom:3px;break-after:avoid}
+.sec .b{background:var(--acc);color:#fff;font-weight:800;font-size:8pt;width:17px;height:17px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.sec h2{font-family:"Inter Display","Inter",sans-serif;font-size:11.5pt;margin:0;color:var(--acc2)}
+.star{color:var(--star)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.span{grid-column:1/-1}
+.card{border:1px solid var(--line);border-radius:7px;padding:6px 8px 6px;background:var(--card);break-inside:avoid}
+.card.top{border-top:3px solid var(--acc)}
+.card h3{font-size:8.9pt;margin:0 0 4px;color:var(--acc);display:flex;align-items:baseline;gap:5px}
+.card h3 .ref{margin-left:auto;font-weight:500;color:var(--muted);font-size:7.2pt;white-space:nowrap}
+p{margin:2px 0}
+ul{margin:2px 0;padding-left:14px} li{margin:1px 0}
+table{width:100%;border-collapse:collapse;margin:3px 0}
+th{background:var(--accSoft);color:var(--acc2);text-align:left;font-weight:700;padding:2.5px 5px;font-size:8pt}
+td{padding:2.5px 5px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.kv td:first-child{width:23%;font-weight:700;color:var(--acc2);font-size:7.6pt;text-transform:uppercase;letter-spacing:.02em}
+.tree{font-family:"DejaVu Sans Mono",monospace;font-size:7.4pt;background:var(--soft);border-radius:5px;padding:5px 7px;white-space:pre;line-height:1.3;margin:3px 0}
+.f{font-family:"DejaVu Sans Mono",monospace;font-size:7.9pt;background:var(--soft);border-left:3px solid var(--acc);border-radius:3px;padding:4px 7px;margin:3px 0;white-space:pre-wrap}
+.tpl{font-family:"DejaVu Sans Mono",monospace;font-size:7.5pt;background:#fff;border:1px dashed #b9c6cf;border-radius:4px;padding:4px 7px;margin:3px 0;white-space:pre}
+.note{background:var(--warnSoft);border-left:3px solid var(--warn);border-radius:3px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.tip{background:var(--accSoft);border-radius:4px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.trap{border:1px solid #f0c8b3;background:var(--warnSoft);border-radius:7px;padding:6px 9px;break-inside:avoid}
+.trap h3{color:var(--warn);margin:0 0 3px;font-size:9pt}
+.quiz ol{padding-left:17px;margin:2px 0} .quiz li{margin:2.5px 0}
+.ans td:first-child{width:18px;font-weight:800;color:var(--acc)}
+b{font-weight:700}
+.pb{break-before:page}
+.foot{margin-top:7px;text-align:center;color:var(--muted);font-size:7pt}
+sub,sup{font-size:.72em}
+</style>
+<style>body{font-size:7.3pt;line-height:1.25}.hero{padding:8px 13px 7px;margin-bottom:6px}.hero h1{font-size:16pt}.card{padding:5px 7px}.card h3{margin-bottom:2px}.cols{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;grid-auto-flow:column;gap:6px;align-items:stretch}.cols>.card{margin:0;break-inside:avoid}td{padding:1.5px 4px}.split{break-inside:auto!important}td.th{width:54px;padding:2px;text-align:center;vertical-align:middle}td.th img{max-width:52px;max-height:24px;display:block;margin:1px auto;border-radius:3px}.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:6px}.galt{grid-column:1/-1;font-weight:700;color:var(--acc);font-size:8pt;border-top:1px solid var(--line);padding-top:4px}.gal figure{margin:0;text-align:center;border:1px solid var(--line);border-radius:4px;padding:2px}.gal img{max-width:100%;height:46px;object-fit:contain;display:block;margin:0 auto}.gal figcaption{font-size:6.8pt;font-weight:700;color:var(--acc2)}</style></head><body><style>.pics{display:flex;gap:6px;justify-content:center;align-items:center}.pics img{max-width:49%;object-fit:contain;border:1px solid var(--line);border-radius:4px}body{font-size:8.4pt;line-height:1.3}td.th img{max-width:64px!important;max-height:40px!important}td.th{width:68px!important}</style>
+<div class="hero">
+  <div class="kick">MSE3271 · Metrology and Calibration · 2. vize</div>
+  <h1>CS · Temperature · Tanımlar</h1>
+  <div class="src">Sıcaklık PDF'i, slayt 1–50 · her terim tek cümle · <b>bold</b> = sınavda yakalanacak kelime · resimler hocanın slaytlarından</div>
+</div>
+
+<div class="cols" style="grid-template-rows:auto auto">
+<div class="card">
+  <h3>Temperature: basics and history <span class="ref">slayt 2–8</span></h3>
+  <table class="kv">
+    <tr><td>Temperature</td><td>A <b>scalar quantity that determines the direction of heat flow between two bodies</b>; <b>statistical</b>, <b>difficult</b>, <b>mostly empirical</b> measurement. (sıcaklık)</td></tr>
+    <tr><td>Heat transfer</td><td><b>Conduction</b>, <b>convection</b> (liquid / gas), <b>radiation</b>. (iletim, taşınım, ışınım)</td></tr>
+    <tr><td>Thermal mass</td><td><b>Don't let the measuring device change the temperature</b> of what you measure; <b>response time = f(thermal mass, device)</b>. (ısıl kütle)</td></tr>
+    <tr><td>1600s</td><td><b>Galileo</b>: first sensor, <b>pressure-sensitive</b>, <b>not repeatable</b>.</td></tr>
+    <tr><td>1700s</td><td><b>Fahrenheit</b>: Hg, <b>repeatable</b>, <b>12 × 8 = 96 points</b> · <b>Celsius</b>: <b>100 increments</b> (centigrade).</td></tr>
+    <tr><td>1800s</td><td><b>Thomson (Lord Kelvin)</b>: <b>absolute zero</b> · 1821 <b>Seebeck</b>: thermocouple · <b>Davy</b>: metals have <b>positive temperature coefficient</b>, platinum → RTD.</td></tr>
+    <tr><td>1900s</td><td><b>Thermistor</b>, <b>IC sensor</b>; "degree Kelvin" → kelvin, "centigrade" → Celsius.</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Temperature scales <span class="star">★</span> <span class="ref">slayt 9–10</span></h3>
+  <div class="pics"><img src="cs-img/te-scales.jpg" style="height:120px"></div>
+  <table>
+    <tr><th>Scale</th><th>Absolute zero</th><th>Freezing H₂O</th><th>Boiling H₂O</th></tr>
+    <tr><td><b>Celsius</b></td><td>−273.15</td><td>0</td><td>100</td></tr>
+    <tr><td><b>Kelvin</b></td><td>0</td><td>273.15</td><td>373.15</td></tr>
+    <tr><td><b>Fahrenheit</b></td><td>−459.67</td><td>32</td><td>212</td></tr>
+    <tr><td><b>Rankine</b></td><td>0</td><td>491.67*</td><td>671.67</td></tr>
+  </table>
+  <p><b>K = °C + 273.15</b> · <b>°F = 1.8 °C + 32</b> · "Standard" is better: <b>reliable reference points</b>, easy to understand. <span style="color:var(--muted)">*Slaytta 427.67 yazıyor; doğrusu 491.67.</span></p>
+</div>
+<div class="card">
+  <h3>RTD (Resistance Temperature Detector) <span class="star">★★</span> <span class="ref">slayt 21–29</span></h3>
+  <table class="kv">
+    <tr><td>RTD</td><td>Sensor based on <b>electrical resistance changing with temperature</b>; <b>positive temperature coefficient</b> (R ↑ with T). (direnç termometresi)</td><td class="th" rowspan="2"><img src="cs-img/te-rtd-construction.jpg" style="max-height:60px;max-width:60px"></td></tr>
+    <tr><td>Equation</td><td><b>R = R₀ [1 + a (T − T₀)]</b>; platinum <b>a = 0.00385 /°C</b> → 100 Ω RTD: <b>0.385 Ω/°C</b>; measured with a <b>bridge circuit</b>.</td></tr>
+    <tr><td>Platinum</td><td><b>Most accurate and stable</b>, 0 ~ <b>500 °C</b>, up to <b>800 °C</b>; an <b>absolute</b> temperature device.</td><td class="th"></td></tr>
+    <tr><td>Types</td><td><b>Platinum</b> (widest range, PRT to 1500 °F), <b>nickel</b>, <b>copper</b> (max 400 °F).</td><td class="th"></td></tr>
+    <tr><td>Good material</td><td><b>Stability</b>, <b>linearity</b>, <b>high resistivity</b>, <b>workability</b>.</td><td class="th"></td></tr>
+    <tr><td>(+)</td><td><b>Very high accuracy</b>, <b>stability & reproducibility</b>, <b>interchangeability</b>, close tolerances, <b>narrow spans</b>, <b>remote measurement</b>.</td><td class="th"></td></tr>
+    <tr><td>(−)</td><td><b>Self-heating (I²R)</b>, <b>lead wire resistance</b>, nonlinear, mechanical damage, expensive, noise, not in conducting media, not repairable, needs <b>power supply</b>.</td><td class="th"></td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Thermistor and IC sensor <span class="star">★</span> <span class="ref">slayt 31–39</span></h3>
+  <table class="kv">
+    <tr><td>Thermistor</td><td>A <b>resistor whose resistance changes with temperature</b>; <b>metal-oxide ceramic</b> (Mn, Co, Cu, Ni) in glass bead / disk. (termistör)</td><td class="th"><img src="cs-img/te-thermistor.jpg"></td></tr>
+    <tr><td>NTC</td><td><b>Negative temperature coefficient</b>: resistance <b>drops</b> as T rises.</td><td class="th"></td></tr>
+    <tr><td>Steinhart-Hart</td><td>Converts <b>resistance to temperature (K)</b>: 1/T = A₁ + B₁ ln(R/R<sub>ref</sub>) + C₁ ln² + D₁ ln³.</td><td class="th"></td></tr>
+    <tr><td>Measuring</td><td><b>Voltage divider</b>: V<sub>out</sub> = V<sub>s</sub> R<sub>T</sub> / (R<sub>T</sub> + R₁).</td><td class="th"></td></tr>
+    <tr><td>Self-heating</td><td>Current dissipates power <b>P = I² R<sub>T</sub></b> → temperature rise.</td><td class="th"></td></tr>
+    <tr><td>(+)</td><td>① <b>high impedance</b> → <b>2-wire</b> · ② <b>high resolution</b> · ③ <b>small thermal mass</b>.</td><td class="th"></td></tr>
+    <tr><td>(−)</td><td><b>High self-heating</b>, <b>very non-linear</b> (needs linearization).</td><td class="th"></td></tr>
+    <tr><td>IC sensor</td><td>Converts temperature into a <b>proportional current</b> (1 µA/K); + <b>very linear</b>, <b>cheap</b>, accurate @ room · − <b>limited range</b>.</td><td class="th"><img src="cs-img/te-ic.jpg"></td></tr>
+  </table>
+</div>
+</div>
+<div style="break-before:page"></div>
+<div class="cols" style="grid-template-rows:auto auto">
+<div class="card">
+  <h3>Mechanical sensors <span class="ref">slayt 11–15</span></h3>
+  <table class="kv">
+    <tr><td>Bimetal</td><td>Two <b>dissimilar metals tightly bonded</b> bend due to different <b>thermal expansion coefficients</b>; − <b>poor accuracy</b>, <b>hysteresis</b>. (çift metal)</td><td class="th"><img src="cs-img/te-bimetal.jpg"></td></tr>
+    <tr><td>Liquid-filled</td><td>Accurate over a <b>small range</b>, accuracy = f(length); − <b>slow, fragile, large thermal mass</b>, range limited by liquid. (sıvılı)</td><td class="th"><img src="cs-img/te-liquid.jpg"></td></tr>
+    <tr><td>Filled</td><td>Filled with <b>mercury</b> or <b>evaporating fluid</b>; temperature rise <b>pressurizes</b> the sensor, read on a <b>pressure gauge</b>. (dolgulu)</td><td class="th"><img src="cs-img/te-filled.jpg"></td></tr>
+    <tr><td>Sensitive paints</td><td><b>Irreversible</b> colour change, <b>low resolution</b>, for <b>hard-to-measure areas</b>. (boyalar)</td><td class="th"></td></tr>
+    <tr><td>Thermal expansion</td><td>Causes problems in <b>IC bonds</b> and <b>mechanical interference</b> (thermal stress).</td><td class="th"></td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Pyrometer / optical pyrometer <span class="ref">slayt 17–19</span></h3>
+  <div class="pics"><img src="cs-img/te-pyrometer.jpg" style="height:96px"><img src="cs-img/te-optical-pyrometer.jpg" style="height:96px"></div>
+  <table class="kv">
+    <tr><td>Pyrometer</td><td>Measures the <b>heat radiated from an object</b>; optics <b>focus</b> the radiation onto a <b>detector</b>. (pirometre)</td></tr>
+    <tr><td>Optical pyrometer</td><td><b>Infrared radiation-sensitive sensor</b> (photodiode / photoresistor) compares the unknown radiation with an <b>internal incandescent source</b>.</td></tr>
+    <tr><td>Filament</td><td>① <b>dark</b> = cooler · ② <b>bright</b> = hotter · ③ <b>disappears</b> = equal brightness → read lamp current.</td></tr>
+    <tr><td>(+)</td><td><b>Non-contacting</b>, <b>very high temperatures</b> (molten glass, molten steel).</td></tr>
+    <tr><td>(−)</td><td>Accuracy = f(<b>emissivity</b>) → <b>not very accurate</b>.</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Thermocouple <span class="star">★★</span> <span class="ref">slayt 42–48</span></h3>
+  <div class="pics"><img src="cs-img/te-seebeck.jpg" style="height:96px"><img src="cs-img/te-ice-bath.jpg" style="height:96px"></div>
+  <table class="kv">
+    <tr><td>Thermocouple</td><td><b>Two dissimilar metals joined</b> (twisting, soldering, welding); heat → <b>mV voltage</b> → <b>self-powered</b>. (ısıl çift)</td></tr>
+    <tr><td>Seebeck effect</td><td>A conductor in a <b>temperature gradient</b> generates voltage: <b>V = S ΔT</b> (e.g. Ni-Cr +, Cu-Ni −).</td></tr>
+    <tr><td>Ice bath</td><td>Measures a <b>voltage difference</b>; reference junction at <b>0 °C</b>: <b>V<sub>meas</sub> = V(T<sub>hot</sub>) − V(T<sub>ref</sub>)</b>; NIST tables.</td></tr>
+    <tr><td>(+)</td><td><b>Low cost</b>, <b>accurate & repeatable</b> (1–2 °C), <b>wide range</b>, <b>reliable</b>, consistent, flexible configurations.</td></tr>
+    <tr><td>(−)</td><td>Expensive wires (Pt), need <b>insulation</b>, response time = f(mass), <b>small output voltage</b>, <b>not linear</b>, extra junctions, wire fatigue.</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Summary tables <span class="star">★</span> <span class="ref">slayt 40, 49, 50</span></h3>
+  <table>
+    <tr><th></th><th>Thermocouple</th><th>RTD</th><th>Thermistor</th><th>IC</th></tr>
+    <tr><td><b>Range</b></td><td>−270~1800 °C</td><td>−250~900 °C</td><td>−100~450 °C</td><td>−55~150 °C</td></tr>
+    <tr><td><b>Output</b></td><td>voltage</td><td>resistance</td><td>resistance</td><td>V / I / digital</td></tr>
+    <tr><td><b>Excitation</b></td><td><b>none</b></td><td>current</td><td>voltage</td><td>supply V</td></tr>
+    <tr><td><b>+</b></td><td>self-powered, cheap</td><td>most accurate, stable</td><td>high output, fast</td><td>linear, cheap</td></tr>
+    <tr><td><b>−</b></td><td>non-linear, small V</td><td>expensive, slow, 4-wire</td><td>very nonlinear, fragile</td><td>limited range</td></tr>
+  </table>
+  <table style="margin-top:4px">
+    <tr><th>Application (slayt 50)</th><th>Sensor</th></tr>
+    <tr><td>Photochemical process control</td><td><b>RTD</b> (most accurate)</td></tr>
+    <tr><td>Flower petal</td><td><b>Thermistor</b> (lowest thermal mass)</td></tr>
+    <tr><td>Molten glass</td><td><b>Optical pyrometer</b> (hi temp, no contact)</td></tr>
+    <tr><td>Induction furnace</td><td><b>RTD</b> (&lt;800 °C) or <b>T/C</b> (magnetic noise)</td></tr>
+    <tr><td>100-degree heat aging oven</td><td><b>Any of the 4</b></td></tr>
+  </table>
+</div>
+</div>
+</body></html>

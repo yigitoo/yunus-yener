@@ -52,4 +52,5 @@
 - **2. vize** · Lecture 7 Bölüm 1, mikrometre: [CS (PDF)](sinavlar/cs-lecture-7-bolum-1.pdf)
 - **2. vize** · Lecture 7 tanımlar: [CS (PDF)](sinavlar/cs-lecture-7-tanimlar.pdf)
 - **2. vize** · Basınç tanımlar: [CS (PDF)](sinavlar/cs-basinc.pdf)
+- **2. vize** · Sıcaklık tanımlar: [CS (PDF)](sinavlar/cs-sicaklik.pdf)
 - Sık çıkan soru tipleri: hoca **varyans ve standart sapma** (Lecture 4–5) sorusu soracak (Yunus, 13.11.2026)
