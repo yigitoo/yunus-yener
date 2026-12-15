@@ -1,8 +1,8 @@
-<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>CS Lecture 7 Tanimlar</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CS Lecture 7 Tanimlar</title>
 <style>
 :root{
   --ink:#1b2430; --muted:#5b6673; --line:#dfe5ea; --card:#ffffff; --soft:#f4f7f9;
-  --acc:#14707a; --acc2:#1d4f73; --accSoft:#e6f2f3; --warn:#b4471b; --warnSoft:#fdf1ea; --star:#e0a100;
+  --acc:#b3261e; --acc2:#7f1d1d; --accSoft:#fdecea; --warn:#b4471b; --warnSoft:#fdf1ea; --star:#b3261e;
 }
 @page{size:A4;margin:11mm 10mm 13mm}
 *{box-sizing:border-box}
@@ -42,304 +42,141 @@ b{font-weight:700}
 .foot{margin-top:7px;text-align:center;color:var(--muted);font-size:7pt}
 sub,sup{font-size:.72em}
 </style>
-<style>.cols{column-count:2;column-gap:7px}.cols>.card,.cols>.trap{break-inside:avoid;margin:0 0 7px;display:block}.cols>.sec{break-after:avoid;margin-top:4px}</style></head><body>
+<style>body{font-size:7.7pt;line-height:1.3}.hero{padding:8px 13px 7px;margin-bottom:6px}.hero h1{font-size:16pt}.card{padding:5px 7px}.card h3{margin-bottom:2px}.cols{column-count:2;column-gap:7px}.cols>.card{break-inside:avoid;margin:0 0 6px;display:block}td{padding:2px 4px}.cols{column-fill:balance}.split{break-inside:auto!important}</style></head><body>
 <div class="hero">
   <div class="kick">MSE3271 · Metrology and Calibration · 2. vize</div>
   <h1>CS · Lecture 7 · Tanımlar</h1>
-  <div class="src">Kaynak: Doç. Dr. Nilüfer Duygulu, Lecture 7 (PDF 7), slayt 1–93 · Micrometers · Angular measurement · Area measurement · Sine bar · Try square · Dial gauge · Clinometer · Sadece tanımlar ve teori · <b>Bold</b> = sınavda yakalanması gereken kelime · Kartlar sütun sütun okunur</div>
+  <div class="src">PDF 7, slayt 1–93 · her terim tek cümle · <b>bold</b> = sınavda yakalanacak kelime · sol sütun yukarıdan aşağı, sonra sağ sütun</div>
 </div>
 
 <div class="cols">
 
-<!-- ================= MICROMETERS ================= -->
-<div class="sec"><div class="b">A</div><h2>Micrometers (slayt 1–39)</h2></div>
-
 <div class="card">
-  <h3>1 · Micrometer <span class="ref">slayt 2</span></h3>
-  <p>A <b>micrometer</b> is a widely used device in mechanical engineering for <b>precisely</b> measuring <b>thickness of blocks</b>, <b>outer and inner diameters of shafts</b> and <b>depths of slots</b>.</p>
-  <p>Advantages over the <b>vernier caliper</b>: <b>easy to use</b> and <b>readouts are consistent</b>.</p>
-  <p><b>Three types</b> based on application: <b>external</b>, <b>internal</b>, <b>depth</b> micrometer.</p>
+  <h3>Vernier caliper: parts (kumpas parçaları)</h3>
+  <svg viewBox="0 0 360 175" width="88%" xmlns="http://www.w3.org/2000/svg" style="font-family:Inter,sans-serif">
+    <defs><marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#b3261e"/></marker></defs>
+    <!-- beam -->
+    <rect x="40" y="60" width="290" height="22" fill="#eceff1" stroke="#455a64"/>
+    <g stroke="#455a64" stroke-width="0.8">
+      <line x1="60" y1="60" x2="60" y2="68"/><line x1="70" y1="60" x2="70" y2="65"/><line x1="80" y1="60" x2="80" y2="65"/><line x1="90" y1="60" x2="90" y2="65"/><line x1="100" y1="60" x2="100" y2="68"/><line x1="110" y1="60" x2="110" y2="65"/><line x1="120" y1="60" x2="120" y2="65"/><line x1="130" y1="60" x2="130" y2="65"/><line x1="140" y1="60" x2="140" y2="68"/><line x1="230" y1="60" x2="230" y2="65"/><line x1="240" y1="60" x2="240" y2="65"/><line x1="250" y1="60" x2="250" y2="65"/><line x1="260" y1="60" x2="260" y2="68"/><line x1="270" y1="60" x2="270" y2="65"/><line x1="280" y1="60" x2="280" y2="65"/><line x1="290" y1="60" x2="290" y2="65"/><line x1="300" y1="60" x2="300" y2="68"/>
+    </g>
+    <!-- fixed jaw -->
+    <polygon points="40,60 40,140 52,140 58,82 58,60" fill="#cfd8dc" stroke="#455a64"/>
+    <polygon points="40,60 40,38 48,38 52,60" fill="#cfd8dc" stroke="#455a64"/>
+    <!-- sliding head -->
+    <rect x="150" y="54" width="70" height="34" fill="#cfd8dc" stroke="#455a64"/>
+    <rect x="156" y="70" width="58" height="12" fill="#fff" stroke="#455a64" stroke-width="0.6"/>
+    <g stroke="#b3261e" stroke-width="0.7"><line x1="160" y1="70" x2="160" y2="77"/><line x1="169" y1="70" x2="169" y2="75"/><line x1="178" y1="70" x2="178" y2="75"/><line x1="187" y1="70" x2="187" y2="77"/><line x1="196" y1="70" x2="196" y2="75"/><line x1="205" y1="70" x2="205" y2="77"/></g>
+    <polygon points="150,88 150,140 162,140 168,88" fill="#cfd8dc" stroke="#455a64"/>
+    <polygon points="150,54 146,38 154,38 158,54" fill="#cfd8dc" stroke="#455a64"/>
+    <rect x="178" y="46" width="12" height="8" fill="#90a4ae" stroke="#455a64"/>
+    <circle cx="200" cy="94" r="6" fill="#90a4ae" stroke="#455a64"/>
+    <!-- depth rod -->
+    <rect x="330" y="68" width="22" height="5" fill="#90a4ae" stroke="#455a64"/>
+    <!-- labels -->
+    <g font-size="8.5" fill="#7f1d1d" font-weight="700">
+      <text x="62" y="14">main scale (beam)</text><line x1="95" y1="17" x2="110" y2="58" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="225" y="14">locking screw</text><line x1="245" y1="17" x2="192" y2="46" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="96" y="30">inside jaws</text><line x1="120" y1="33" x2="150" y2="42" stroke="#b3261e" marker-end="url(#ar)"/><line x1="98" y1="33" x2="49" y2="42" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="232" y="112">vernier scale</text><line x1="250" y1="104" x2="210" y2="80" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="215" y="132">thumb screw</text><line x1="232" y1="124" x2="205" y2="99" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="290" y="100">depth rod</text><line x1="312" y1="92" x2="340" y2="74" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="62" y="165">outside jaws</text><line x1="82" y1="157" x2="56" y2="130" stroke="#b3261e" marker-end="url(#ar)"/><line x1="112" y1="157" x2="152" y2="130" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="0" y="108" font-size="7.5">fixed</text><text x="0" y="117" font-size="7.5">jaw</text><line x1="18" y1="112" x2="40" y2="112" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="168" y="155" font-size="7.5">sliding jaw</text><line x1="180" y1="148" x2="162" y2="128" stroke="#b3261e" marker-end="url(#ar)"/>
+    </g>
+  </svg>
+  <p style="color:var(--muted)">Outside jaws → dış ölçü · inside jaws → iç ölçü · depth rod → derinlik (PDF 6)</p>
 </div>
 
 <div class="card">
-  <h3>2 · External micrometer <span class="ref">slayt 3–5</span></h3>
-  <ul>
-    <li>Measures <b>wires, spheres, shafts and blocks</b>.</li>
-    <li>Measurement is made between <b>two anvils</b>: one <b>fixed</b>, one moved by the rotation of an accurately machined <b>screw thread</b>.</li>
-    <li><b>One complete rotation</b> of the screw moves the anvil <b>0.5 mm</b>.</li>
-    <li><b>Barrel</b>: divisions every <b>1 mm</b> and <b>0.5 mm</b> · <b>thimble</b>: <b>50 divisions</b>, each <b>0.01 mm</b>.</li>
-    <li>Most popular size: <b>0–25 mm</b> in <b>0.01 mm steps</b>. Sizes in <b>25 mm ranges</b>: 0–25, 25–50, 50–75, 75–100, 100–125, 125–150 mm.</li>
-  </ul>
+  <h3>Micrometer: parts (mikrometre parçaları) <span class="ref">slayt 18</span></h3>
+  <svg viewBox="0 0 360 160" width="88%" xmlns="http://www.w3.org/2000/svg" style="font-family:Inter,sans-serif">
+    <defs><marker id="ar2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#b3261e"/></marker></defs>
+    <path d="M40,55 L40,105 Q40,140 80,140 L140,140 Q175,140 175,105 L175,60 L160,60 L160,105 Q160,125 140,125 L80,125 Q55,125 55,105 L55,55 Z" fill="#cfd8dc" stroke="#455a64"/>
+    <rect x="55" y="62" width="12" height="16" fill="#90a4ae" stroke="#455a64"/>
+    <rect x="98" y="64" width="77" height="12" fill="#b0bec5" stroke="#455a64"/>
+    <rect x="175" y="58" width="70" height="24" fill="#eceff1" stroke="#455a64"/>
+    <line x1="175" y1="70" x2="245" y2="70" stroke="#455a64"/>
+    <g stroke="#455a64" stroke-width="0.7"><line x1="185" y1="70" x2="185" y2="63"/><line x1="195" y1="70" x2="195" y2="63"/><line x1="205" y1="70" x2="205" y2="63"/><line x1="215" y1="70" x2="215" y2="63"/><line x1="225" y1="70" x2="225" y2="63"/><line x1="190" y1="70" x2="190" y2="75"/><line x1="200" y1="70" x2="200" y2="75"/><line x1="210" y1="70" x2="210" y2="75"/><line x1="220" y1="70" x2="220" y2="75"/></g>
+    <rect x="232" y="50" width="62" height="40" rx="4" fill="#ffcdd2" stroke="#7f1d1d"/>
+    <g stroke="#7f1d1d" stroke-width="0.7"><line x1="232" y1="58" x2="240" y2="58"/><line x1="232" y1="64" x2="238" y2="64"/><line x1="232" y1="70" x2="242" y2="70"/><line x1="232" y1="76" x2="238" y2="76"/><line x1="232" y1="82" x2="240" y2="82"/></g>
+    <rect x="294" y="58" width="26" height="24" rx="3" fill="#90a4ae" stroke="#455a64"/>
+    <rect x="150" y="44" width="10" height="14" fill="#90a4ae" stroke="#455a64"/>
+    <g font-size="8.5" fill="#7f1d1d" font-weight="700">
+      <text x="2" y="30">anvil (fixed)</text><line x1="35" y1="34" x2="60" y2="62" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="82" y="30">spindle</text><line x1="100" y1="34" x2="115" y2="63" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="138" y="22">lock nut</text><line x1="155" y1="26" x2="155" y2="43" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="195" y="22">sleeve / barrel</text><line x1="210" y1="26" x2="205" y2="57" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="262" y="30">thimble</text><line x1="275" y1="34" x2="268" y2="49" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="300" y="112">ratchet</text><line x1="312" y1="104" x2="308" y2="83" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="62" y="156">frame</text><line x1="80" y1="150" x2="95" y2="141" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="70" y="100" font-size="7.5">measurement</text><text x="70" y="109" font-size="7.5">opening</text><line x1="85" y1="92" x2="82" y2="72" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="180" y="100" font-size="7.5">axial line</text><line x1="195" y1="93" x2="225" y2="71" stroke="#b3261e" marker-end="url(#ar2)"/>
+    </g>
+  </svg>
 </div>
 
 <div class="card">
-  <h3>3 · Internal micrometer <span class="ref">slayt 6–8</span></h3>
-  <ul>
-    <li>Measures <b>internal dimensions</b> such as the <b>diameters of holes</b>.</li>
-    <li><b>Inside micrometer</b>: the fixed anvil <b>projects from the thimble</b>; <b>extensions</b> may be attached.</li>
-    <li><b>Micrometer head</b>: only the <b>barrel and thimble assembly</b>, for use in any precision measuring device.</li>
-  </ul>
-</div>
-
-<div class="card">
-  <h3>4 · 3-point internal (bore) micrometer <span class="star">★</span> <span class="ref">slayt 9</span></h3>
-  <p>Micrometers are <b>inaccurate</b> if there is any <b>ovality</b> in the hole, unless the diameter is measured at several points.</p>
-  <p>Solution: <b>bore micrometer</b>. <b>Three probes</b> move out <b>radially</b> as the spindle is turned and contact the hole at <b>three equidistant points</b>, thus <b>averaging out any ovality</b>.</p>
-</div>
-
-<div class="card">
-  <h3>5 · Depth micrometer <span class="ref">slayt 10</span></h3>
-  <p>Measures <b>depths of slots and steps</b>.</p>
-</div>
-
-<div class="card">
-  <h3>6 · Special micrometers <span class="ref">slayt 11–17</span></h3>
+  <h3>Micrometers <span class="ref">slayt 2–17</span></h3>
   <table class="kv">
-    <tr><td>V-anvil</td><td><b>odd-fluted taps</b>, <b>milling cutters</b>, <b>reamers</b>; <b>3- or 5-flute</b> cutting tools; checking <b>out of roundness</b></td></tr>
-    <tr><td>Screw thread</td><td><b>pitch diameter</b> / <b>effective thread diameter</b> of screw threads</td></tr>
-    <tr><td>Dial indicating</td><td>micrometer with a <b>dial indicator</b></td></tr>
-    <tr><td>Tube</td><td><b>pipe thickness</b></td></tr>
-    <tr><td>Limit</td><td><b>two thimbles</b> / two spindles (upper and lower limit)</td></tr>
-    <tr><td>Disc type external</td><td><b>disc-shaped</b> anvils</td></tr>
-    <tr><td>Blade</td><td><b>diameter inside narrow groove</b></td></tr>
-    <tr><td>Spline</td><td><b>splined shaft diameter</b></td></tr>
-    <tr><td>Point</td><td><b>root diameter</b></td></tr>
-    <tr><td>Gear tooth</td><td><b>gear over-pin diameter</b></td></tr>
+    <tr><td>Micrometer</td><td>Precisely measures <b>thickness</b>, <b>outer/inner diameters</b> and <b>depths of slots</b>; <b>easy to use</b>, <b>consistent readouts</b>. (mikrometre)</td></tr>
+    <tr><td>External</td><td>Measures between a <b>fixed</b> and a <b>moving anvil</b> (wires, shafts, blocks). (dış)</td></tr>
+    <tr><td>Internal</td><td>Measures <b>diameters of holes</b>. (iç)</td></tr>
+    <tr><td>Bore (3-point)</td><td><b>Three probes</b> move <b>radially</b> to <b>3 equidistant points</b> and <b>average out ovality</b>. (3 noktalı iç)</td></tr>
+    <tr><td>Depth</td><td>Measures <b>depths of slots and steps</b>. (derinlik)</td></tr>
+    <tr><td>V-anvil</td><td><b>Odd-fluted taps</b>, reamers, milling cutters. (tek oluklu takım)</td></tr>
+    <tr><td>Screw thread</td><td><b>Pitch diameter</b> of threads. (vida bölüm çapı)</td></tr>
+    <tr><td>Tube</td><td><b>Pipe thickness</b>. (boru et kalınlığı)</td></tr>
+    <tr><td>Limit</td><td><b>Two thimbles</b> for upper and lower limits. (alt/üst sınır)</td></tr>
+    <tr><td>Blade</td><td>Diameter inside a <b>narrow groove</b>. (dar oluk)</td></tr>
+    <tr><td>Spline</td><td><b>Splined shaft</b> diameter. (kamalı mil)</td></tr>
+    <tr><td>Point</td><td><b>Root diameter</b>. (diş dibi çapı)</td></tr>
+    <tr><td>Gear tooth</td><td><b>Gear over-pin</b> diameter. (dişli pim üstü)</td></tr>
   </table>
 </div>
 
 <div class="card">
-  <h3>7 · Parts of a micrometer <span class="star">★</span> <span class="ref">slayt 18</span></h3>
+  <h3>Micrometer theory <span class="ref">slayt 3–26</span></h3>
   <table class="kv">
-    <tr><td>Frame</td><td>U-shaped body (gövde)</td></tr>
-    <tr><td>Anvil</td><td><b>fixed</b> measuring face (sabit ölçme yüzeyi, örs)</td></tr>
-    <tr><td>Spindle</td><td><b>moving</b> measuring face (hareketli mil)</td></tr>
-    <tr><td>Measurement opening</td><td>gap between anvil and spindle</td></tr>
-    <tr><td>Barrel / sleeve</td><td>carries the <b>barrel scale</b> (1 mm + 0.5 mm) and the <b>axial / longitudinal line</b></td></tr>
-    <tr><td>Thimble</td><td>rotating part with the <b>thimble scale</b> (50 divisions)</td></tr>
-    <tr><td>Ratchet</td><td>gives a <b>constant measuring force</b>, prevents over-tightening</td></tr>
-  </table>
-</div>
-
-<div class="card top">
-  <h3>8 · Sensitivity (least count) <span class="star">★★</span> <span class="ref">slayt 18–19</span></h3>
-  <ul>
-    <li>Spindle has <b>2 threads per millimeter</b> → <b>pitch = 0.5 mm</b> → one revolution = 0.5 mm.</li>
-    <li><b>Barrel scale</b>: <b>25 divisions</b> of <b>1 mm</b>, every 5th numbered (0, 5 … 25); lower part: each mm <b>divided in half</b> (0.5 mm).</li>
-    <li><b>Thimble scale</b>: <b>50 divisions</b>.</li>
-  </ul>
-  <div class="f">Least count = pitch / thimble divisions = 0.5 / 50 = 0.01 mm</div>
-</div>
-
-<div class="card">
-  <h3>9 · Zero error <span class="ref">slayt 26</span></h3>
-  <table class="kv">
-    <tr><td>No zero error</td><td>thimble <b>0</b> coincides with the axial line when closed</td></tr>
-    <tr><td>Positive zero error</td><td>closed micrometer reads <b>above zero</b> → <b>subtract</b> from the reading</td></tr>
-    <tr><td>Negative zero error</td><td>closed micrometer reads <b>below zero</b> → <b>add</b> to the reading</td></tr>
-  </table>
-  <p>Zero error is a <b>systematic error</b>; the <b>correction</b> = −(zero error).</p>
-</div>
-
-<!-- ================= ANGULAR ================= -->
-<div class="sec"><div class="b">B</div><h2>Angular measurement (slayt 40–71)</h2></div>
-
-<div class="card">
-  <h3>10 · Angle and its units <span class="star">★</span> <span class="ref">slayt 42–43, 70–71</span></h3>
-  <ul>
-    <li><b>Angle</b> is defined as the <b>opening between two lines which meet at a point</b>.</li>
-    <li>A circle is divided into <b>360 parts</b>; each part is a <b>degree (°)</b>. A <b>right angle</b> is <b>90°</b>.</li>
-    <li>Each degree = <b>60 minutes (')</b>; each minute = <b>60 seconds (")</b>.</li>
-    <li>Parts of a degree are now frequently written <b>decimally</b>: 7.5° = 7° 30'.</li>
-    <li>Division of degrees into minutes and seconds is <b>analogous to the division of hours</b> into minutes and seconds.</li>
-  </ul>
-  <div class="f">1° = 60' · 1' = 60" · 1° = 3600" · 5' = 0.083°</div>
-</div>
-
-<div class="card">
-  <h3>11 · Most common angular tools <span class="ref">slayt 44–54</span></h3>
-  <table class="kv">
-    <tr><td>Simple protractor</td><td><b>whole degree increments</b></td></tr>
-    <tr><td>Multi-use gauge</td><td><b>pre-set positions</b> for <b>45°</b> and <b>90°</b>, <b>59° drill point angle</b>, and whole degree increments</td></tr>
-    <tr><td>Combination set / protractor head</td><td>whole degree increments; <b>built-in spirit level</b></td></tr>
-    <tr><td>Universal bevel protractor</td><td>precision angles to within <b>5'</b></td></tr>
+    <tr><td>Pitch</td><td><b>2 threads per mm</b> → one revolution = <b>0.5 mm</b>. (adım)</td></tr>
+    <tr><td>Barrel scale</td><td>Divisions of <b>1 mm</b> (top) and <b>0.5 mm</b> (bottom). (kovan)</td></tr>
+    <tr><td>Thimble scale</td><td><b>50 divisions</b>, each <b>0.01 mm</b>. (tambur)</td></tr>
+    <tr><td>Least count</td><td>pitch / divisions = 0.5 / 50 = <b>0.01 mm</b>. (hassasiyet)</td></tr>
+    <tr><td>Ranges</td><td><b>0–25, 25–50, 50–75 mm</b>… (25 mm aralıklar)</td></tr>
+    <tr><td>Ratchet</td><td>Gives a <b>constant measuring force</b>. (cırcır)</td></tr>
+    <tr><td>Zero error</td><td><b>Positive → subtract</b>, <b>negative → add</b>; it is a <b>systematic error</b>. (sıfır hatası)</td></tr>
   </table>
 </div>
 
 <div class="card">
-  <h3>12 · Bevel protractor types <span class="ref">slayt 55–58</span></h3>
+  <h3>Angular measurement <span class="ref">slayt 42–71</span></h3>
   <table class="kv">
-    <tr><td>Vernier bevel protractor</td><td>reading with a <b>vernier scale</b></td></tr>
-    <tr><td>Dial bevel protractor</td><td>reading on a <b>dial</b> (kadran) with a pointer</td></tr>
-    <tr><td>Optical bevel protractor</td><td>reading through an <b>optical</b> system (eyepiece)</td></tr>
-    <tr><td>Transfer-type protractor</td><td><b>transfers</b> the angle; read elsewhere</td></tr>
+    <tr><td>Angle</td><td>The <b>opening between two lines which meet at a point</b>. (açı)</td></tr>
+    <tr><td>Units</td><td>Circle = <b>360°</b>; <b>1° = 60'</b>, <b>1' = 60"</b>; right angle = 90°. (derece, dakika, saniye)</td></tr>
+    <tr><td>Simple protractor</td><td>Measures in <b>whole degree increments</b>. (iletki)</td></tr>
+    <tr><td>Multi-use gauge</td><td><b>Pre-set</b> 45°, 90° and <b>59° drill point angle</b>. (çok amaçlı mastar)</td></tr>
+    <tr><td>Protractor head</td><td>Whole degrees with a <b>built-in spirit level</b>. (su terazili)</td></tr>
+    <tr><td>Vernier bevel protractor</td><td><b>Simplest instrument for the angle between two faces of a component</b>; precision <b>5'</b>. (verniyerli açı ölçer)</td></tr>
+    <tr><td>Parts</td><td><b>Base</b>, <b>vernier scale</b>, <b>protractor dial</b>, <b>sliding blade</b>, <b>dial clamp nut</b>.</td></tr>
+    <tr><td>Obtuse / acute</td><td>Measures <b>90°–180°</b>; an <b>acute-angle attachment</b> is used below 90°. (geniş / dar açı)</td></tr>
+    <tr><td>Least count</td><td><b>12 vernier divisions = 23°</b> → 1/12° = <b>5'</b>.</td></tr>
+    <tr><td>Dial / optical / transfer</td><td>Read on a <b>dial</b> (kadran), by <b>optics</b> or by <b>transferring</b>.</td></tr>
   </table>
 </div>
 
-<div class="card">
-  <h3>13 · Vernier (universal) bevel protractor <span class="star">★★</span> <span class="ref">slayt 59–62</span></h3>
-  <ul>
-    <li>The <b>simplest instrument for measuring the angle between two faces of a component</b>.</li>
-    <li>Consists of a <b>base plate</b> attached to a main body and an <b>adjustable blade</b> attached to a <b>circular plate containing the vernier scale</b>.</li>
-    <li>The blade and the circular plate <b>rotate freely about the centre of the main scale</b> and can be <b>locked</b> with a <b>clamping knob</b>.</li>
-    <li>Parts: <b>base</b>, <b>vernier scale</b>, <b>protractor dial</b>, <b>sliding blade</b>, <b>dial clamp nut</b>.</li>
-    <li>Precision: <b>5' (0.083°)</b>.</li>
-    <li>Used to measure <b>obtuse angles (90°–180°)</b>; an <b>acute-angle attachment</b> is fastened for angles <b>less than 90°</b>.</li>
-    <li><b>Main scale</b>: divided into <b>two arcs of 180°</b>, graduated in <b>degrees</b>.</li>
-  </ul>
-</div>
-
-<div class="card top">
-  <h3>14 · Least count of the vernier protractor <span class="star">★★</span> <span class="ref">slayt 62–63</span></h3>
-  <ul>
-    <li>Vernier scale: <b>12 divisions on each side of 0</b>, marked <b>0–60 minutes</b>.</li>
-    <li>These <b>12 divisions occupy the same space as 23°</b> on the main scale.</li>
-  </ul>
-  <div class="f">1 vernier division = 23° / 12 = 1 11/12°
-Least count = 2° − 1 11/12° = 1/12° = 60'/12 = 5'</div>
-</div>
-
-<!-- ================= AREA ================= -->
-<div class="sec"><div class="b">C</div><h2>Area measurement (slayt 72–79)</h2></div>
-
-<div class="card">
-  <h3>15 · Planimeter <span class="star">★</span> <span class="ref">slayt 73–79</span></h3>
-  <ul>
-    <li>A <b>planimeter</b> (also known as a <b>platometer</b>) is a measuring instrument used to determine the <b>area of an arbitrary two-dimensional shape</b>.</li>
-    <li>Consists of a <b>linkage</b> with a <b>pointer</b> on one end, used to <b>trace around the boundary</b> of a shape.</li>
-    <li>Other end is <b>fixed</b> for a <b>polar planimeter</b> and <b>restricted to a line</b> for a <b>linear planimeter</b>.</li>
-    <li>After tracing the <b>perimeter</b>, the area is indicated on a scale.</li>
-    <li>A <b>measuring wheel</b> rolls when it moves <b>perpendicular to its axis</b> (recorded) and <b>skids</b> without rolling when it moves <b>parallel to its axis</b> (ignored).</li>
-    <li>The <b>area is proportional to the number of turns</b> of the measuring wheel.</li>
-  </ul>
-</div>
-
-<!-- ================= SINE BAR ETC ================= -->
-<div class="sec"><div class="b">D</div><h2>Sine bar and other tools (slayt 80–93)</h2></div>
-
-<div class="card">
-  <h3>16 · Sine bar <span class="star">★★</span> <span class="ref">slayt 80–88</span></h3>
-  <ul>
-    <li>A <b>sine bar</b> is a tool used for <b>accurate setting out of angles</b> by arranging to <b>convert angular measurement to linear ones</b>.</li>
-    <li>Used <b>in conjunction with slip gauges</b> for precise measurement of angles; to <b>measure angles very accurately</b> or <b>locate work to a given angle</b> with very close limits.</li>
-    <li>Material: <b>high carbon steel</b>, <b>high chromium</b>, <b>corrosion resistant steel</b>; <b>hardened, ground and stabilised</b>.</li>
-    <li>The <b>axes of the two cylinders (rollers)</b> are <b>mutually parallel</b>, and <b>parallel to and at equal distance from the upper surface</b>.</li>
-    <li>Distance between roller axes: <b>5 or 10 in</b> (British) · <b>100, 200, 300 mm</b> (metric).</li>
-    <li>Working surfaces finished to <b>0.2 µm</b> or better <span style="color:var(--muted)">(slaytta "0.2 mm" yazıyor; yüzey kalitesi için µm olmalı)</span>.</li>
-  </ul>
-  <div class="f">sin A = a / c
-A = angle · a = bar elevation (slip gauge height)
-c = length of sine bar (hypotenuse, roller distance)</div>
-</div>
-
-<div class="card">
-  <h3>17 · Sine bar: conditions and uses <span class="ref">slayt 85–86</span></h3>
-  <p><b>Measures for accurate results:</b></p>
-  <ol style="margin:2px 0;padding-left:16px">
-    <li>Contact rollers must be of <b>equal diameter</b> and <b>true geometric cylinders</b>.</li>
-    <li>Distance between roller axes must be <b>precise and known</b>; axes <b>mutually parallel</b>.</li>
-    <li>Upper surface must be <b>flat</b> and <b>parallel to the roller axes</b>, <b>equidistant</b> from each.</li>
-  </ol>
-  <p><b>Uses:</b> ① measuring <b>known angles</b> / locating work to a given angle · ② checking <b>unknown angles</b> · ③ checking unknown angles of <b>heavy components</b>.</p>
-  <p>Related: <b>sine table</b>, <b>sine centre</b> (slayt 81–82).</p>
-</div>
-
-<div class="card">
-  <h3>18 · Try square <span class="ref">slayt 89–90</span></h3>
-  <ul>
-    <li>A <b>woodworking or metalworking</b> tool used for <b>marking and measuring</b>.</li>
-    <li>Primary use: measuring the <b>accuracy of a right angle (90°)</b>.</li>
-    <li><b>To try a surface</b> = to check its <b>straightness</b> or <b>correspondence to an adjoining surface</b>.</li>
-    <li>A piece that is rectangular, flat and has all edges at 90° is called <b>four square</b>.</li>
-    <li>If <b>light shines through the gap</b> under the blade, the angle is not 90°.</li>
-  </ul>
-</div>
-
-<div class="card">
-  <h3>19 · Dial gauge <span class="ref">slayt 91</span></h3>
-  <p>Also known as the <b>indicating gauge</b>; used for checking <b>concentricity</b> of rods and holes and <b>flatness of surfaces</b> to an accuracy of <b>0.01 mm</b>. Widely used on the <b>lathe</b>.</p>
-</div>
-
-<div class="card">
-  <h3>20 · Clinometer <span class="ref">slayt 92–93</span></h3>
-  <p>An instrument used for <b>measuring angle relative to the horizontal plane</b>.</p>
-  <p><b>Types:</b> <b>vernier</b> · <b>micrometer</b> · <b>dial</b> · <b>pendulum</b> · <b>optical</b> clinometer.</p>
-</div>
-
-<!-- ================= GLOSSARY ================= -->
-<div class="sec"><div class="b">E</div><h2>Sözlük: slaytlardaki İngilizce kelimeler</h2></div>
-
-<div class="card">
-  <h3>Micrometer kelimeleri</h3>
+<div class="card split">
+  <h3>Area, sine bar and other tools <span class="ref">slayt 73–93</span></h3>
   <table class="kv">
-    <tr><td>shaft</td><td>mil</td></tr>
-    <tr><td>block</td><td>blok, parça</td></tr>
-    <tr><td>wire / sphere</td><td>tel / küre</td></tr>
-    <tr><td>slot / step</td><td>kanal / basamak</td></tr>
-    <tr><td>hole / bore</td><td>delik / delik içi (iç çap)</td></tr>
-    <tr><td>anvil</td><td>örs, sabit ölçme yüzeyi</td></tr>
-    <tr><td>spindle</td><td>mil (hareketli ölçme ucu)</td></tr>
-    <tr><td>barrel / sleeve</td><td>kovan</td></tr>
-    <tr><td>thimble</td><td>tambur</td></tr>
-    <tr><td>ratchet</td><td>cırcır</td></tr>
-    <tr><td>frame</td><td>gövde</td></tr>
-    <tr><td>screw thread / pitch</td><td>vida dişi / adım</td></tr>
-    <tr><td>graduation / division</td><td>çizgi / bölme</td></tr>
-    <tr><td>axial / longitudinal line</td><td>eksen çizgisi / boyuna çizgi</td></tr>
-    <tr><td>coincide</td><td>çakışmak, hizalanmak</td></tr>
-    <tr><td>extension</td><td>uzatma parçası</td></tr>
-    <tr><td>ovality</td><td>ovallik</td></tr>
-    <tr><td>probe</td><td>uç, sonda</td></tr>
-    <tr><td>radially</td><td>radyal olarak (merkezden dışa)</td></tr>
-    <tr><td>equidistant</td><td>eşit aralıklı</td></tr>
-    <tr><td>pipe / tube</td><td>boru</td></tr>
-    <tr><td>splined shaft</td><td>kamalı (dişli kanallı) mil</td></tr>
-    <tr><td>groove</td><td>oluk, kanal</td></tr>
-    <tr><td>root diameter</td><td>diş dibi çapı</td></tr>
-    <tr><td>pitch diameter</td><td>bölüm dairesi çapı</td></tr>
-    <tr><td>tap</td><td>kılavuz (vida açma takımı)</td></tr>
-    <tr><td>flute / odd-fluted</td><td>oluk / tek sayıda oluklu</td></tr>
-    <tr><td>milling cutter</td><td>freze çakısı</td></tr>
-    <tr><td>reamer</td><td>rayba</td></tr>
-    <tr><td>gear / over-pin</td><td>dişli / pim üstü</td></tr>
-    <tr><td>out of roundness</td><td>yuvarlaklıktan sapma</td></tr>
-  </table>
-</div>
-
-<div class="card">
-  <h3>Açı, alan ve diğer kelimeler</h3>
-  <table class="kv">
-    <tr><td>angle / right angle</td><td>açı / dik açı</td></tr>
-    <tr><td>obtuse / acute angle</td><td>geniş / dar açı</td></tr>
-    <tr><td>protractor</td><td>iletki, açı ölçer</td></tr>
-    <tr><td>bevel</td><td>eğim, pah</td></tr>
-    <tr><td>blade</td><td>bıçak (açının kolu)</td></tr>
-    <tr><td>base plate</td><td>taban plakası</td></tr>
-    <tr><td>dial</td><td>kadran</td></tr>
-    <tr><td>clamping knob / clamp nut</td><td>sıkma topuzu / sıkma somunu</td></tr>
-    <tr><td>attachment</td><td>ek parça, aparat</td></tr>
-    <tr><td>arc</td><td>yay</td></tr>
-    <tr><td>spirit level</td><td>su terazisi</td></tr>
-    <tr><td>drill point angle</td><td>matkap uç açısı</td></tr>
-    <tr><td>increment</td><td>artış adımı</td></tr>
-    <tr><td>arbitrary shape</td><td>rastgele (düzensiz) şekil</td></tr>
-    <tr><td>linkage / pointer</td><td>kol mekanizması / işaret ucu</td></tr>
-    <tr><td>trace / boundary / perimeter</td><td>üzerinden geçmek / sınır / çevre</td></tr>
-    <tr><td>perpendicular / parallel</td><td>dik / paralel</td></tr>
-    <tr><td>skid</td><td>kaymak (dönmeden)</td></tr>
-    <tr><td>roller / cylinder</td><td>silindir, makara</td></tr>
-    <tr><td>slip gauge</td><td>mastar blok (gauge block)</td></tr>
-    <tr><td>hypotenuse</td><td>hipotenüs</td></tr>
-    <tr><td>elevation</td><td>yükseltme yüksekliği</td></tr>
-    <tr><td>hardened, ground, stabilised</td><td>sertleştirilmiş, taşlanmış, stabilize edilmiş</td></tr>
-    <tr><td>heavy component</td><td>ağır parça</td></tr>
-    <tr><td>try square</td><td>gönye</td></tr>
-    <tr><td>straightness / flatness</td><td>doğrusallık / düzlemsellik</td></tr>
-    <tr><td>adjoining surface</td><td>bitişik yüzey</td></tr>
-    <tr><td>concentricity</td><td>eş merkezlilik</td></tr>
-    <tr><td>lathe</td><td>torna tezgâhı</td></tr>
-    <tr><td>horizontal plane</td><td>yatay düzlem</td></tr>
-    <tr><td>pendulum</td><td>sarkaç</td></tr>
+    <tr><td>Planimeter</td><td>Measures the <b>area of an arbitrary 2D shape</b> by <b>tracing its perimeter</b>; area ∝ <b>wheel turns</b>. (planimetre)</td></tr>
+    <tr><td>Polar / linear</td><td>Linkage end <b>fixed</b> (polar) or <b>restricted to a line</b> (linear).</td></tr>
+    <tr><td>Measuring wheel</td><td><b>Rolls</b> when moving <b>perpendicular</b> to its axis, <b>skids</b> when <b>parallel</b>. (ölçme tekerleği)</td></tr>
+    <tr><td>Sine bar</td><td><b>Converts angular measurement to linear</b>, used with <b>slip gauges</b>: <b>sin A = a / c</b>. (sinüs cetveli)</td></tr>
+    <tr><td>Sine bar build</td><td><b>Hardened, ground, stabilised</b> steel; two <b>parallel rollers</b> <b>100/200/300 mm</b> (5/10 in) apart.</td></tr>
+    <tr><td>Sine bar uses</td><td><b>Known angles</b>, <b>unknown angles</b>, unknown angles of <b>heavy components</b>.</td></tr>
+    <tr><td>Try square</td><td>Checks a <b>right angle (90°)</b> and <b>straightness</b>; light through gap = not square. (gönye)</td></tr>
+    <tr><td>Dial gauge</td><td><b>Indicating gauge</b> for <b>concentricity</b> and <b>flatness</b> to <b>0.01 mm</b>, used on the <b>lathe</b>. (komparatör)</td></tr>
+    <tr><td>Clinometer</td><td><b>Angle relative to the horizontal plane</b>; vernier, micrometer, dial, pendulum, optical. (eğim ölçer)</td></tr>
   </table>
 </div>
 
