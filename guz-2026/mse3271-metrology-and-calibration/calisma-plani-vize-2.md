@@ -4,6 +4,18 @@
 > Sınav tarihi: **bilinmiyor**.
 > ⚠️ Gelen `8_temperature.pdf` dosyası `pressure.pdf` ile **birebir aynı** (içinde sıcaklık yok). Doğru sıcaklık slaytı bekleniyor.
 
+## Hocanın sınav formatı (1. vize, 18.11.2026 kağıdından)
+
+| Soru | Tür | Puan |
+|------|-----|------|
+| 1 | Terim ↔ tanım **eşleştirme** (measurand, resolution, calibration, tolerance, variance, population, derived quantity, dynamic measurement, ratio data…) | 20 |
+| 2 | **Alet okuma**: kumpas tipini (1/20, 1/50) ve okumayı yaz | 20 |
+| 3 | z tablosundan olasılık okuma | 5 |
+| 4 | **Boşluk doldurma** (tanımlar: accuracy/precision, Type A, traceability, primary standard, scientific metrology, systematic error, 1/50 verniyer, ratio data, measurand) | 30 |
+| 5 | **Hesap + grafik**: slayttaki normal dağılım örneğinin aynısı | 15 |
+
+**2. vize için beklenti:** eşleştirme + boşluk doldurma (tanımlar) · **mikrometre ve verniyerli iletki okuma** · sine bar / manometre hesabı · slayttaki çözümlü örneklerin aynısı.
+
 ## Şema
 
 ```
