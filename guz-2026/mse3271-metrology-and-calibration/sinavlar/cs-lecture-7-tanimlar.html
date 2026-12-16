@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CS Lecture 7 Tanimlar</title>
+<style>
+:root{
+  --ink:#1b2430; --muted:#5b6673; --line:#dfe5ea; --card:#ffffff; --soft:#f4f7f9;
+  --acc:#b3261e; --acc2:#7f1d1d; --accSoft:#fdecea; --warn:#b4471b; --warnSoft:#fdf1ea; --star:#b3261e;
+}
+@page{size:A4;margin:11mm 10mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter","Inter Display",system-ui,sans-serif;font-size:8.6pt;line-height:1.38;color:var(--ink);background:#fff}
+.hero{background:linear-gradient(120deg,var(--acc2),var(--acc));color:#fff;border-radius:9px;padding:11px 15px 10px;margin-bottom:9px}
+.hero .kick{font-size:7.2pt;letter-spacing:.14em;opacity:.85;text-transform:uppercase}
+.hero h1{font-family:"Inter Display","Inter",sans-serif;font-size:19pt;margin:2px 0 3px;font-weight:800}
+.hero .src{font-size:8pt;opacity:.92}
+.sec{display:flex;align-items:center;gap:7px;margin:11px 0 6px;border-bottom:1px solid var(--line);padding-bottom:3px;break-after:avoid}
+.sec .b{background:var(--acc);color:#fff;font-weight:800;font-size:8pt;width:17px;height:17px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.sec h2{font-family:"Inter Display","Inter",sans-serif;font-size:11.5pt;margin:0;color:var(--acc2)}
+.star{color:var(--star)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.span{grid-column:1/-1}
+.card{border:1px solid var(--line);border-radius:7px;padding:6px 8px 6px;background:var(--card);break-inside:avoid}
+.card.top{border-top:3px solid var(--acc)}
+.card h3{font-size:8.9pt;margin:0 0 4px;color:var(--acc);display:flex;align-items:baseline;gap:5px}
+.card h3 .ref{margin-left:auto;font-weight:500;color:var(--muted);font-size:7.2pt;white-space:nowrap}
+p{margin:2px 0}
+ul{margin:2px 0;padding-left:14px} li{margin:1px 0}
+table{width:100%;border-collapse:collapse;margin:3px 0}
+th{background:var(--accSoft);color:var(--acc2);text-align:left;font-weight:700;padding:2.5px 5px;font-size:8pt}
+td{padding:2.5px 5px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.kv td:first-child{width:23%;font-weight:700;color:var(--acc2);font-size:7.6pt;text-transform:uppercase;letter-spacing:.02em}
+.tree{font-family:"DejaVu Sans Mono",monospace;font-size:7.4pt;background:var(--soft);border-radius:5px;padding:5px 7px;white-space:pre;line-height:1.3;margin:3px 0}
+.f{font-family:"DejaVu Sans Mono",monospace;font-size:7.9pt;background:var(--soft);border-left:3px solid var(--acc);border-radius:3px;padding:4px 7px;margin:3px 0;white-space:pre-wrap}
+.tpl{font-family:"DejaVu Sans Mono",monospace;font-size:7.5pt;background:#fff;border:1px dashed #b9c6cf;border-radius:4px;padding:4px 7px;margin:3px 0;white-space:pre}
+.note{background:var(--warnSoft);border-left:3px solid var(--warn);border-radius:3px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.tip{background:var(--accSoft);border-radius:4px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.trap{border:1px solid #f0c8b3;background:var(--warnSoft);border-radius:7px;padding:6px 9px;break-inside:avoid}
+.trap h3{color:var(--warn);margin:0 0 3px;font-size:9pt}
+.quiz ol{padding-left:17px;margin:2px 0} .quiz li{margin:2.5px 0}
+.ans td:first-child{width:18px;font-weight:800;color:var(--acc)}
+b{font-weight:700}
+.pb{break-before:page}
+.foot{margin-top:7px;text-align:center;color:var(--muted);font-size:7pt}
+sub,sup{font-size:.72em}
+</style>
+<style>body{font-size:7.3pt;line-height:1.25}.hero{padding:8px 13px 7px;margin-bottom:6px}.hero h1{font-size:16pt}.card{padding:5px 7px}.card h3{margin-bottom:2px}.cols{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;grid-auto-flow:column;gap:6px;align-items:stretch}.cols>.card{margin:0;break-inside:avoid}td{padding:1.5px 4px}.split{break-inside:auto!important}td.th{width:54px;padding:2px;text-align:center;vertical-align:middle}td.th img{max-width:52px;max-height:24px;display:block;margin:1px auto;border-radius:3px}.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:6px}.galt{grid-column:1/-1;font-weight:700;color:var(--acc);font-size:8pt;border-top:1px solid var(--line);padding-top:4px}.gal figure{margin:0;text-align:center;border:1px solid var(--line);border-radius:4px;padding:2px}.gal img{max-width:100%;height:46px;object-fit:contain;display:block;margin:0 auto}.gal figcaption{font-size:6.8pt;font-weight:700;color:var(--acc2)}</style></head><body>
+<div class="hero">
+  <div class="kick">MSE3271 · Metrology and Calibration · 2. vize</div>
+  <h1>CS · Lecture 7 · Tanımlar</h1>
+  <div class="src">PDF 7, slayt 1–93 · her terim tek cümle · <b>bold</b> = sınavda yakalanacak kelime · sol sütun yukarıdan aşağı, sonra sağ sütun</div>
+</div>
+
+<div class="cols">
+<div class="card">
+  <h3>Vernier caliper: parts (kumpas parçaları)</h3>
+  <svg viewBox="0 0 360 175" width="78%" xmlns="http://www.w3.org/2000/svg" style="font-family:Inter,sans-serif">
+    <defs><marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#b3261e"/></marker></defs>
+    <!-- beam -->
+    <rect x="40" y="60" width="290" height="22" fill="#eceff1" stroke="#455a64"/>
+    <g stroke="#455a64" stroke-width="0.8">
+      <line x1="60" y1="60" x2="60" y2="68"/><line x1="70" y1="60" x2="70" y2="65"/><line x1="80" y1="60" x2="80" y2="65"/><line x1="90" y1="60" x2="90" y2="65"/><line x1="100" y1="60" x2="100" y2="68"/><line x1="110" y1="60" x2="110" y2="65"/><line x1="120" y1="60" x2="120" y2="65"/><line x1="130" y1="60" x2="130" y2="65"/><line x1="140" y1="60" x2="140" y2="68"/><line x1="230" y1="60" x2="230" y2="65"/><line x1="240" y1="60" x2="240" y2="65"/><line x1="250" y1="60" x2="250" y2="65"/><line x1="260" y1="60" x2="260" y2="68"/><line x1="270" y1="60" x2="270" y2="65"/><line x1="280" y1="60" x2="280" y2="65"/><line x1="290" y1="60" x2="290" y2="65"/><line x1="300" y1="60" x2="300" y2="68"/>
+    </g>
+    <!-- fixed jaw -->
+    <polygon points="40,60 40,140 52,140 58,82 58,60" fill="#cfd8dc" stroke="#455a64"/>
+    <polygon points="40,60 40,38 48,38 52,60" fill="#cfd8dc" stroke="#455a64"/>
+    <!-- sliding head -->
+    <rect x="150" y="54" width="70" height="34" fill="#cfd8dc" stroke="#455a64"/>
+    <rect x="156" y="70" width="58" height="12" fill="#fff" stroke="#455a64" stroke-width="0.6"/>
+    <g stroke="#b3261e" stroke-width="0.7"><line x1="160" y1="70" x2="160" y2="77"/><line x1="169" y1="70" x2="169" y2="75"/><line x1="178" y1="70" x2="178" y2="75"/><line x1="187" y1="70" x2="187" y2="77"/><line x1="196" y1="70" x2="196" y2="75"/><line x1="205" y1="70" x2="205" y2="77"/></g>
+    <polygon points="150,88 150,140 162,140 168,88" fill="#cfd8dc" stroke="#455a64"/>
+    <polygon points="150,54 146,38 154,38 158,54" fill="#cfd8dc" stroke="#455a64"/>
+    <rect x="178" y="46" width="12" height="8" fill="#90a4ae" stroke="#455a64"/>
+    <circle cx="200" cy="94" r="6" fill="#90a4ae" stroke="#455a64"/>
+    <!-- depth rod -->
+    <rect x="330" y="68" width="22" height="5" fill="#90a4ae" stroke="#455a64"/>
+    <!-- labels -->
+    <g font-size="8.5" fill="#7f1d1d" font-weight="700">
+      <text x="62" y="14">main scale (beam)</text><line x1="95" y1="17" x2="110" y2="58" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="225" y="14">locking screw</text><line x1="245" y1="17" x2="192" y2="46" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="96" y="30">inside jaws</text><line x1="120" y1="33" x2="150" y2="42" stroke="#b3261e" marker-end="url(#ar)"/><line x1="98" y1="33" x2="49" y2="42" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="232" y="112">vernier scale</text><line x1="250" y1="104" x2="210" y2="80" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="215" y="132">thumb screw</text><line x1="232" y1="124" x2="205" y2="99" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="290" y="100">depth rod</text><line x1="312" y1="92" x2="340" y2="74" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="62" y="165">outside jaws</text><line x1="82" y1="157" x2="56" y2="130" stroke="#b3261e" marker-end="url(#ar)"/><line x1="112" y1="157" x2="152" y2="130" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="0" y="108" font-size="7.5">fixed</text><text x="0" y="117" font-size="7.5">jaw</text><line x1="18" y1="112" x2="40" y2="112" stroke="#b3261e" marker-end="url(#ar)"/>
+      <text x="168" y="155" font-size="7.5">sliding jaw</text><line x1="180" y1="148" x2="162" y2="128" stroke="#b3261e" marker-end="url(#ar)"/>
+    </g>
+  </svg>
+  
+</div>
+<div class="card">
+  <h3>Micrometers <span class="ref">slayt 2–17</span></h3>
+  <table class="kv">
+    <tr><td>Micrometer</td><td>Precisely measures <b>thickness</b>, <b>outer/inner diameters</b> and <b>depths of slots</b>; <b>easy to use</b>, <b>consistent readouts</b>. (mikrometre)</td></tr>
+    <tr><td>External</td><td>Measures between a <b>fixed</b> and a <b>moving anvil</b> (wires, shafts, blocks). (dış)</td></tr>
+    <tr><td>Internal</td><td>Measures <b>diameters of holes</b>. (iç)</td></tr>
+    <tr><td>Bore (3-point)</td><td><b>Three probes</b> move <b>radially</b> to <b>3 equidistant points</b> and <b>average out ovality</b>. (3 noktalı iç)</td></tr>
+    <tr><td>Depth</td><td>Measures <b>depths of slots and steps</b>. (derinlik)</td></tr>
+    <tr><td>V-anvil</td><td><b>Odd-fluted taps</b>, reamers, milling cutters. (tek oluklu takım)</td></tr>
+    <tr><td>Screw thread</td><td><b>Pitch diameter</b> of threads. (vida bölüm çapı)</td></tr>
+    <tr><td>Tube</td><td><b>Pipe thickness</b>. (boru et kalınlığı)</td></tr>
+    <tr><td>Limit</td><td><b>Two thimbles</b> for upper and lower limits. (alt/üst sınır)</td></tr>
+    <tr><td>Blade</td><td>Diameter inside a <b>narrow groove</b>. (dar oluk)</td></tr>
+    <tr><td>Spline</td><td><b>Splined shaft</b> diameter. (kamalı mil)</td></tr>
+    <tr><td>Point</td><td><b>Root diameter</b>. (diş dibi çapı)</td></tr>
+    <tr><td>Gear tooth</td><td><b>Gear over-pin</b> diameter. (dişli pim üstü)</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Micrometer theory <span class="ref">slayt 3–26</span></h3>
+  <table class="kv">
+    <tr><td>Pitch</td><td><b>2 threads per mm</b> → one revolution = <b>0.5 mm</b>. (adım)</td></tr>
+    <tr><td>Barrel scale</td><td>Divisions of <b>1 mm</b> (top) and <b>0.5 mm</b> (bottom). (kovan)</td></tr>
+    <tr><td>Thimble scale</td><td><b>50 divisions</b>, each <b>0.01 mm</b>. (tambur)</td></tr>
+    <tr><td>Least count</td><td>pitch / divisions = 0.5 / 50 = <b>0.01 mm</b>. (hassasiyet)</td></tr>
+    <tr><td>Ranges</td><td><b>0–25, 25–50, 50–75 mm</b>… (25 mm aralıklar)</td></tr>
+    <tr><td>Ratchet</td><td>Gives a <b>constant measuring force</b>. (cırcır)</td></tr>
+    <tr><td>Zero error</td><td><b>Positive → subtract</b>, <b>negative → add</b>; it is a <b>systematic error</b>. (sıfır hatası)</td></tr>
+  </table><div class="gal"><div class="galt">Tools: tanı (slayt 73–93)</div><figure><img src="cs-img/l7-planimeter.jpg"><figcaption>Planimeter</figcaption></figure><figure><img src="cs-img/l7-sine-bar.jpg"><figcaption>Sine bar</figcaption></figure><figure><img src="cs-img/l7-sine-table.jpg"><figcaption>Sine table</figcaption></figure><figure><img src="cs-img/l7-sine-centre.jpg"><figcaption>Sine centre</figcaption></figure><figure><img src="cs-img/l7-try-square.jpg"><figcaption>Try square</figcaption></figure><figure><img src="cs-img/l7-dial-gauge.jpg"><figcaption>Dial gauge</figcaption></figure><figure><img src="cs-img/l7-clinometer.jpg"><figcaption>Clinometer</figcaption></figure></div>
+</div>
+<div class="card">
+  <h3>Micrometer: parts (mikrometre parçaları) <span class="ref">slayt 18</span></h3>
+  <svg viewBox="0 0 360 160" width="78%" xmlns="http://www.w3.org/2000/svg" style="font-family:Inter,sans-serif">
+    <defs><marker id="ar2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#b3261e"/></marker></defs>
+    <path d="M40,55 L40,105 Q40,140 80,140 L140,140 Q175,140 175,105 L175,60 L160,60 L160,105 Q160,125 140,125 L80,125 Q55,125 55,105 L55,55 Z" fill="#cfd8dc" stroke="#455a64"/>
+    <rect x="55" y="62" width="12" height="16" fill="#90a4ae" stroke="#455a64"/>
+    <rect x="98" y="64" width="77" height="12" fill="#b0bec5" stroke="#455a64"/>
+    <rect x="175" y="58" width="70" height="24" fill="#eceff1" stroke="#455a64"/>
+    <line x1="175" y1="70" x2="245" y2="70" stroke="#455a64"/>
+    <g stroke="#455a64" stroke-width="0.7"><line x1="185" y1="70" x2="185" y2="63"/><line x1="195" y1="70" x2="195" y2="63"/><line x1="205" y1="70" x2="205" y2="63"/><line x1="215" y1="70" x2="215" y2="63"/><line x1="225" y1="70" x2="225" y2="63"/><line x1="190" y1="70" x2="190" y2="75"/><line x1="200" y1="70" x2="200" y2="75"/><line x1="210" y1="70" x2="210" y2="75"/><line x1="220" y1="70" x2="220" y2="75"/></g>
+    <rect x="232" y="50" width="62" height="40" rx="4" fill="#ffcdd2" stroke="#7f1d1d"/>
+    <g stroke="#7f1d1d" stroke-width="0.7"><line x1="232" y1="58" x2="240" y2="58"/><line x1="232" y1="64" x2="238" y2="64"/><line x1="232" y1="70" x2="242" y2="70"/><line x1="232" y1="76" x2="238" y2="76"/><line x1="232" y1="82" x2="240" y2="82"/></g>
+    <rect x="294" y="58" width="26" height="24" rx="3" fill="#90a4ae" stroke="#455a64"/>
+    <rect x="150" y="44" width="10" height="14" fill="#90a4ae" stroke="#455a64"/>
+    <g font-size="8.5" fill="#7f1d1d" font-weight="700">
+      <text x="2" y="30">anvil (fixed)</text><line x1="35" y1="34" x2="60" y2="62" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="82" y="30">spindle</text><line x1="100" y1="34" x2="115" y2="63" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="138" y="22">lock nut</text><line x1="155" y1="26" x2="155" y2="43" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="195" y="22">sleeve / barrel</text><line x1="210" y1="26" x2="205" y2="57" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="262" y="30">thimble</text><line x1="275" y1="34" x2="268" y2="49" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="300" y="112">ratchet</text><line x1="312" y1="104" x2="308" y2="83" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="62" y="156">frame</text><line x1="80" y1="150" x2="95" y2="141" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="70" y="100" font-size="7.5">measurement</text><text x="70" y="109" font-size="7.5">opening</text><line x1="85" y1="92" x2="82" y2="72" stroke="#b3261e" marker-end="url(#ar2)"/>
+      <text x="180" y="100" font-size="7.5">axial line</text><line x1="195" y1="93" x2="225" y2="71" stroke="#b3261e" marker-end="url(#ar2)"/>
+    </g>
+  </svg>
+</div>
+<div class="card">
+  <h3>Angular measurement <span class="ref">slayt 42–71</span></h3>
+  <table class="kv">
+    <tr><td>Angle</td><td>The <b>opening between two lines which meet at a point</b>. (açı)</td></tr>
+    <tr><td>Units</td><td>Circle = <b>360°</b>; <b>1° = 60'</b>, <b>1' = 60"</b>; right angle = 90°. (derece, dakika, saniye)</td></tr>
+    <tr><td>Simple protractor</td><td>Measures in <b>whole degree increments</b>. (iletki)</td></tr>
+    <tr><td>Multi-use gauge</td><td><b>Pre-set</b> 45°, 90° and <b>59° drill point angle</b>. (çok amaçlı mastar)</td></tr>
+    <tr><td>Protractor head</td><td>Whole degrees with a <b>built-in spirit level</b>. (su terazili)</td></tr>
+    <tr><td>Vernier bevel protractor</td><td><b>Simplest instrument for the angle between two faces of a component</b>; precision <b>5'</b>. (verniyerli açı ölçer)</td></tr>
+    <tr><td>Parts</td><td><b>Base</b>, <b>vernier scale</b>, <b>protractor dial</b>, <b>sliding blade</b>, <b>dial clamp nut</b>.</td></tr>
+    <tr><td>Obtuse / acute</td><td>Measures <b>90°–180°</b>; an <b>acute-angle attachment</b> is used below 90°. (geniş / dar açı)</td></tr>
+    <tr><td>Least count</td><td><b>12 vernier divisions = 23°</b> → 1/12° = <b>5'</b>.</td></tr>
+    <tr><td>Dial / optical / transfer</td><td>Read on a <b>dial</b> (kadran), by <b>optics</b> or by <b>transferring</b>.</td></tr>
+  </table>
+</div>
+<div class="card">
+  <h3>Area, sine bar and other tools <span class="ref">slayt 73–93</span></h3>
+  <table class="kv">
+    <tr><td>Planimeter</td><td>Measures the <b>area of an arbitrary 2D shape</b> by <b>tracing its perimeter</b>; area ∝ <b>wheel turns</b>. (planimetre)</td><td class="th"><img src="cs-img/l7-planimeter.jpg"></td></tr>
+    <tr><td>Polar / linear</td><td>Linkage end <b>fixed</b> (polar) or <b>restricted to a line</b> (linear).</td><td class="th"></td></tr>
+    <tr><td>Measuring wheel</td><td><b>Rolls</b> when moving <b>perpendicular</b> to its axis, <b>skids</b> when <b>parallel</b>. (ölçme tekerleği)</td><td class="th"></td></tr>
+    <tr><td>Sine bar</td><td><b>Converts angular measurement to linear</b>, used with <b>slip gauges</b>: <b>sin A = a / c</b>. (sinüs cetveli)</td><td class="th"><img src="cs-img/l7-sine-bar.jpg"></td></tr>
+    <tr><td>Sine bar build</td><td><b>Hardened, ground, stabilised</b> steel; two <b>parallel rollers</b> <b>100/200/300 mm</b> (5/10 in) apart.</td><td class="th"></td></tr>
+    <tr><td>Sine bar uses</td><td><b>Known angles</b>, <b>unknown angles</b>, unknown angles of <b>heavy components</b>.</td><td class="th"></td></tr>
+    <tr><td>Sine table / centre</td><td>Sine bar versions to hold <b>flat work</b> (table) or <b>work between centres</b> (centre). (slayt 81–82)</td><td class="th"><img src="cs-img/l7-sine-table.jpg"><img src="cs-img/l7-sine-centre.jpg"></td></tr><tr><td>Try square</td><td>Checks a <b>right angle (90°)</b> and <b>straightness</b>; light through gap = not square. (gönye)</td><td class="th"><img src="cs-img/l7-try-square.jpg"></td></tr>
+    <tr><td>Dial gauge</td><td><b>Indicating gauge</b> for <b>concentricity</b> and <b>flatness</b> to <b>0.01 mm</b>, used on the <b>lathe</b>. (komparatör)</td><td class="th"><img src="cs-img/l7-dial-gauge.jpg"></td></tr>
+    <tr><td>Clinometer</td><td><b>Angle relative to the horizontal plane</b>; vernier, micrometer, dial, pendulum, optical. (eğim ölçer)</td><td class="th"><img src="cs-img/l7-clinometer.jpg"></td></tr>
+  </table>
+</div>
+</div>
+</body></html>
