@@ -1,4 +1,4 @@
-# 2. Vize Cheat Sheet: Blok 1–3 (Week 9–10)
+# 2. Vize Cheat Sheet: Blok 1–4 (Week 9–10)
 
 > Sayfa numaraları 43 sayfalık defter PDF'ine göredir (2. vize s.28'den başlar).
 > 🔑 = kilit nokta · ⚠️ = sınav tuzağı · ↑ artar · ↓ azalır · → sonucu
@@ -16,6 +16,9 @@
 | Akış filmi söküyor | Erosion-corrosion, Cavitation |
 | Alaşımın içindeki aktif element | Selective leaching |
 | Dışarıdan gelen DC akım | Stray current |
+| Mikroyapı (Cr'u azalmış tane sınırı) | Intergranular |
+| Gerilme (sabit / tekrarlı) | SCC / Corrosion fatigue |
+| Çeliğe giren atomik H | Hydrogen damage |
 
 - 🔑 Altın kural: **O₂ az → anot → metal çözünür. O₂ çok → katot → korunur.**
 - 🔑 Metalin çözünmesi O₂ istemez; O₂'yi isteyen katot reaksiyonudur. Elektronlar metalin içinden O₂'nin olduğu yere akar (metal = tel).
@@ -30,12 +33,14 @@
                     UNIFORM                LOCALIZED
                                    ┌───────────┴───────────┐
                              Gözle görülen        Mikroyapıda görülen
-                             Galvanic, Crevice,   Intergranular,
-                             Pitting, Filiform,   Selective leaching,
-                             Erosion, Cavitation  SCC
+                             Galvanic, Crevice,   Intergranular, SCC,
+                             Pitting, Filiform,   Corrosion fatigue,
+                             Erosion, Cavitation, Hydrogen damage
+                             Selective leaching,
+                             Stray current
 ```
 
-*Not: Defterde (s.29) "Seen in the Microstructure" altı boş bırakılmış; sağ dal Week 10 içeriğine göre dolduruldu.*
+*Kaynak: s.37 "Completing the map" slaytı. Mikroyapıda görülenler yüzeyi neredeyse sağlam bırakır ama metal mukavemetini kaybeder.*
 
 # BLOK 1: Week 9, s.28–31
 
@@ -218,7 +223,88 @@
 - Çare: yalıtkan bağlantı, boruyu ray dönüşüne **bağlamak (bonding)**, drenaj, rayları iyi yalıtmak.
 - ⚠️ Galvanikte akımı metaller üretir; stray current'ta akım **dışarıdan** gelir.
 
-## Hızlı tekrar: "Hangisi gerekli değildir?" kalıpları
+# BLOK 4: Week 10, s.35–37
+
+## Intergranular corrosion (tane sınırı korozyonu) (s.36 7., s.35 3., s.37 6. ve 8. slayt)
+
+- Saldırı **tane sınırında**; taneler neredeyse sağlam. **Sınır anot, taneler katot.** Mukavemet gider, taneler düşebilir.
+- **Sensitization (paslanmaz çelik):** **425–815 °C** → tane sınırında **Cr₂₃C₆** çöker → yanındaki bantta **Cr < %12** → pasif film yok → **anot** → bant yenir.
+- Kısaca: **ısı → karbür → Cr çekilir → film gider → küçük anot (bant) + büyük katot (tane).**
+- **Weld decay:** kaynak dikişi sağlam; saldırı **birkaç mm uzakta**, 425–815 °C'ye ısınan iki HAZ bandında (kaynağa paralel). Çok pasolu kaynak riski ↑.
+- **Önlemenin 3 yolu** ("take away the carbon, tie it up, or dissolve the carbides"):
+  1. **Low carbon:** **304L, 316L** (C ≤ %0.03) → karbür yapacak C yok. Kaynaklı parça için standart.
+  2. **Stabilized:** **321 (Ti)**, **347 (Nb)** → Ti/Nb karbonu Cr'dan önce kapar (TiC, NbC).
+  3. **Solution annealing:** **1050–1100 °C + quench** → karbür çözünür, hızlı soğuma yeniden oluşturmaz (fırına sığan parça).
+- ⚠️ **Knife-line attack:** stabilize kalitede kaynağın hemen yanında ince çizgi; tekrar ısıtma düzeltir.
+
+## SCC: Stress Corrosion Cracking (s.37 1. ve 7., s.36 5. ve 6., s.35 4. slayt)
+
+- **3 şart aynı anda:** **tensile stress** (uygulanan veya artık: kaynak, soğuk iş) + **susceptible material** + **specific environment** (çoğu zaman hafif: eser Cl⁻, NH₃, OH⁻).
+- **Tensile tehlikeli, compressive korur.** Az metal kaybı, **ani kırılma, akma gerilmesinin altında**.
+- Mantık: gerilme çatlak ucunu açar → taze metal korozyona uğrar → çatlak ilerler → tekrar.
+- **Transgranular** (taneler içinden, dallanmış: 304 + sıcak Cl⁻) / **Intergranular** (sınırdan: pirinç + NH₃). Çatlak yolu = malzeme–ortam çiftinin parmak izi.
+
+| Malzeme | Ortam | Adı / örnek |
+|---|---|---|
+| 304, 316 | **Sıcak klorür** (> ~60 °C) | Isı eşanjörü, havuz tavanı (transgranular) |
+| α-pirinç | **Amonyak**, amin | **Season cracking** (fişek kovanı) |
+| Karbon çeliği | **Sıcak NaOH**, nitrat | **Caustic embrittlement** (kazan) |
+| Boru hattı çeliği | Karbonat-bikarbonat, toprak suyu | Gömülü gaz boruları |
+| Yüksek mukavemetli Al | Klorür, nemli hava | Uçak dövme parçaları |
+
+- Hiçbir alaşım her yerde SCC'ye bağışık değil.
+- **Gömülü boru:** çatlaklar **eksen boyunca** koloniler (iç basınç → **hoop stress**, çatlak ona dik). Ayrılmış kaplama altında başlar.
+- **Önlem: 3 şarttan birini kaldır.** Gerilme: **stress-relief annealing**, **shot peening** (yüzeyi basmaya çevirir, ucuz), düşük gerilme. Malzeme: duplex / Ni alaşımı, L kalite. Ortam: Cl⁻/NH₃/OH⁻ uzaklaştır, sıcaklık ↓, kaplama, inhibitör, CP.
+
+## Corrosion fatigue (s.35 9. ve 5. slayt)
+
+- **Cyclic** yük + korozif ortam (tatlı su, deniz suyu, nemli hava bile).
+- Havada çeliğin **fatigue limit**'i var; deniz suyunda **kaybolur** (S-N eğrisi düşmeye devam eder).
+- Çatlak **korozyon çukurundan** başlar, daha hızlı büyür.
+- ⚠️ Havada güçlü çelik avantajlı; deniz suyunda **avantaj yok**. Çözüm: korozyonu durdur (kaplama, CP).
+- Kırık yüzeyi: **origin** (çukur) → **beach marks** (koyu halkalar) → **final fracture** (küçük, pürüzlü, parlak). Aloha 243 (1988).
+
+| | SCC | Corrosion fatigue |
+|---|---|---|
+| Gerilme | Sabit çekme | Tekrarlı (cyclic) |
+| Ortam | Belirli | Her korozif ortam |
+
+## Hydrogen damage (s.37 3. ve 4. slayt)
+
+- Kaynak: korozyon, **katodik koruma**, pickling, kaynak. H⁺ + e⁻ → H (atomik).
+- Çoğu H + H → H₂ olup uçar; bir kısmı **atomik H olarak çeliğe girer**. **Atomik H girer, H₂ giremez.**
+- **"Low-strength steels blister; high-strength steels break."**
+  - **Blistering:** inklüzyonda H₂ birikir, basınç kabartır (düşük mukavemet).
+  - **HIC:** kabarcıklar iç çatlaklarla birleşir (**sour service, H₂S**).
+  - **Hydrogen embrittlement:** yüksek mukavemet (≳ 1000 MPa) gerilme altında ani kırılır.
+- Önlem: temiz çelik, **sertlik ↓**, kaplama sonrası **baking**, **aşırı katodik korumadan kaçın**.
+
+## Other forms (s.35 7. slayt)
+
+- **LME:** gerilmeli katı metal sıvı metalle ıslanınca çatlar. **Hg + Al/pirinç**, **erimiş Zn + çelik** (galvanizleme).
+- **Exfoliation:** haddelenmiş Al'un uzamış tanelerinde intergranular; ürün katmanları **kitap sayfası gibi** ayırır (Al-Cu, Al-Zn-Mg).
+- **MIC:** bakteriler (sülfat indirgeyen) → Week 12.
+
+## Vakalar
+
+- **Silver Bridge (15 Aralık 1967, s.35):** eyebar 330 göz deliğinde **korozyon çukuru** → **SCC + corrosion fatigue** → gevrek kırılma. Halkada 2 eyebar → tek çatlak zinciri düşürdü. <1 dk, **46 ölü** → 2 yılda bir köprü muayenesi.
+- **Bay Bridge (2013, s.36):** 96 galvanizli yüksek mukavemetli çubuk, **%70** gerilme → **32'si** 2 haftada kırıldı → **hydrogen embrittlement**. %40'a düşünce durdu. Formül: **yüksek mukavemet + yüksek çekme + H kaynağı**.
+- **Mihama-3 (9 Ağustos 2004, s.37):** orifis arkası türbülans → **flow-accelerated (erosion) corrosion** → 10 mm → 1.4 mm (min 4.7), 28 yıl muayene yok → **5 ölü**. Ders: akışın bozulduğu her noktada et kalınlığını ölç.
+
+## Week 10 özet tablosu (s.35 8. slayt)
+
+| Form | İkinci faktör | Nerede | Önlem |
+|---|---|---|---|
+| Erosion-corrosion | Hız, türbülans | Dirsek, orifis, pompa | Hız ↓, geometri, sert alaşım |
+| Cavitation | Çöken kabarcık | Pompa girişi, pervane | Basınç ↑, pürüzsüz/sert yüzey |
+| Selective leaching | Bir element çözünür | Pirinç, dökme demir boru | DZR pirinç, inhibitör, Cu-Ni |
+| Stray current | Dış DC | DC demiryolu yakını borular | Yalıt, bağla, drenaj |
+| Intergranular | Cr'u azalmış sınır | Kaynaklı 304, HAZ | L kalite, 321/347, solution anneal |
+| SCC | Çekme gerilmesi | Kaynak, soğuk işlenmiş parça | Gerilme giderme, peening, alaşım |
+| Corrosion fatigue | Tekrarlı gerilme | Mil, offshore, uçak | Gerilme ↓, kaplama, CP |
+| Hydrogen damage | Atomik H | Sour service, yüksek mukavemetli cıvata | Temiz çelik, sertlik ↓, baking |
+
+# Hızlı tekrar: "Hangisi gerekli değildir?" kalıpları
 
 - Galvanic → yüksek sıcaklık gerekmez.
 - Crevice → ikinci metal gerekmez.
@@ -226,3 +312,6 @@
 - Pitting → aralık gerekmez (kendi kazar).
 - Stray current → iki farklı metal gerekmez (dış DC akım yeter).
 - Cavitation → kum gerekmez (kabarcık yeter).
+- SCC → tekrarlı yük gerekmez (sabit çekme yeter); büyük metal kaybı da olmaz.
+- Corrosion fatigue → belirli ortam gerekmez (her korozif ortam).
+- Sensitization önlemi **değildir** → 425–815 °C'de uzun tutmak.
