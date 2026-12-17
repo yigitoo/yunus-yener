@@ -21,7 +21,7 @@ body {
 .bolum { page-break-before: always; }
 h1 {
   font-size: 19pt; color: #13222b; margin: 0 0 .6em; padding-bottom: .25em;
-  border-bottom: 2.5px solid #2f6f73; font-weight: 700;
+  border-bottom: 2.5px solid #2f6f73; font-weight: 700; break-after: avoid;
 }
 h2 { font-size: 13.5pt; color: #1f4f53; margin: 1.5em 0 .5em; font-weight: 700; break-after: avoid; }
 h3 { font-size: 11pt; color: #13222b; margin: 1.2em 0 .4em; font-weight: 650; break-after: avoid; }
