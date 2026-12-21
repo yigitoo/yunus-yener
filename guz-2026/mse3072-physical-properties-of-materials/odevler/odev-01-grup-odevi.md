@@ -2,7 +2,8 @@
 
 **Hoca:** Fatih Akyol
 **Teslim tarihi:** bilinmiyor (hoca teslim linkini sonra gönderecek)
-**Durum:** Grup kesinleşti, konu seçilecek
+**Konu:** Investigation of thermocouples — Type J (Fe / Constantan)
+**Durum:** Konu seçildi, bölüm paylaşımı yapılacak
 
 ## Hocanın Kuralları
 
@@ -44,11 +45,25 @@ Tabloda **Group7** olarak birleştik (Group 9 ile Group 7 birleşti):
 - Yunus Yener
 - Kerem Atay
 
-**Masadaki iki konu:**
+**Seçilen konu:** Type J thermocouple. Diğer aday Hard or soft magnetic materials'dı (Group 7'nin önceki seçimi).
+Group 6 **K type (Chromel)** aldı, yani çakışma yok.
 
-- Hard or soft magnetic materials: Group 7'nin önceki seçimi
-- Investigation of thermocouples, Type J (Fe / Constantan): Group 9'un önceki seçimi
-- Not: Group 6 zaten **K type (Chromel)** thermocouple aldı, yani J type ile çakışma yok.
+> Tablodaki Group7 konu hücresi hâlâ "Hard or soft magnetic materials" yazıyor: "Investigation of thermocouples — Type J (Fe)" olarak değiştirilmeli.
+
+## Bölüm Planı (6 kişi)
+
+Puanlamaya göre ağırlık: teori 50 → bölüm 1–4, uygulama 30 → bölüm 5–6, düzen 20 → bir kişi tüm metni toparlar.
+
+| # | Bölüm | İçerik / matematik | Kriter | Kişi |
+|---|-------|--------------------|--------|------|
+| 1 | Giriş + thermocouple türleri | Thermoelectric effect'e giriş, J/K/T/E karşılaştırma tablosu, neden Type J | Teori + düzen | |
+| 2 | Seebeck effect | $V=\int_{T_1}^{T_2}(S_A-S_B)\,dT$, Seebeck coefficient'ın elektron difüzyonuyla mikroskobik açıklaması | Teori | |
+| 3 | Peltier, Thomson effect, Kelvin relations | $\Pi=S\,T$, $\mu_T=T\,dS/dT$, thermocouple kanunları (intermediate metals / temperatures) | Teori | |
+| 4 | Malzemeler: Fe ve Constantan | Cu–Ni faz diyagramı, Fe'nin Curie (~770 °C) ve α→γ (912 °C) dönüşümünün sinyale etkisi, Constantan'ın neden seçildiği | Teori (malzeme) | |
+| 5 | Ölçüm ve kalibrasyon | $E(T)=\sum c_i T^i$ polinomu, cold junction compensation, tolerans sınıfları, sayısal örnek | Uygulama | |
+| 6 | Endüstriyel uygulamalar + sınırlamalar | Isıl işlem fırınları, plastik enjeksiyon; kullanım aralığı, oksidasyon/atmosfer, K type ile karşılaştırma; sonuç | Uygulama | |
+
+Bölüm başına yaklaşık 1–1,5 sayfa. Bölüm 1'i yazan kişi aynı zamanda metni birleştirir, dili ve şekil numaralarını tek tipe getirir.
 
 ## Yazışmalar
 

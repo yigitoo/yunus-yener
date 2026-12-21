@@ -49,4 +49,4 @@
 
 | # | Konu | Dosya | Durum |
 |---|------|-------|-------|
-| 1 | Grup ödevi (konu seçilecek: magnetic materials / Type J thermocouple) | [odev-01-grup-odevi](odevler/odev-01-grup-odevi.md) | Konu seçimi |
+| 1 | Grup ödevi: Investigation of thermocouples — Type J (Fe) | [odev-01-grup-odevi](odevler/odev-01-grup-odevi.md) | Bölüm paylaşımı |
