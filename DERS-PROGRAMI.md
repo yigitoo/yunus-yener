@@ -15,7 +15,7 @@ Kaynak: obs.yildiz.edu.tr öğrenci ders programı
 | MSE4951 | [Aerospace and Aviation Materials](guz-2026/mse4951-aerospace-and-aviation-materials/README.md) | Dr. Öğr. Üyesi Ahmet Sağın | |  |
 | MSE3271 | [Metrology and Calibration](guz-2026/mse3271-metrology-and-calibration/README.md) | Doç. Dr. Nilüfer Duygulu | |  |
 | MSE4881 | [Polymer Processing](guz-2026/mse4881-polymer-processing/README.md) | Dr. Öğr. Üyesi Burçin Özbay Kısasöz | |  |
-| MSE3072 | [Physical Properties of Materials](guz-2026/mse3072-physical-properties-of-materials/README.md) | _?_ | |  |
+| MSE3072 | [Physical Properties of Materials](guz-2026/mse3072-physical-properties-of-materials/README.md) | Fatih Akyol | |  |
 | MSE4071 | [Biomedical Materials](guz-2026/mse4071-biomedical-materials/README.md) | Dr. Öğr. Üyesi Sumama Nuthana Kalva | |  |
 | MSE4121 | [Material Production Laboratory](guz-2026/mse4121-material-production-laboratory/README.md) | Doç. Dr. Suna Avcıoğlu | | Lab |
 <!-- GUZ -->
