@@ -65,6 +65,8 @@ Puanlamaya göre ağırlık: teori 50 → bölüm 1–4, uygulama 30 → bölüm
 
 Bölüm başına yaklaşık 1–1,5 sayfa. Bölüm 1'i yazan kişi aynı zamanda metni birleştirir, dili ve şekil numaralarını tek tipe getirir.
 
+Gruba atılan detaylı görev dağılımı: [odev-01-gorev-dagilimi](odev-01-gorev-dagilimi.md)
+
 ## Yazışmalar
 
 - 15.12.2026: 6 kişilik grup soruldu. Hoca önce 5 kişi olması gerektiğini söyledi.
