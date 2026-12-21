@@ -104,11 +104,13 @@ $x = 3/2$ alınırsa 3. kısımdaki free electron sonucu ($-\pi^2k^2T/2eE_F$) ay
 - **Constantan (Cu–Ni), büyük negatif $S$:**
   - Ni'nin d-bandı Fermi seviyesinde kısmen boş, burada durum yoğunluğu çok yüksek.
   - İletimi yapan s elektronları bu d durumlarına saçılıyor (s–d scattering, Mott). Saçılma enerjiyle hızla değiştiği için $\partial \ln\sigma/\partial E$ büyük ve pozitif çıkıyor, bu da büyük negatif $S$ demek.
-- **Fe, pozitif $S$:**
-  - Fe'nin de d-bandı ve manyetik yapısı Fermi seviyesinde baskın.
-  - Sonuçta $S$ pozitif çıkıyor. Bunun ayrıntısı karmaşık. Ödevde "band yapısı ve saçılma kaynaklı" demen yeterli, derinine girmene gerek yok.
+- **Fe, pozitif $S$, magnon drag:**
+  - Sadece elektron difüzyonuna bakılırsa saf Fe'nin $S$ değeri oda sıcaklığında yaklaşık **−15 µV/K** (negatif).
+  - Fe ferromanyetik. Sıcaklık gradyanı manyetik dalgaları (magnon, spin dalgası) da sıcaktan soğuğa akıtır, magnonlar da elektronları beraberlerinde sürükler. Bu **magnon drag** katkısı yaklaşık **+30 µV/K**.
+  - Toplamda $S_{Fe} = S_{difüzyon} + S_{magnon\,drag} > 0$ çıkıyor. Fe'yi pozitif tel yapan şey bu.
+  - Kaynaklar: Blatt et al. (1967) ve Gomes et al. (2023), aşağıda. Bu kısım Mott formülünün ötesinde. "Dersten daha detaylı" için çok iyi bir nokta.
 - **Sonuç:** Biri pozitif, biri büyük negatif iki tel seçmek $S_{AB} = S_A - S_B$ farkını büyütüyor. Thermocouple hassas oluyor (~50 µV/°C). Karşılaştırma için Cu–Al gibi bir çift sadece birkaç µV/°C verir.
-- **Bağlantı:** Fe'nin $S$ değeri Curie sıcaklığı (~770 °C) civarında belirgin şekilde değişiyor. Bölüm 4'teki "üst sıcaklık sınırı" konusuna buradan atıf yapabilirsin.
+- **Bağlantı:** Magnon drag Fe'nin manyetik düzenine bağlı. Curie sıcaklığına (~770 °C) yaklaşınca manyetik düzen bozuluyor, bu yüzden Fe'nin $S$ değeri de değişiyor. Bölüm 4'teki "üst sıcaklık sınırı" konusuna buradan atıf yapabilirsin.
 
 > Fe ve Constantan'ın mutlak $S$ değerlerini (oda sıcaklığında yaklaşık olarak Fe +, Constantan −) mutlaka bir kaynaktan alıp tabloya koy. Sayıları buradan değil, kaynaktan yaz.
 
@@ -132,12 +134,23 @@ Hedef uzunluk: ~1,25 sayfa, yani yaklaşık 400–500 kelime düz metin + 5–7 
 - Şekli kendin çiz (PowerPoint ya da draw.io). İnternetten alırsan altına kaynağını yaz.
 - Kısa, düz cümleler kur. Hoca kendi cümlelerini arıyor, süslü bir dil aramıyor.
 
-## 7. Kaynaklar (kendin kontrol et)
+## 7. Kaynaklar (künyeleri doğrulandı, okuyup kullan)
 
-- S. O. Kasap, *Principles of Electronic Materials and Devices*: thermoelectric effects / thermocouples kısmı. Dersin önerilen kitabı, notasyonu buna uydur.
-- D. D. Pollock, *Thermoelectricity: Theory, Thermometry, Tool* (ASTM STP 852, 1985)
+**Ders kitabı / temel:**
+- S. O. Kasap, *Principles of Electronic Materials and Devices*: thermoelectric effects kısmı. Dersin önerilen kitabı, notasyonu buna uydur.
+- S. O. Kasap, *Thermoelectric Effects in Metals: Thermocouples* (e-booklet, 1997–2001, 11 sayfa). Free electron türetmesi ve $S$'nin işareti burada var. Resmî kaynak değil, [Scribd kopyası](https://www.scribd.com/document/455775240/Thermoelectric-Seebeck-pdf).
+
+**Makaleler:**
+- N. F. Mott, "The Resistance and Thermoelectric Properties of the Transition Metals," *Proc. R. Soc. Lond. A* **156**, 368–382 (1936). doi:10.1098/rspa.1936.0154. s–d scattering ve Constantan/Ni'nin büyük negatif $S$'si için ana kaynak.
+- F. J. Blatt, D. J. Flood, V. Rowe, P. A. Schroeder, J. E. Cox, "Magnon-Drag Thermopower in Iron," *Phys. Rev. Lett.* **18**, 395–396 (1967). doi:10.1103/PhysRevLett.18.395. Fe'nin $S$'sinde magnon drag'ın baskın olduğunu ilk kez gösteren çalışma.
+- C. Gomes, F. Abreu Araujo, L. Piraux, "Interplay between diffusion and magnon-drag thermopower in pure iron and dilute iron alloy nanowire networks," *Sci. Rep.* **13**, 9280 (2023). doi:10.1038/s41598-023-36391-y. [Açık erişim](https://www.nature.com/articles/s41598-023-36391-y). −15 µV/K difüzyon ve +30 µV/K magnon drag değerleri buradan.
+
+**Standart / veri:**
+- G. W. Burns et al., *Temperature-Electromotive Force Reference Functions and Tables for the Letter-Designated Thermocouple Types Based on the ITS-90*, NIST Monograph 175 (1993). doi:10.6028/NIST.MONO.175. [PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nistmonograph175.pdf). 100 °C → 5,269 mV değeri buradaki Type J tablosundan.
+
+**Kitaplar (kütüphanede bak):**
+- D. D. Pollock, *Thermoelectricity: Theory, Thermometry, Tool*, ASTM STP 852 (1985)
 - D. K. C. MacDonald, *Thermoelectricity: An Introduction to the Principles* (1962)
-- NIST Monograph 175 (1993): thermocouple referans tabloları, 100 °C değeri buradan
 
 ## Kendini test et (anladın mı?)
 
@@ -146,3 +159,4 @@ Hedef uzunluk: ~1,25 sayfa, yani yaklaşık 400–500 kelime düz metin + 5–7 
 - [ ] $E_{av}$'dan başlayıp $S = -\pi^2k^2T/2eE_F$'ye kâğıt üzerinde ulaşabiliyor musun?
 - [ ] Mott formülüne göre $S$'nin işaretini ne belirler?
 - [ ] Constantan neden negatif tel ve neden büyük $S$'ye sahip?
+- [ ] Fe neden pozitif? Magnon drag nedir?
