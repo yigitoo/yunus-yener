@@ -57,7 +57,7 @@ Puanlamaya göre ağırlık: teori 50 → bölüm 1–4, uygulama 30 → bölüm
 | # | Bölüm | İçerik / matematik | Kriter | Kişi |
 |---|-------|--------------------|--------|------|
 | 1 | Giriş + thermocouple türleri | Thermoelectric effect'e giriş, J/K/T/E karşılaştırma tablosu, neden Type J | Teori + düzen | |
-| 2 | Seebeck effect | $V=\int_{T_1}^{T_2}(S_A-S_B)\,dT$, Seebeck coefficient'ın elektron difüzyonuyla mikroskobik açıklaması | Teori | |
+| 2 | Seebeck effect | $V=\int_{T_1}^{T_2}(S_A-S_B)\,dT$, Seebeck coefficient'ın elektron difüzyonuyla mikroskobik açıklaması | Teori | Yunus ([çalışma notu](odev-01-bolum-2-seebeck-notlar.md)) |
 | 3 | Peltier, Thomson effect, Kelvin relations | $\Pi=S\,T$, $\mu_T=T\,dS/dT$, thermocouple kanunları (intermediate metals / temperatures) | Teori | |
 | 4 | Malzemeler: Fe ve Constantan | Cu–Ni faz diyagramı, Fe'nin Curie (~770 °C) ve α→γ (912 °C) dönüşümünün sinyale etkisi, Constantan'ın neden seçildiği | Teori (malzeme) | |
 | 5 | Ölçüm ve kalibrasyon | $E(T)=\sum c_i T^i$ polinomu, cold junction compensation, tolerans sınıfları, sayısal örnek | Uygulama | |

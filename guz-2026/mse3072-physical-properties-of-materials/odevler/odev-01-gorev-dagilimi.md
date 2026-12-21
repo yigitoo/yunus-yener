@@ -40,7 +40,7 @@ BÖLÜMLER
 • Neden Type J'yi seçtik
 • Birleştirme: herkesin bölümünü tek dosyada toplayıp yazı tipini, şekil ve denklem numaralarını tek tipe getirmek, bölümler arasına geçiş cümleleri eklemek (20 puan buradan geliyor)
 
-2) SEEBECK EFFECT  →  Kişi 2: ________
+2) SEEBECK EFFECT  →  Kişi 2: Yunus Yener
 • Seebeck effect'in tanımı
 • Temel denklem: V = ∫ from T_ref to T_hot of (S_Fe − S_Constantan) dT
 • Seebeck coefficient fiziksel olarak ne demek: sıcak uçtaki elektronlar soğuk uca difüze olur, voltaj oluşur
