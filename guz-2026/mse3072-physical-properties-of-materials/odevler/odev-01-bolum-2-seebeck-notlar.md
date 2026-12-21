@@ -112,13 +112,25 @@ $x = 3/2$ alınırsa 3. kısımdaki free electron sonucu ($-\pi^2k^2T/2eE_F$) ay
 
 > Fe ve Constantan'ın mutlak $S$ değerlerini (oda sıcaklığında yaklaşık olarak Fe +, Constantan −) mutlaka bir kaynaktan alıp tabloya koy. Sayıları buradan değil, kaynaktan yaz.
 
-## 6. Bölümün önerilen iskeleti (~1–1,25 sayfa)
+## 6. Yazım planı (paragraf paragraf)
 
-1. **Tanım ve fiziksel resim** (sıcak/soğuk uç, difüzyon, denge). 1 paragraf + **Şekil:** iki ucu farklı sıcaklıkta bir çubuk, elektron okları, + ve − uçlar.
-2. **Thermocouple denklemi:** $V_{AB} = \int S_{AB}\,dT$, neden iki metal gerektiği. 100 °C sayısal örneği.
-3. **Free electron türetmesi:** $E_{av}$'dan $S$'ye adım adım, büyüklük kontrolü.
-4. **Mott formula:** modelin neden yetmediği, $x$ ile genelleştirme.
-5. **Type J:** neden Fe (+) ve Constantan (−). **Tablo:** Fe, Constantan, Cu'nun $S$ değerleri (kaynaklı).
+Hedef uzunluk: ~1,25 sayfa, yani yaklaşık 400–500 kelime düz metin + 5–7 denklem + 1 şekil + 1 tablo. Her paragrafta önce sorulara **kendi cümlelerinle** cevap ver, sonra metni toparla.
+
+| P | Konu | ~Kelime | Cevaplaman gereken sorular | Ekler |
+|---|------|---------|----------------------------|-------|
+| 1 | Tanım ve fiziksel resim | 80 | Telde ne gözleniyor? Elektronlar neden soğuk uca gidiyor? Ne zaman duruyorlar (denge)? $S$ nedir, birimi ne, işareti neyi gösterir? | Denklem (1) $S=dV/dT$ · **Şekil 1:** kendi çizdiğin çubuk (sıcak/soğuk uç, elektron okları, + ve −) |
+| 2 | Thermocouple denklemi | 80 | Neden tek tel yetmez? İki farklı metal neden net voltaj verir? $S$ sabitse denklem neye indirgenir? | Denklem (2) $V_{AB}=\int S_{AB}\,dT$ · 100 °C örneği (5,269 mV, NIST) · Bölüm 5'e geçiş cümlesi (doğrusal olmama) |
+| 3 | Free electron türetmesi | 120 | Neden sadece $E_F$ civarındaki elektronlar önemli? $E_{av}$ nereden geliyor? Türev nasıl alınıyor? Enerji dengesi nasıl kuruluyor? | Denklem (3) $E_{av}$, (4) $dE_{av}/dT$, (5) $S\approx-\pi^2k^2T/2eE_F$ · −2,2 µV/K büyüklük hesabı |
+| 4 | Modelin sınırı ve Mott formula | 80 | Basit model nerede yanılıyor (Cu örneği)? Mott formülünde $S$'nin işaretini ne belirliyor? $\sigma\propto E^x$ ile denklem (5)'e nasıl dönülüyor? | Denklem (6) Mott, (7) $x$'li hali |
+| 5 | Type J'ye bağlantı | 80 | Fe neden +, Constantan neden −? s–d scattering ne demek? Fark neden thermocouple'ı hassas yapıyor? | **Tablo 1:** Fe, Constantan, Cu'nun $S$ değerleri (kaynaklı) · Bölüm 3/4'e geçiş cümlesi |
+
+### Kendi cümlelerinle yazmak için ipuçları
+
+- Kaynağı kapat, önce Türkçe ya da İngilizce kendi anladığın gibi yaz. Sonra kaynağı açıp doğruluğunu kontrol et.
+- Her paragrafı bir arkadaşına sesli anlatıyormuş gibi yaz. Anlatamıyorsan henüz anlamamışsın demektir.
+- Türetmede her adımı ayrı satıra yaz ve bir cümleyle ne yaptığını söyle ("taking the derivative with respect to T…").
+- Şekli kendin çiz (PowerPoint ya da draw.io). İnternetten alırsan altına kaynağını yaz.
+- Kısa, düz cümleler kur. Hoca kendi cümlelerini arıyor, süslü bir dil aramıyor.
 
 ## 7. Kaynaklar (kendin kontrol et)
 
