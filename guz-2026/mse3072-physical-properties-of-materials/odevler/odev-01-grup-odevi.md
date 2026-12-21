@@ -1,6 +1,6 @@
 # Ödev 01 — Grup Ödevi (MSE 3072 HW)
 
-**Hoca:** Fatih Akyol
+**Hoca:** Doç. Dr. Fatih Akyol
 **Teslim tarihi:** bilinmiyor (hoca teslim linkini sonra gönderecek)
 **Konu:** Investigation of thermocouples — Type J (Fe / Constantan)
 **Durum:** Konu seçildi, bölüm paylaşımı yapılacak

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Dönem** | Güz 2026 |
-| **Hoca** | Fatih Akyol |
+| **Hoca** | Doç. Dr. Fatih Akyol |
 | **Gün / Saat / Derslik** | Perşembe 12:00–13:50 · KMF KMB-312 |
 | **Ofis saati / iletişim** | |
 | **Kaynak kitap** | (detay: [kaynaklar](kaynaklar/README.md)) |
