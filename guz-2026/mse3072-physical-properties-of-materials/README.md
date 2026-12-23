@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Dönem** | Güz 2026 |
-| **Hoca** | _(ekran görüntüsünde kesik — doldurulacak)_ |
+| **Hoca** | Doç. Dr. Fatih Akyol |
 | **Gün / Saat / Derslik** | Perşembe 12:00–13:50 · KMF KMB-312 |
 | **Ofis saati / iletişim** | |
 | **Kaynak kitap** | (detay: [kaynaklar](kaynaklar/README.md)) |
@@ -44,3 +44,9 @@
 
 - Önemli formüller / diyagramlar:
 - Sık çıkan soru tipleri:
+
+## Ödevler
+
+| # | Konu | Dosya | Durum |
+|---|------|-------|-------|
+| 1 | Grup ödevi: Investigation of thermocouples — Type J (Fe) | [odev-01-grup-odevi](odevler/odev-01-grup-odevi.md) | Bölüm paylaşımı |
