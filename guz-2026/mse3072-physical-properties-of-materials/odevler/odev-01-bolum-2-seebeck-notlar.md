@@ -112,7 +112,9 @@ $x = 3/2$ alınırsa 3. kısımdaki free electron sonucu ($-\pi^2k^2T/2eE_F$) ay
 - **Sonuç:** Biri pozitif, biri büyük negatif iki tel seçmek $S_{AB} = S_A - S_B$ farkını büyütüyor. Thermocouple hassas oluyor (~50 µV/°C). Karşılaştırma için Cu–Al gibi bir çift sadece birkaç µV/°C verir.
 - **Bağlantı:** Magnon drag Fe'nin manyetik düzenine bağlı. Curie sıcaklığına (~770 °C) yaklaşınca manyetik düzen bozuluyor, bu yüzden Fe'nin $S$ değeri de değişiyor. Bölüm 4'teki "üst sıcaklık sınırı" konusuna buradan atıf yapabilirsin.
 
-> Fe ve Constantan'ın mutlak $S$ değerlerini (oda sıcaklığında yaklaşık olarak Fe +, Constantan −) mutlaka bir kaynaktan alıp tabloya koy. Sayıları buradan değil, kaynaktan yaz.
+> **Doğrulanan sayılar:** Oda sıcaklığında Fe ≈ +14 µV/K (Gomes et al. 2023; nanowire ölçümü, makaleye göre bulk Fe ile aynı). Type J: 0 °C'de 50,381, 25 °C'de 51,752, 100 °C'de 54,361 µV/°C ve E(100 °C) = 5,2689 mV (NIST Monograph 175, Section 6). Constantan ≈ 14 − 51,8 ≈ −38 µV/K bu iki kaynaktan **hesaplandı**, doğrudan ölçüm değil.
+>
+> Kısa referans metin (~1,35 sayfa): [odev-01-bolum-2-seebeck-referans.docx](odev-01-bolum-2-seebeck-referans.docx)
 
 ## 6. Yazım planı (paragraf paragraf)
 
