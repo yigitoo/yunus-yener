@@ -20,7 +20,7 @@ Deneyler Cuma günleri. Her deneyin hocası/asistanı ayrı; kapakta "Supervisor
 | Tarih | Föy no | Deney | Hoca / Asistan | Lab | Rapor |
 |-------|--------|-------|----------------|-----|-------|
 | 09.10.2026 | Exp 8 | Mineral Processing (Ore Dressing) | Assoc.Prof.Dr. Burak BİROL / Res.Asst. Ozan AYDIN | KMC-207 | ✅ [el yazısı](exp8-ore-dressing-yunus-yener.pdf) |
-| 16.10.2026 | Exp 6 | Polymer Matrix Composite Production | Assoc.Prof.Dr. Aylin ALTINBAY / Teaching Asst. Ali Rıfat ÜNAL | KMC-206 | rapor repoda yok · [saat kartları 1](exp6/exp6-watch-1.png) [2](exp6/exp6-watch-2.png) [3](exp6/exp6-watch-3.png) [4](exp6/exp6-watch-4.png) |
+| 16.10.2026 | Exp 6 | Polymer Matrix Composite Production | Assoc.Prof.Dr. Aylin ALTINBAY / Teaching Asst. Ali Rıfat ÜNAL | KMC-206 | rapor repoda yok · [çalışma PDF](exp6/exp6-composite-calisma-dosyasi.pdf) · [saat kartları 1](exp6/exp6-watch-1.png) [2](exp6/exp6-watch-2.png) [3](exp6/exp6-watch-3.png) [4](exp6/exp6-watch-4.png) |
 | 23.10.2026 | Exp 3 | Powder Metallurgy | Prof.Dr. Alptekin KISASÖZ / Res.Asst. Zekeriya CÖMERT & Res.Asst. Caner KORKMAZ | KMC-207 | repoda yok (sadece [arkadaş için kısa versiyon](exp3-pm-lab-report-alternative.pdf)) |
 | 30.10.2026 | Exp 7 | Reduction Electrolysis | Prof.Dr. Metin GENÇTEN / Res.Asst. Mustafa Alperen ŞAKAR | KMC-0303 | repoda yok |
 | 06.11.2026 | Exp 4 | The Sol-Gel Technique | Assoc.Prof.Dr. Suna AVCIOĞLU / Res.Asst. Serra ERSOY | KMC-310 | ✅ [bilgisayar](exp4-sol-gel-yunus-yener.pdf) |
