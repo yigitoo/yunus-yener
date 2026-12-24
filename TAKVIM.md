@@ -14,7 +14,7 @@
 | 27.11.2026 | MSE4121 | Lab Deneyi — Exp 2 Ceramic Slip Casting (rapor taslağı hazır, teslim tarihi bilinmiyor) | 🟡 |
 | 04.12.2026 | MSE4121 | Lab Deneyi — Exp 10 Waste Metal Recycling (KMC-107) (rapor taslağı hazır, teslim tarihi bilinmiyor) | 🟡 |
 | 11.12.2026 | MSE4121 | Lab Deneyi — Exp 5 Glass Production (KMC-106) (rapor taslağı hazır, teslim tarihi bilinmiyor) | 🟡 |
-| 18.12.2026 | MSE4121 | Lab Deneyi — Exp 9 Pyrometallurgy (KMC-204) | ⏳ |
+| 18.12.2026 | MSE4121 | Lab Deneyi — Exp 9 Pyrometallurgy (KMC-204) (rapor taslağı hazır, teslim tarihi bilinmiyor) | 🟡 |
 | 25.12.2026 | MSE4121 | Lab telafi (make-up) haftası | ⏳ |
 
 ## Bahar 2027
