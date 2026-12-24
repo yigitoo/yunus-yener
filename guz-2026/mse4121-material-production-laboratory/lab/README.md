@@ -29,7 +29,7 @@ Deneyler Cuma günleri. Her deneyin hocası/asistanı ayrı; kapakta "Supervisor
 | 27.11.2026 | Exp 2 | Ceramic Production via Casting Slurry into Plaster Mold | Prof.Dr. Nilgün KUŞKONMAZ / Res.Asst. Mustafa BORUCU | KMD-302B | 🟡 [taslak](exp2/exp2-ceramic-slurry-yunus-yener.pdf) · [Excel](exp2/exp2-slurry-data.xlsx) · [quiz](exp2/exp2-prelab-quiz.png) |
 | 04.12.2026 | Exp 10 | Waste Metal Recycling and Casting | Assist.Prof.Dr. Serhat ACAR / Res.Asst. Oğuler SAZCI | KMC-107 | 🟡 [taslak](exp10/exp10-waste-metal-recycling-yunus-yener.pdf) |
 | 11.12.2026 | Exp 5 | Glass Production | Prof.Dr. Miray ÇELİKBİLEK ERSUNDU / Res.Asst. Utku EKİM | KMC-106 | 🟡 [taslak](exp5/exp5-glass-production-yunus-yener.pdf) · [saat kartları](exp5/exp5-watch-1.png) |
-| 18.12.2026 | Exp 9 | Pyrometallurgy | Assoc.Prof.Dr. Yahya BAYRAK / Res.Asst. Berk ÇOBAN | KMC-204 | 🟡 [taslak](exp9/exp9-pyrometallurgy-yunus-yener.pdf) (pelet verileri Grup 4 raporundan, teyit bekliyor) |
+| 18.12.2026 | Exp 9 | Pyrometallurgy | Assoc.Prof.Dr. Yahya BAYRAK / Res.Asst. Berk ÇOBAN | KMC-204 | 🟡 [taslak](exp9/exp9-pyrometallurgy-yunus-yener.pdf) (kendi tartımlarımızla) |
 | 25.12.2026 | — | Make-up sessions (telafi) | | | |
 
 Rapor teslim tarihleri: **bilinmiyor**, öğrenince buraya ve `TAKVIM.md`'ye eklenecek.
