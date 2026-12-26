@@ -44,5 +44,6 @@
 ## Sınav Hazırlık
 
 - Final planı ve hoca ipuçları: [final-plan](sinavlar/final-plan.md)
+- 10 deney özeti: [final-ozet.pdf](sinavlar/final-ozet.pdf)
 - Önemli formüller / diyagramlar:
 - Sık çıkan soru tipleri:

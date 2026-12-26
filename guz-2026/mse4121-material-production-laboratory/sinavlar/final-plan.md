@@ -1,21 +1,23 @@
 # MSE4121 Final Çalışma Planı
 
+**Özet PDF (10 deney, 6 sayfa):** [final-ozet.pdf](final-ozet.pdf)
+
 - **Kapsam:** föyün tamamı ([foy.pdf](../lab/foy.pdf), Exp 1–10)
 - **Sınav tarihi:** bilinmiyor · **Süre:** 1 saat (Serra ERSOY)
 - İpuçları sınıf grubundan aktarıldı, aksi yazılmadıkça hocalardan doğrudan alınmadı. Kesin bilgi değildir; yeni bilgi geldikçe güncellenecek.
 
 | Föy no | Deney | Asistan | İpucu | Çalışıldı mı |
 |--------|-------|---------|-------|--------------|
-| Exp 1 | Precipitation Hardening | Aybike Lara PEKER | Klasik soru; her şeye çalışın, föye bakın | 🟡 başlandı |
-| Exp 2 | Ceramic Slurry | Mustafa BORUCU | Föyden | ⏳ |
-| Exp 3 | Powder Metallurgy | Zekeriya CÖMERT | Föyden; avantaj ve dezavantajlar (slaytı aşağıda) | ⏳ |
-| Exp 4 | Sol-Gel | Serra ERSOY | **Hocadan doğrudan (26.12):** soru calcination, sintering gibi ısıl işlemlerden; deneyin yapılışıyla ilgili, deney günü konuşulan bir soru. **Spin coating sorulmadı.** [deney notları](../lab/exp4/deney-notlari.md) | 🟡 anlatıldı |
-| Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir | 🟡 anlatıldı |
-| Exp 6 | Polymer Matrix Composite | Ali Rıfat ÜNAL | Accelerator / initiator görevi çıkabilir (tahmin) | 🟡 quiz için çalışıldı |
-| Exp 7 | Reduction Electrolysis | Mustafa Alperen ŞAKAR | Sayısal: Faraday, m = M·I·t / (n·F); birimlere dikkat | 🟡 anlatıldı |
-| Exp 8 | Ore Dressing | Ozan AYDIN | Sözel; flotation (flotasyon) olabilir (tahmin) | ⏳ |
-| Exp 9 | Pyrometallurgy | Berk ÇOBAN | Sayısal | 🟡 rapor hesabı yapıldı |
-| Exp 10 | Recycling and Casting | Oğuler SAZCI | Katılaşma hızının etkileri, kalıp tipleri | 🟡 anlatıldı |
+| Exp 1 | Precipitation Hardening | Aybike Lara PEKER | Klasik soru; her şeye çalışın, föye bakın | ✅ anlatıldı |
+| Exp 2 | Ceramic Slurry | Mustafa BORUCU | Föyden | ✅ anlatıldı |
+| Exp 3 | Powder Metallurgy | Zekeriya CÖMERT | Föyden; avantaj ve dezavantajlar (slaytı aşağıda) | ✅ anlatıldı |
+| Exp 4 | Sol-Gel | Serra ERSOY | **Hocadan doğrudan (26.12):** soru calcination, sintering gibi ısıl işlemlerden; deneyin yapılışıyla ilgili, deney günü konuşulan bir soru. **Spin coating sorulmadı.** [deney notları](../lab/exp4/deney-notlari.md) | ✅ anlatıldı |
+| Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir | ✅ anlatıldı |
+| Exp 6 | Polymer Matrix Composite | Ali Rıfat ÜNAL | Accelerator / initiator görevi çıkabilir (tahmin) | ✅ anlatıldı |
+| Exp 7 | Reduction Electrolysis | Mustafa Alperen ŞAKAR | Sayısal: Faraday, m = M·I·t / (n·F); birimlere dikkat | ✅ anlatıldı |
+| Exp 8 | Ore Dressing | Ozan AYDIN | Sözel; flotation (flotasyon) olabilir (tahmin) | ✅ anlatıldı |
+| Exp 9 | Pyrometallurgy | Berk ÇOBAN | Sayısal | ✅ anlatıldı |
+| Exp 10 | Recycling and Casting | Oğuler SAZCI | Katılaşma hızının etkileri, kalıp tipleri | ✅ anlatıldı |
 
 ## Exp 3 slaytı: toz metalurjisi
 
