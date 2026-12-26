@@ -34,3 +34,26 @@
 3. İlk yatırım (takım, pres, sinter teçhizatı) pahalıdır; seri üretim yoksa amortisman yüksektir.
 4. Metal tozu, ingot malzemeden pahalıdır.
 5. Parça boyutu pres kapasitesiyle sınırlıdır.
+
+## Çalışma sırası
+
+Önce sayısallar ve konusu belli olanlar: **7 → 9 → 5 → 10**, sonra **4 → 6 → 1 → 8 → 2 → 3**.
+
+## Arkadaş notu ile föy arasındaki farklar
+
+26.12.2026 tarihli sınıf notu (18 sayfa) föyle karşılaştırıldı. Hesapları yeniden yapıldı, hepsi tutuyor. Föyden ayrıldığı yerler:
+
+| Deney | Notta | Bizim föyde (foy.pdf) |
+|-------|-------|------------------------|
+| 6 | Elyafın **4 katı** reçine | **Twice** (2 katı); takviye ≈ %33, föyün %25–35 aralığına uyar |
+| 6 | Föydeki adlar: "katalizör" / "dondurucu" | "accelerating agent" / "initiating agent" |
+| 9 | Kömür 2,5 kat mı 1,5 kat mı belirsiz | "150% of the theoretical amount" → **1,5 kat** |
+| 7 | Cu için Ma = 63,54 | Ma = **63** g/mol; soruda verilen değer kullanılır |
+| 7 | 80 × 65 mm katot örneği "föyde" | Föy metninde bu sayılar yok, sadece sonuç (%99,2) var |
+| 9 | 10 g peletin 10/20/30 dk tartımları | Örnek veri, deney ölçümü değil |
+
+## Föydeki hatalı görünen yerler
+
+- Exp 9, denklem (4): ΔG° = 1.610.900 − 27.54 T; sayı hatalı görünüyor (%CO ≈ 100 veriyor).
+- Exp 7: redüksiyon anot reaksiyonu bir yerde elektronlar solda yazılmış; doğrusu 2H₂O → O₂ + 4H⁺ + 4e⁻ (föyün ilerisinde doğru).
+- Exp 2: deflokülasyonda "yükler nötralize olur" diyor; aynı bölümde deflokülantın zeta potansiyelini ve itmeyi artırdığı yazıyor, doğrusu bu.
