@@ -43,5 +43,6 @@
 
 ## Sınav Hazırlık
 
+- Final planı ve hoca ipuçları: [final-plan](sinavlar/final-plan.md)
 - Önemli formüller / diyagramlar:
 - Sık çıkan soru tipleri:
