@@ -9,13 +9,13 @@
 | Exp 1 | Precipitation Hardening | Aybike Lara PEKER | Klasik soru; her şeye çalışın, föye bakın | 🟡 başlandı |
 | Exp 2 | Ceramic Slurry | Mustafa BORUCU | Föyden | ⏳ |
 | Exp 3 | Powder Metallurgy | Zekeriya CÖMERT | Föyden; avantaj ve dezavantajlar (slaytı aşağıda) | ⏳ |
-| Exp 4 | Sol-Gel | Serra ERSOY | Isıl işlemler, calcination (kalsinasyon) | ⏳ |
-| Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir | ⏳ |
+| Exp 4 | Sol-Gel | Serra ERSOY | Isıl işlemler, calcination (kalsinasyon). **Geçen sene finalde: spin coating parametrelerinden hangisi etkisiz? (süre)** — [deney notları](../lab/exp4/deney-notlari.md) | 🟡 anlatıldı |
+| Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir | 🟡 anlatıldı |
 | Exp 6 | Polymer Matrix Composite | Ali Rıfat ÜNAL | Accelerator / initiator görevi çıkabilir (tahmin) | 🟡 quiz için çalışıldı |
-| Exp 7 | Reduction Electrolysis | Mustafa Alperen ŞAKAR | Sayısal: Faraday, m = M·I·t / (n·F); birimlere dikkat | ⏳ |
+| Exp 7 | Reduction Electrolysis | Mustafa Alperen ŞAKAR | Sayısal: Faraday, m = M·I·t / (n·F); birimlere dikkat | 🟡 anlatıldı |
 | Exp 8 | Ore Dressing | Ozan AYDIN | Sözel; flotation (flotasyon) olabilir (tahmin) | ⏳ |
 | Exp 9 | Pyrometallurgy | Berk ÇOBAN | Sayısal | 🟡 rapor hesabı yapıldı |
-| Exp 10 | Recycling and Casting | Oğuler SAZCI | Katılaşma hızının etkileri, kalıp tipleri | ⏳ |
+| Exp 10 | Recycling and Casting | Oğuler SAZCI | Katılaşma hızının etkileri, kalıp tipleri | 🟡 anlatıldı |
 
 ## Exp 3 slaytı: toz metalurjisi
 
