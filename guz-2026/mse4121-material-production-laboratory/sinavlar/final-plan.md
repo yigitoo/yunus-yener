@@ -1,15 +1,15 @@
 # MSE4121 Final Çalışma Planı
 
 - **Kapsam:** föyün tamamı ([foy.pdf](../lab/foy.pdf), Exp 1–10)
-- **Sınav tarihi:** bilinmiyor
-- İpuçları sınıf grubundan aktarıldı, hocalardan doğrudan alınmadı. Kesin bilgi değildir; yeni bilgi geldikçe güncellenecek.
+- **Sınav tarihi:** bilinmiyor · **Süre:** 1 saat (Serra ERSOY)
+- İpuçları sınıf grubundan aktarıldı, aksi yazılmadıkça hocalardan doğrudan alınmadı. Kesin bilgi değildir; yeni bilgi geldikçe güncellenecek.
 
 | Föy no | Deney | Asistan | İpucu | Çalışıldı mı |
 |--------|-------|---------|-------|--------------|
 | Exp 1 | Precipitation Hardening | Aybike Lara PEKER | Klasik soru; her şeye çalışın, föye bakın | 🟡 başlandı |
 | Exp 2 | Ceramic Slurry | Mustafa BORUCU | Föyden | ⏳ |
 | Exp 3 | Powder Metallurgy | Zekeriya CÖMERT | Föyden; avantaj ve dezavantajlar (slaytı aşağıda) | ⏳ |
-| Exp 4 | Sol-Gel | Serra ERSOY | Isıl işlemler, calcination (kalsinasyon). **Geçen sene finalde: spin coating parametrelerinden hangisi etkisiz? (süre)** — [deney notları](../lab/exp4/deney-notlari.md) | 🟡 anlatıldı |
+| Exp 4 | Sol-Gel | Serra ERSOY | **Hocadan doğrudan (26.12):** soru calcination, sintering gibi ısıl işlemlerden; deneyin yapılışıyla ilgili, deney günü konuşulan bir soru. **Spin coating sorulmadı.** [deney notları](../lab/exp4/deney-notlari.md) | 🟡 anlatıldı |
 | Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir | 🟡 anlatıldı |
 | Exp 6 | Polymer Matrix Composite | Ali Rıfat ÜNAL | Accelerator / initiator görevi çıkabilir (tahmin) | 🟡 quiz için çalışıldı |
 | Exp 7 | Reduction Electrolysis | Mustafa Alperen ŞAKAR | Sayısal: Faraday, m = M·I·t / (n·F); birimlere dikkat | 🟡 anlatıldı |
