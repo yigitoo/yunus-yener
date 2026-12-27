@@ -13,7 +13,7 @@
 | Exp 2 | Ceramic Slurry | Mustafa BORUCU | Föyden | ✅ anlatıldı |
 | Exp 3 | Powder Metallurgy | Zekeriya CÖMERT | Föyden; avantaj ve dezavantajlar (slaytı aşağıda) | ✅ anlatıldı |
 | Exp 4 | Sol-Gel | Serra ERSOY | **Hocadan doğrudan (26.12):** soru calcination, sintering gibi ısıl işlemlerden; deneyin yapılışıyla ilgili, deney günü konuşulan bir soru. **Spin coating sorulmadı.** [deney notları](../lab/exp4/deney-notlari.md) | ✅ anlatıldı |
-| Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir | ✅ anlatıldı |
+| Exp 5 | Glass Production | Utku EKİM | Teorik ama yorumlu; rapordaki sorulardan olabilir. **Yeni (27.12, Yunus aktardı):** cama eklenen element/oksitlerin cama kattığı özellikler sorulacak → föy Exp 5, post-lab soru 2 (14 oksit) | ✅ anlatıldı |
 | Exp 6 | Polymer Matrix Composite | Ali Rıfat ÜNAL | Accelerator / initiator görevi çıkabilir (tahmin) | ✅ anlatıldı |
 | Exp 7 | Reduction Electrolysis | Mustafa Alperen ŞAKAR | Sayısal: Faraday, m = M·I·t / (n·F); birimlere dikkat | ✅ anlatıldı |
 | Exp 8 | Ore Dressing | Ozan AYDIN | Sözel; flotation (flotasyon) olabilir (tahmin) | ✅ anlatıldı |
