@@ -1,7 +1,7 @@
 # MSE4121 Final Çalışma Planı
 
 **Özet PDF (10 deney, 6 sayfa):** [final-ozet.pdf](final-ozet.pdf)  
-**Saat kartları:** [saat-kartlari/](saat-kartlari/) (30 görsel, 120 kart; exp-01-1, exp-01-2 …) · [tek PDF](saat-kartlari/saat-kartlari.pdf)
+**Saat kartları:** [saat-kartlari/](saat-kartlari/) (12 görsel; ⭐ = hoca/grup ipucuna uyan kart) · [tek PDF](saat-kartlari/saat-kartlari.pdf)
 
 - **Kapsam:** föyün tamamı ([foy.pdf](../lab/foy.pdf), Exp 1–10)
 - **Sınav tarihi:** bilinmiyor · **Süre:** 1 saat (Serra ERSOY)
