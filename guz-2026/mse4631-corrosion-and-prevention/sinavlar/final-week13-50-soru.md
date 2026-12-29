@@ -1,7 +1,7 @@
 # Final Hazırlık: Week 13, 50 Öğretici Soru
 
 > **Konu:** Cathodic and Anodic Protection (katodik ve anodik koruma), defter PDF'i **s.44–46** (22 Aralık dersi).
-> **Nasıl kullanılır:** Önce soruyu çöz, sonra hemen altındaki açıklamayı oku. Açıklamada doğru şıkkın neden doğru, diğer şıkların neden yanlış olduğu yazıyor.
+> **Nasıl kullanılır:** Önce soruyu çöz. Cevap her sorunun **sağ alt köşesinde** küçük ve soluk yazıyla duruyor. Açıklamalar (doğru şıkkın neden doğru, diğer şıkların neden yanlış olduğu) en sonda, **"Açıklamalı çözümler"** bölümünde.
 > Hocanın finalde CP ve AP hakkında soru soracağı not edilmişti. Bu yüzden S2–S7 (CP temeli, Pourbaix) ve S46–S50 (anodik koruma ve karşılaştırma) özellikle önemli.
 
 ## Bölüm 1: Temel fikir (s.44, sol sütun)
@@ -13,11 +13,7 @@ b) Blok korozyona uğrarken yapıya elektron vererek yapının korozyonunu durdu
 c) Yapının yüzeyine çinko kaplama oluşturmak
 d) Deniz suyundaki O₂'yi kimyasal olarak bağlamak
 
-✅ **Cevap: b.** Blok bir kurban anottur. Çinko çelikten daha aktiftir, kendisi çözünür ve verdiği elektronlarla çeliği korur. Bu, galvanik korozyonun bilerek kullanılmasıdır (s.44, opening question).
-
-- **a)** Blokların mekanik bir görevi yok. Görevleri tamamen elektrokimyasal.
-- **c)** Blok yapıyı kaplamaz, yapıya kaynaklanmış ayrı bir parçadır. Kaplama (galvaniz) ayrı bir yöntem (Blok 6).
-- **d)** O₂'yi bağlamak oksijen çöpçüsü inhibitörlerin işidir (sülfit), sadece kapalı sistemlerde işe yarar (Blok 6).
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -28,11 +24,7 @@ b) Metalin potansiyelini yükseltip pasif film oluşturmak
 c) Ortamdaki Cl⁻ iyonlarını uzaklaştırmak
 d) Katot reaksiyonunun istediği elektronları dışarıdan vererek metalin elektron vermesini, yani çözünmesini önlemek
 
-✅ **Cevap: d.** Slayt başlığı: "Make the whole structure a cathode." Elektronları dışarıdan biz veririz, metal elektron vermek zorunda kalmaz, bütün yapı katot olur (s.44).
-
-- **a)** Bariyer koruması kaplamanın (boya, galvaniz) işidir, CP'nin değil.
-- **b)** Bu **anodik** korumanın prensibi. CP potansiyeli yükseltmez, düşürür.
-- **c)** Bu ortam kontrolü (Blok 6). CP ortamı değiştirmez, metale elektron verir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -43,11 +35,7 @@ b) E_corr'un üstüne çıkar. Metal pasifleşir.
 c) E_corr'da sabit kalır. Sadece katot reaksiyonu hızlanır.
 d) Sıfır volta iner. Metal elektriksel olarak nötr olur.
 
-✅ **Cevap: a.** Slayt: potansiyel E_corr'un altına, metalin kendi equilibrium potential'ine doğru düşer. O noktada anodik akım sıfırdır ve metal çözünmez (s.44).
-
-- **b)** Potansiyeli yükseltip pasifleştirmek anodik korumadır.
-- **c)** Potansiyel sabit kalsaydı metal korozyona devam ederdi. CP'nin bütün amacı potansiyeli değiştirmek.
-- **d)** "Sıfır volt" diye bir hedef yok. Hedef, metalin kendi denge potansiyeli ve bu negatif bir değerdir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -58,11 +46,7 @@ b) Immunity bölgesinde. CP onu passivity bölgesine taşır.
 c) Corrosion bölgesinde. CP potansiyeli aşağı çekip onu immunity bölgesine taşır.
 d) Corrosion bölgesinde. CP potansiyeli yukarı itip onu passivity bölgesine taşır.
 
-✅ **Cevap: c.** Slayt: "Steel in neutral water sits in the corrosion region." CP eksi yük verir, potansiyel aşağı iner, çelik immunity bölgesine girer (s.44).
-
-- **a)** Nötr sudaki çelik korunmasız hâlde pasif değildir, paslanır.
-- **b)** Immunity bölgesindeki çeliğin korunmaya ihtiyacı olmazdı.
-- **d)** Yukarı itip passivity'ye götürmek **anodik** korumadır. En sık yapılan karışıklık bu.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -73,11 +57,7 @@ b) Immunity'de metal kararlıdır ve hiç çözünmez. Passivity'de metali yüze
 c) Immunity'de oksit filmi oluşur. Passivity'de metal hiç çözünmez.
 d) Immunity yüksek pH'ta, passivity düşük pH'ta görülür
 
-✅ **Cevap: b.** Immunity'de metal kendiliğinden güvendedir, film gerekmez. Passivity'de metal çözünmek ister ama film onu durdurur (s.44 ve s.46).
-
-- **a)** Karşılaştırma tablosundaki son satır: CP'de korozyon "practically stops", AP'de "continues, but very slowly". Yani farklı şeyler.
-- **c)** Tanımlar ters yazılmış.
-- **d)** Bölgeleri pH değil, **potansiyel** ayırır. Immunity diyagramın altında, passivity yukarısında.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -88,11 +68,7 @@ b) İkisi de sadece korozyon hızını gösterir
 c) Pourbaix sadece oksidasyon için, Evans sadece sulu korozyon için kullanılır
 d) Pourbaix nereye gidileceğini (hangi bölgeye), Evans ne kadar akım gerektiğini gösterir
 
-✅ **Cevap: d.** Slayttaki cümle: "The Pourbaix diagram tells us where to go (Week 4); the Evans diagram tells us how much current it takes (Week 7)." (s.44)
-
-- **a)** Görevler ters yazılmış.
-- **b)** Pourbaix bir **termodinamik** harita, hız göstermez. Hız ve akım Evans'tan okunur.
-- **c)** Oksidasyon için kullanılan diyagram Ellingham'dır (Week 11). Pourbaix sulu ortam içindir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -103,11 +79,7 @@ b) Kurban anotta yapı katot, ICCP'de anot olur
 c) Kurban anot sadece denizde, ICCP sadece toprakta kullanılır
 d) ICCP'de elektronları çinko gibi daha aktif bir metal verir
 
-✅ **Cevap: a.** Slayttaki cümle: "In both, the structure becomes the cathode of a cell; the only difference is where the electrons come from." (s.44)
-
-- **b)** İkisinde de yapı **katottur**. Yapı anot olsaydı korozyona uğrardı.
-- **c)** İkisi de her iki ortamda kullanılır: toprakta Mg anot, denizde büyük gemilerde ICCP var.
-- **d)** Defterdeki not "daha aktif bir metal sanırım" bu yanılgıydı. ICCP anotları **inerttir**, elektronu şebeke verir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -120,11 +92,7 @@ b) Akımı sınırsızdır
 c) Güç kaynağı gerektirmez. Sürücü voltajı küçüktür (≤ ~1 V), bu yüzden verebileceği akım sınırlıdır.
 d) Sürekli elektrik tüketir
 
-✅ **Cevap: c.** Slayt: "No power supply needed; simple, no adjustment. Its driving voltage is small (≤ ~1 V), so the current it can give is limited." (s.44)
-
-- **a)** Rectifier ve ayarlanabilir voltaj **ICCP**'nin özelliği.
-- **b)** Tam tersi: voltaj küçük olduğu için akım sınırlı.
-- **d)** Elektrik tüketen ICCP'dir. Kurban anot kendi metalini tüketir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -135,11 +103,7 @@ b) Şebekenin voltajını
 c) Referans elektrodun okuduğu değeri
 d) Anodun erime sıcaklığını
 
-✅ **Cevap: a.** Slayt: "Driving voltage = potential difference between the anode and the protected steel; it pushes the current (I = ΔU/R)." (s.44)
-
-- **b)** Kurban anotta şebeke yok. Şebeke ICCP'ye ait.
-- **c)** Referans elektrot yapının **potansiyelini** ölçer (koruma kriteri). Sürücü voltaj ise iki metal arasındaki fark.
-- **d)** Sıcaklıkla ilgisi yok, elektriksel bir büyüklük.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -150,11 +114,7 @@ b) Al (~%85)
 c) Üçü de eşittir
 d) Zn (~%95)
 
-✅ **Cevap: d.** Tablo: "Zinc · reliable. Highest efficiency: ~95 %." (s.44)
-
-- **a)** Mg'nin verimi en **düşük** olanı (~%50). Kendi kendine en çok korozyona uğrayan o.
-- **b)** Al ~%85, Zn'den düşük.
-- **c)** Tabloda değerler açıkça farklı.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -165,11 +125,7 @@ b) Anot korurken bir yandan kendi kendine de korozyona uğrar. Bu kısım boşa 
 c) Anot sıcaklıkla genleşir
 d) Anot yüzeyinde boya olduğu için
 
-✅ **Cevap: b.** Slayt altyazısı: "Capacity comes from Faraday's law; the anode also corrodes a little by itself, so the practical value is lower." (s.44)
-
-- **a)** Fark sistematik ve her anotta var. Verim sütunu bu farkı gösteriyor.
-- **c)** Genleşmenin kapasiteyle ilgisi yok.
-- **d)** Anotlar asla boyanmaz (s.44, gemi slaytı).
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -180,11 +136,7 @@ b) Zn, çünkü verimi en yüksektir
 c) Al (Al-Zn-In), çünkü kg başına en çok akımı verir: 1 kg Al, 3 kg Zn kadar akım verir
 d) Hurda çelik, çünkü en ucuz metaldir
 
-✅ **Cevap: c.** Tablo: "Aluminium · most current. 1 kg Al = current of 3 kg Zn. Cheapest for large marine structures." (s.44)
-
-- **a)** Mg deniz suyunda çok çabuk tükenir: "Used up too fast in seawater."
-- **b)** Zn güvenilirdir ama ağırdır. Aynı akım için Al'un üç katı kütle gerekir.
-- **d)** Hurda çelik ICCP'de çözünen anot olarak kullanılır (s.45), kurban anot olarak değil. Korunan çelikle aynı metal olduğu için aralarında sürücü voltaj olmaz.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -195,11 +147,7 @@ b) Zn, çünkü toprak deniz suyundan daha iletkendir
 c) Al, çünkü toprakta en yüksek verime sahiptir
 d) Hiçbiri, toprakta kurban anot çalışmaz
 
-✅ **Cevap: a.** I = ΔU / R. Toprakta R büyük olduğu için büyük ΔU gerekir. Mg'nin sürücü voltajı 0.65–0.9 V, Zn ve Al'un ise yaklaşık 0.25 V. Tablo: "Magnesium · strongest push. Large driving voltage: soil, fresh water." (s.44)
-
-- **b)** Ters: toprak deniz suyundan **daha az** iletkendir.
-- **c)** Al'un sürücü voltajı da Zn gibi küçük, toprakta yeterli akımı itemez.
-- **d)** Çalışır. Hemen yandaki slayt "A buried pipeline with a magnesium anode."
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -210,11 +158,7 @@ b) Deniz suyunun direnci küçüktür. Mg'nin büyük sürücü voltajı gereği
 c) Mg deniz suyunda katot olur
 d) Mg deniz suyunda hiç çözünmez
 
-✅ **Cevap: b.** Slayt: "Used up too fast in seawater." Sebep yine I = ΔU / R: R küçük ve ΔU büyük olunca I çok büyük olur (s.44).
-
-- **a)** Mg pasifleşmez. Sorun az akım değil, fazla akım.
-- **c)** Mg galvanik serinin en aktif ucundadır. Çeliğe karşı her zaman anot olur.
-- **d)** Tam tersi, çok hızlı çözünür.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -225,11 +169,7 @@ b) Anodu mekanik darbelerden korumak
 c) Anodun korozyonunu durdurmak
 d) Anodun etrafını nemli tutup topraktaki direnci düşürmek
 
-✅ **Cevap: d.** Slayt: "The Mg anode sits in a backfill (gypsum, bentonite) to stay moist." Nem, akımın topraktan geçmesini kolaylaştırır (s.44).
-
-- **a)** Yalıtırsa devre kopar ve koruma durur.
-- **b)** Slaytta böyle bir görev yazmıyor. Amaç nem.
-- **c)** Kurban anodun **çözünmesi gerekiyor**. Durdurmak korumayı bitirir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -240,11 +180,7 @@ b) Elektronlar topraktan, iyonlar kablodan geçer
 c) Akım sadece kablodan geçer, toprağa gerek yoktur
 d) Akım sadece topraktan geçer, kabloya gerek yoktur
 
-✅ **Cevap: a.** Slayt: "Electrons flow in the cable, ionic current in the soil." Devre bir halka: Mg → kablo → boru → toprak → Mg (s.44).
-
-- **b)** Metal kablo iyon taşıyamaz, toprak da serbest elektron taşımaz. Roller ters.
-- **c)** Toprak olmazsa halka kopar. Toprak elektrolittir.
-- **d)** Kablo olmazsa elektronun anottan boruya geçecek metal yolu olmaz.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -255,11 +191,7 @@ b) Kaplama yüzeyin çoğunu korur. CP sadece kaplamadaki küçük hatalara akı
 c) Mg anot boru boyunca kendiliğinden yayılır
 d) Kaplamalı boru hiç akım gerektirmez
 
-✅ **Cevap: b.** s.45'teki akım yoğunluğu slaytı: "Coating + cathodic protection: the coating protects most of the surface, cathodic protection only the defects in the coating." Kaplamalı çelik çıplağa göre binlerce kat daha az akım ister (s.44–45).
-
-- **a)** Mg'nin sürücü voltajı 0.65–0.9 V, yani sınırlı.
-- **c)** Anot yerinde durur. Yayılan şey topraktaki akım.
-- **d)** Kaplama mükemmel değildir. Delik ve çiziklerin akıma ihtiyacı var (0.01–0.1 mA/m²).
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -270,11 +202,7 @@ b) Pervane çelikten olduğu için anoda ihtiyaç duymaz
 c) Bronz pervane çelikten daha soydur ve büyük bir katot gibi davranır. Yanındaki çeliği galvanik olarak çürütmemesi için orada daha fazla anot gerekir.
 d) Anotlar pervaneyi frenlemek için konur
 
-✅ **Cevap: c.** Slayt: "The bronze propeller is nobler than steel and acts as a large cathode; so more anodes are placed around it." (s.44)
-
-- **a)** Derinlikle ilgisi yok. Sebep galvanik çift.
-- **b)** Pervane **bronzdan** yapılır, çelikten değil. Sorun tam da bu farklı metal.
-- **d)** Anotların mekanik bir görevi yok.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -285,11 +213,7 @@ b) Boya anodun ağırlığını artırır
 c) Boya anodu daha hızlı çözdürür
 d) Boyalı anot katot olur ve gövdeyi çürütür
 
-✅ **Cevap: a.** Slayt: "Anodes are never painted: paint separates the anode from the water and it can no longer give current." (s.44)
-
-- **b)** Ağırlıkla ilgisi yok.
-- **c)** Boya çözünmeyi hızlandırmaz, tamamen durdurur. Sorun da bu.
-- **d)** Zn ya da Al boyalı olsa bile çelikten aktiftir. Sadece suyla teması kesildiği için devre dışı kalır.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -302,11 +226,7 @@ b) Yapı ve anot aynı kutba bağlanır
 c) Rectifier'a gerek yoktur, anot doğrudan şebekeye bağlanır
 d) Yapı eksi (−), inert anotlar artı (+) kutba bağlanır. Rectifier AC'yi DC'ye çevirir.
 
-✅ **Cevap: d.** Slayt: "A rectifier converts mains AC into DC. The structure goes to the negative terminal, slowly consumed inert anodes to the positive." (s.44)
-
-- **a)** Bu ters bağlantı. Yapı anot olur ve hızla çürür (S22).
-- **b)** Aynı kutupta potansiyel farkı olmaz, akım akmaz.
-- **c)** Korozyon için DC gerekir. Şebekenin AC'si önce rectifier ile DC'ye çevrilmelidir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -317,11 +237,7 @@ b) Korunan yapının metali
 c) Su ya da klorür. Bu yüzden anotlar çok yavaş aşınır.
 d) Hiçbir şey, anotta reaksiyon olmaz
 
-✅ **Cevap: c.** Slayt: "The anodes are inert: water or chloride is oxidized on them instead of the metal, so they wear very slowly." (s.44)
-
-- **a)** Kendi metali çözünen anot kurban anottur. (s.45'teki tabloda hurda çelik istisnası var, ama o "inert" değil "dissolving" grubunda.)
-- **b)** Yapı katottur. Katotta yükseltgenme değil indirgenme olur.
-- **d)** Devre kapanması için anotta mutlaka bir yükseltgenme olmalı. Elektronlar oradan çıkıyor.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -332,11 +248,7 @@ b) Koruma aynı şekilde devam eder
 c) Sadece anotlar daha yavaş aşınır
 d) Yapı immunity bölgesinin daha da altına iner
 
-✅ **Cevap: a.** Slayt: "If the terminals are reversed, the structure becomes the anode and corrodes rapidly." (s.44)
-
-- **b)** DC'de yön her şeydir. Ters bağlamak korumayı saldırıya çevirir.
-- **c)** Anotlar artık katot olur. Asıl sorun yapının anot olması.
-- **d)** Ters bağlama potansiyeli **yukarı** iter, aşağı değil.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -347,11 +259,7 @@ b) Akım yanlış yere kaçar ve stray current (kaçak akım) korozyonuna yol a�
 c) Rectifier otomatik olarak AC vermeye başlar
 d) Yapı pasifleşir
 
-✅ **Cevap: b.** Slayt: "Cables and their insulation must be sound: a damaged cable sends current to the wrong place and causes stray current (Week 10)." (s.44)
-
-- **a)** Hasarlı kablo akım için yeni bir çıkış noktası açar.
-- **c)** Rectifier her zaman DC verir. Hasar akımın yönünü değil yerini değiştirir.
-- **d)** Pasifleşmenin kablo hasarıyla ilgisi yok.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -362,11 +270,7 @@ b) Toprağı kurutur ve akımı azaltır
 c) Anot ile toprak arasındaki direnci düşürür. Reaksiyonun bir kısmı kokun üzerinde olduğu için anot daha uzun dayanır.
 d) Anodu daha aktif bir metale dönüştürür
 
-✅ **Cevap: c.** Slayt: "Coke breeze packed around the anodes. Lowers the resistance between anode and soil. Part of the reaction happens on the coke, so the anode lasts longer." Defterdeki not: "anot ömrünü uzatıyor." (s.44)
-
-- **a)** Yalıtım devreyi koparır.
-- **b)** Kurumak direnci artırır. İstenen şeyin tam tersi.
-- **d)** Kok karbondur, anodu kimyasal olarak dönüştürmez.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -377,11 +281,7 @@ b) Sadece deniz suyunda
 c) Kurban anot kullanılan her yerde
 d) Akım ihtiyacı çok küçük olduğunda
 
-✅ **Cevap: a.** Slayt: "Deep bed: in a well tens of metres deep. Deep bed is chosen in cities and where the topsoil is dry." Şehirde yatay hendek için yer yoktur. Kuru üst toprak da akımı zor iletir (s.44).
-
-- **b)** Anot yatağı toprakta kurulur. Denizde anotlar doğrudan suya konur.
-- **c)** Anot yatağı ICCP'nin parçasıdır, kurban anotun değil.
-- **d)** Derinlik akım miktarına göre değil, yere ve toprağın durumuna göre seçilir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -392,11 +292,7 @@ b) Kaplama yaşlandıkça hatalar artar, daha fazla akım gerekir. Akım rectifi
 c) Akım azaltılır, çünkü yaşlı kaplama daha iyi korur
 d) Rectifier kapatılır
 
-✅ **Cevap: b.** Slayt: "Current is raised as the coating ages." Kurban anotta ise yeni anot eklemek gerekir (s.44–45).
-
-- **a)** Gereksiz. ICCP'nin avantajı akımın ayarlanabilmesi.
-- **c)** Yaşlanan kaplamada delik ve çizik artar, yani akım ihtiyacı artar.
-- **d)** Korumayı tamamen bitirir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -407,11 +303,7 @@ b) ICCP anodu akımı üretir, kurban anot sadece iletir
 c) Kurban anot hiç tükenmez
 d) Kurban anot akımı üretmek için kendini harcar. ICCP anodu akımı sadece geçirir, enerji şebekeden gelir.
 
-✅ **Cevap: d.** Slayttaki son cümle: "A sacrificial anode uses itself up to make the current; an impressed-current anode only passes it, and the energy comes from the grid." (s.44)
-
-- **a)** ICCP anodu inerttir, enerjiyi şebeke verir.
-- **b)** Roller ters yazılmış.
-- **c)** Kurban anot zamanla tükenir. Kontrol edilip değiştirilir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -422,11 +314,7 @@ b) Pb-Ag (0.025 kg/A·yıl)
 c) Hurda çelik (9 kg/A·yıl)
 d) Yüksek Si'li dökme demir (0.2 kg/A·yıl)
 
-✅ **Cevap: c.** Hurda çelik "dissolving" (çözünen) gruptadır: kendisi Fe → Fe²⁺ + 2e⁻ ile çözünür, kurban anot gibi tükenir (s.45).
-
-- **a)** Platinli Ti en **az** tüketilen, "inert" grupta. Yüzeyinde sadece gaz çıkar.
-- **b)** Pb-Ag "semi-inert": PbO₂ filmi çözünmesini durdurur.
-- **d)** Fe-Si de "semi-inert": SiO₂ filmi anodu korur.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -437,11 +325,7 @@ b) H₂ çıkar, anodun etrafı bazikleşir
 c) Hiç gaz çıkmaz
 d) CO₂ çıkar, anodun etrafı bazikleşir
 
-✅ **Cevap: a.** Slayt: "Gas is evolved at the anode: O₂ in fresh water and soil, Cl₂ in seawater, CO₂ in coke backfill; in every case the area around the anode turns acidic." (s.45)
-
-- **b)** H₂ ve baz **katotta** oluşur, özellikle aşırı korumada (s.45).
-- **c)** Inert anotta yükseltgenen şey su ya da Cl⁻ olduğu için gaz çıkar.
-- **d)** CO₂ kok dolguda çıkar. Üstelik her durumda ortam asidikleşir, bazikleşmez.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -452,11 +336,7 @@ b) Anodik koruma
 c) Hiçbiri, küçük yapılara CP uygulanmaz
 d) Kurban anotlar
 
-✅ **Cevap: d.** Slayttaki kural: "Small structure, conductive water → sacrificial anodes. Large structure, resistive soil, growing demand → impressed current." (s.45)
-
-- **a)** ICCP elektrik, rectifier ve bakım ister. Küçük yapıda gereksiz masraf.
-- **b)** AP güçlü asitler ve pasifleşebilen metaller içindir, deniz suyundaki bir yapı için değil.
-- **c)** Su ısıtıcısındaki Mg çubuk bile küçük bir yapıya uygulanan CP'dir (s.45).
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -467,11 +347,7 @@ b) Çok düşüktür, çünkü sürücü voltaj ve akım küçüktür
 c) ICCP ile aynıdır
 d) Girişim sadece kurban anotlarda görülür
 
-✅ **Cevap: b.** Tablo: "Interference with others: very low" (kurban anot), "possible; needs checks" (ICCP). Liman örneğinde de kurban anot seçilme sebeplerinden biri bu: "no effect on berthed ships." (s.45)
-
-- **a)** Yüksek risk ICCP'de, onlarca voltluk akım yüzünden.
-- **c)** Tabloda açıkça farklı yazıyor.
-- **d)** Ters: "Your CP can corrode your neighbour" slaytı bir ICCP sistemini anlatıyor.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -484,11 +360,7 @@ b) Cu/CuSO₄ elektroduna karşı −0.50 V
 c) Ag/AgCl elektroduna karşı +0.85 V
 d) Cu/CuSO₄ elektroduna karşı 0 V
 
-✅ **Cevap: a.** Slayt: "Steel in soil is protected when it reads −0.85 V or more negative against a Cu/CuSO₄ reference electrode." (s.45)
-
-- **b)** −0.5 V civarı topraktaki **çıplak**, yani korunmayan çeliğin değeri. Slayttaki ölçekte korozyon bölgesinde.
-- **c)** Pozitif bir değer koruma değil. Yönü de elektrodu da yanlış.
-- **d)** 0 V korunmuş bir değer değil.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -499,11 +371,7 @@ b) −1.50 V
 c) −0.80 V
 d) −0.50 V
 
-✅ **Cevap: c.** Slayt: "In seawater the same condition reads −0.80 V against Ag/AgCl." Koruma aynı, sayı farklı, çünkü referans elektrot farklı (s.45).
-
-- **a)** −0.85 V Cu/CuSO₄ değeri. Elektrot değişince sayı değişir.
-- **b)** Bu kadar negatif bir okuma aşırı koruma bölgesindedir.
-- **d)** Korunmamış çeliğe yakın bir değer.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -514,11 +382,7 @@ b) Çelik pasifleşir
 c) Çelik anot olur
 d) Hidrojen çıkar. Bu aşırı korumadır (over-protection).
 
-✅ **Cevap: d.** Slayt: "Too negative is not good either: below about −1.1 V hydrogen is evolved." (s.45)
-
-- **a)** Slayt başlığı: "Too much protection is also harmful."
-- **b)** Pasifleşme yukarıda olur, anodik koruma tarafında.
-- **c)** Çok negatif potansiyelde çelik fazlasıyla katottur, anot olmaz.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -529,11 +393,7 @@ b) Toprağın direnci (IR drop) okumayı bozar. Boru olduğundan daha iyi korunu
 c) Okuma boruyu olduğundan daha kötü korunuyormuş gibi gösterir
 d) Hiçbir sorun yoktur, en doğru ölçüm budur
 
-✅ **Cevap: b.** Slayt: "A reading taken with the current on makes the pipe look better than it is; the reading at the instant of switch-off tells the truth." (s.45)
-
-- **a)** Okuma sıfır çıkmaz, sadece olduğundan daha negatif görünür.
-- **c)** Yön ters: daha **iyi** görünür. Tehlikeli olan da bu, çünkü sorun gizlenir.
-- **d)** Slaytta açıkça yanlış okuma olduğu yazıyor.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -544,11 +404,7 @@ b) Kurban anotların yedek parçalarıdır
 c) Rectifier'ı kontrol eden cihazlardır
 d) Boruya kaynaklanmış kaplama yamalarıdır
 
-✅ **Cevap: a.** Slayt: "Small bare steel pieces buried next to the pipe. They imitate what a coating defect experiences. IR-free potential, current and mass loss are measured." (s.45)
-
-- **b)** Kupon akım vermez, ölçüm içindir.
-- **c)** Rectifier kontrolü uzaktan izlemeyle (remote monitoring) yapılır.
-- **d)** Kupon bilerek **çıplak** bırakılır, çünkü kaplama hatasını taklit etmesi gerekir.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -563,10 +419,7 @@ b) I ve II
 c) II ve III
 d) I ve III
 
-✅ **Cevap: d.** I doğru: "More oxygen, more current." Akıntı daha çok O₂ getirir (100–200 ve 50–100 mA/m²). III doğru: "Concrete: alkaline, very little current needed" (2–20 mA/m²) (s.45).
-
-- **II neden yanlış:** Kaplama akımı kat kat **azaltır**. Topraktaki çıplak çelik 10–30, kaplamalı çelik 0.01–0.1 mA/m² ister.
-- Bu yüzden II'yi içeren a, b ve c şıkları yanlış.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -579,11 +432,7 @@ b) Yüksek mukavemetli çeliğin hidrojen gevrekleşmesi
 c) Korunan çeliğin anot olup Fe²⁺ olarak hızla çözünmesi
 d) Al, Zn ve Pb gibi amfoterik metallerin bazik ortamda korozyonu
 
-✅ **Cevap: c.** Aşırı korumada çelik fazlasıyla katottur, anot olmaz. Çeliğin anot olması kutupların ters bağlanmasıyla olur (S22) (s.45).
-
-- **a)** Slayt: "The gas and the alkali formed lift the coating off: cathodic disbondment." Doğru bir sonuç.
-- **b)** Slayt: "Hydrogen atoms enter the steel; high-strength steels can embrittle and crack (Week 10)." Doğru bir sonuç.
-- **d)** Slayt: "Amphoteric metals such as aluminium, zinc and lead corrode in this alkali." Doğru bir sonuç.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -594,11 +443,7 @@ b) 2H₂O + 2e⁻ → H₂ + 2OH⁻
 c) Mg → Mg²⁺ + 2e⁻
 d) 2H₂O → O₂ + 4H⁺ + 4e⁻
 
-✅ **Cevap: b.** Çok negatif potansiyelde su indirgenir. Çıkan H₂ gazı ve oluşan baz (OH⁻) kaplamanın altına girip onu kaldırır (s.45).
-
-- **a)** Demirin çözünmesi. CP'nin önlediği reaksiyon bu.
-- **c)** Kurban Mg anodun reaksiyonu. Kaplamayla ilgisi yok.
-- **d)** Bu ICCP'deki inert anodun **yükseltgenme** reaksiyonu. Katotta değil anotta olur.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -609,11 +454,7 @@ b) Akımın B'ye girdiği yerde
 c) B'nin her yerinde eşit
 d) Hiçbir yerinde, çünkü B de korunmuş olur
 
-✅ **Cevap: a.** Slayt: "The current leaves B and returns to the soil where B crosses A; B corrodes exactly there." Akımın metalden çıktığı yer anottur (Week 10, stray current) (s.45).
-
-- **b)** Akımın girdiği yer katot olur ve korunur. Slayttaki şekilde "current enters B: protected here."
-- **c)** Saldırı lokaldir, kesişim noktasında yoğunlaşır.
-- **d)** B'nin bir kısmı korunur ama çıkış noktası çürür. Slayt başlığı: "Your CP can corrode your neighbour."
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -624,11 +465,7 @@ b) B'yi kesişim noktasında kaplamak bir çaredir.
 c) A'nın anot yatağını daha uzağa taşımak bir çaredir.
 d) A'nın rectifier akımını artırmak bir çaredir.
 
-✅ **Cevap: d.** Akımı artırmak B'ye kaçan akımı da artırır, sorunu büyütür. Slayttaki çareler: "bond the two pipes with a cable, coat B at the crossing, move the anode bed further away." (s.45)
-
-- **a)** Slaytta yazan tespit yöntemi ve çare.
-- **b)** Slaytta yazan bir çare: kaplama, akımın B'den çıkmasını engeller.
-- **c)** Slaytta yazan bir çare: anot yatağı uzaklaşınca B'ye daha az akım ulaşır.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -639,11 +476,7 @@ b) Pencere çerçevelerinin anodize edilmesi
 c) Musluklardaki krom kaplama
 d) Su ısıtıcılarındaki Mg çubuk ve galvanizli çelikte anot görevi gören Zn kaplama
 
-✅ **Cevap: d.** Slayttaki "Domestic" sütunu: "Water heaters: Mg rod. Galvanized steel: the zinc coating itself is the anode. Boat engines: Zn anodes." (s.45)
-
-- **a)** Korozyonla ilgisi yok.
-- **b)** Anodizing bir **dönüşüm kaplaması**dır (Blok 6). Akım vermez, CP değildir.
-- **c)** Krom **soy** bir kaplamadır. Çizilince korumaz, CP değildir (Blok 6).
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -654,11 +487,7 @@ b) Yüzeye titanyum ağ anotlar serilip ICCP uygulanır. 2–20 mA/m² yeterlidi
 c) Tabliyeye Mg bloklar gömülür
 d) Hiçbir yöntem işe yaramaz
 
-✅ **Cevap: b.** Slayt: "Example · salty bridge deck: titanium mesh anodes on the surface; 2–20 mA/m² is enough, and the concrete is saved without breaking it out." (s.45)
-
-- **a)** Slaytın vurguladığı nokta tam olarak betonu kırmaya **gerek kalmaması**.
-- **c)** Slayttaki beton sütununda yazan yöntem ICCP ve Ti ağ anotlar.
-- **d)** Slayt bir başarı örneği veriyor.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -669,11 +498,7 @@ b) Duvarın tamamını, splash bölgesi dahil
 c) Sadece su üstündeki kısmı
 d) Sadece deniz dibindeki çamura gömülü kısmı
 
-✅ **Cevap: a.** Slayt: "What does it protect? Only the part that stays under water. The upper part, wetted and dried by waves and tide, is protected by paint." Akım sadece su içinden geçebilir (s.45).
-
-- **b)** Splash bölgesi sürekli suyun içinde değildir. Akım oraya ulaşamaz.
-- **c)** Ters. Su üstüne akım hiç ulaşmaz.
-- **d)** Çamur da korunur ama CP'nin kapsadığı alan sürekli suda kalan kısmın tamamı.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -684,11 +509,7 @@ b) Su sızıntısını önlemek
 c) Levhaları elektriksel olarak birbirine bağlamak. Kaynaklı olmayan ve üzerinde anot bulunmayan bir kazık korunmaz.
 d) Kaynak dikişlerinin anot görevi görmesi için
 
-✅ **Cevap: c.** Slayt: "All sheet piles are welded together, otherwise a pile without an anode is not protected." Elektronların anottan her kazığa ulaşması için metalik bir yol gerekir (s.45).
-
-- **a)** Mekanik bir faydası olabilir ama slayttaki sebep elektriksel bağlantı.
-- **b)** Slaytta böyle bir sebep yok.
-- **d)** Kaynak dikişi anot değildir. Anotlar Al-Zn-In bloklardır.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -701,11 +522,7 @@ b) Sadece pasifleşebilen (aktif-pasif) metallere, örneğin karbon çeliği, pa
 c) Sadece soy metallere (Au, Pt)
 d) Sadece Mg ve Zn gibi aktif metallere
 
-✅ **Cevap: b.** Slayt: "Used only for metals that can passivate: carbon steel, stainless steel, titanium..." Pasif bölgesi olmayan bir metalin AP ile çıkarılacağı bir yer yoktur (s.46).
-
-- **a)** Bütün metallere uygulanabilen **katodik** korumadır. Tablo: CP "all metals", AP "only active-passive metals."
-- **c)** Soy metaller zaten korozyona uğramaz, korumaya gerek yok.
-- **d)** Mg ve Zn kurban anot olarak kullanılır, AP ile korunmazlar.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -716,11 +533,7 @@ b) Metal immunity bölgesine indirilir
 c) Kritik akımın (i_crit) üstünde büyük bir anodik akım verilip metal pasifleştirilir. Sonra potentiostat potansiyeli pasif aralıkta tutar.
 d) Metal hemen transpasif bölgeye çıkarılır
 
-✅ **Cevap: c.** Slayt: "At start-up a large anodic current, above the critical current i(crit), is applied to passivate the metal. Once the passive film forms, a potentiostat holds the potential inside the passive range." (s.46)
-
-- **a)** AP'de **anodik** akım verilir, katodik değil.
-- **b)** Immunity'ye indirmek katodik korumadır.
-- **d)** Transpasif bölgede film bozulur. Kaçınılması gereken bölge bu.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: c</div>
 
 ---
 
@@ -731,11 +544,7 @@ b) Korozyon hızlanır, çünkü metal anot yapılmıştır
 c) Korozyon sadece gece durur
 d) Korozyon durmaz ama çok yavaşlar, çünkü pasif filmden küçük bir pasif akım geçmeye devam eder
 
-✅ **Cevap: d.** Slayttaki altı çizili ifade: "corrosion does not stop, but becomes very slow." Tablo: "continues, but very slowly (passive current)." (s.46)
-
-- **a)** Korozyonun "pratikte durduğu" yöntem katodik korumadır (immunity). Tabloda altı çizili satır bu.
-- **b)** Metal anottur ama pasif bölgede tutulduğu için hızlanmaz, yavaşlar. Sınavda tuzak olabilir.
-- **c)** Slaytta böyle bir şey yok.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: d</div>
 
 ---
 
@@ -746,11 +555,7 @@ b) Potansiyel düşerse metal immunity bölgesine girer ve korunur
 c) Potansiyel yükselirse film kalınlaşır ve koruma artar
 d) Pasif aralığın dışına çıkmak korozyonu etkilemez
 
-✅ **Cevap: a.** Slayt: "If the potential falls too far the metal turns active; if it rises too far the film breaks down in the transpassive region." Defterdeki not: "anodik korumada potansiyel fark önemli." (s.46)
-
-- **b)** Pasif bölgenin hemen altı aktif bölgedir, immunity değil. Immunity çok daha aşağıda.
-- **c)** Çok yüksek potansiyelde film kalınlaşmaz, **bozulur** (transpasif).
-- **d)** AP'nin en büyük riski tam da bu: "loss of control → active corrosion."
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: a</div>
 
 ---
 
@@ -766,11 +571,7 @@ b) I ve II
 c) I, II ve III
 d) Hepsi
 
-✅ **Cevap: b.** I doğru: slayt başlığı "Strong acids where cathodic protection would need enormous currents." II doğru: "the tank goes to the positive terminal, the cathode to the negative." (s.46)
-
-- **III neden yanlış:** Slayttaki sınırlama: "If the power fails, it turns active." Film kendi başına kalmaz.
-- **IV neden yanlış:** Slayttaki sınırlama: "Cannot stop pitting by chloride." Cl⁻ pasif filmi delip geçer (Blok 2).
-- Bu yüzden III ya da IV'ü içeren c ve d yanlış. a ise eksik, çünkü II de doğru.
+<div style="text-align:right;font-size:7.5pt;color:#c4c4c4;margin-top:-4pt">cevap: b</div>
 
 ---
 
@@ -789,12 +590,303 @@ d) Hepsi
 
 **Ezber cümlesi:** "CP: move down into immunity. AP: move up into passivity."
 
-## Cevap anahtarı
+# Açıklamalı çözümler
 
-| | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 b | 2 d | 3 a | 4 c | 5 b | 6 d | 7 a | 8 c | 9 a | 10 d |
-| 11 b | 12 c | 13 a | 14 b | 15 d | 16 a | 17 b | 18 c | 19 a | 20 d |
-| 21 c | 22 a | 23 b | 24 c | 25 a | 26 b | 27 d | 28 c | 29 a | 30 d |
-| 31 b | 32 a | 33 c | 34 d | 35 b | 36 a | 37 d | 38 c | 39 b | 40 a |
-| 41 d | 42 d | 43 b | 44 a | 45 c | 46 b | 47 c | 48 d | 49 a | 50 b |
+**S1 → b.** Blok bir kurban anottur. Çinko çelikten daha aktiftir, kendisi çözünür ve verdiği elektronlarla çeliği korur. Bu, galvanik korozyonun bilerek kullanılmasıdır (s.44, opening question).
+
+- **a)** Blokların mekanik bir görevi yok. Görevleri tamamen elektrokimyasal.
+- **c)** Blok yapıyı kaplamaz, yapıya kaynaklanmış ayrı bir parçadır. Kaplama (galvaniz) ayrı bir yöntem (Blok 6).
+- **d)** O₂'yi bağlamak oksijen çöpçüsü inhibitörlerin işidir (sülfit), sadece kapalı sistemlerde işe yarar (Blok 6).
+
+**S2 → d.** Slayt başlığı: "Make the whole structure a cathode." Elektronları dışarıdan biz veririz, metal elektron vermek zorunda kalmaz, bütün yapı katot olur (s.44).
+
+- **a)** Bariyer koruması kaplamanın (boya, galvaniz) işidir, CP'nin değil.
+- **b)** Bu **anodik** korumanın prensibi. CP potansiyeli yükseltmez, düşürür.
+- **c)** Bu ortam kontrolü (Blok 6). CP ortamı değiştirmez, metale elektron verir.
+
+**S3 → a.** Slayt: potansiyel E_corr'un altına, metalin kendi equilibrium potential'ine doğru düşer. O noktada anodik akım sıfırdır ve metal çözünmez (s.44).
+
+- **b)** Potansiyeli yükseltip pasifleştirmek anodik korumadır.
+- **c)** Potansiyel sabit kalsaydı metal korozyona devam ederdi. CP'nin bütün amacı potansiyeli değiştirmek.
+- **d)** "Sıfır volt" diye bir hedef yok. Hedef, metalin kendi denge potansiyeli ve bu negatif bir değerdir.
+
+**S4 → c.** Slayt: "Steel in neutral water sits in the corrosion region." CP eksi yük verir, potansiyel aşağı iner, çelik immunity bölgesine girer (s.44).
+
+- **a)** Nötr sudaki çelik korunmasız hâlde pasif değildir, paslanır.
+- **b)** Immunity bölgesindeki çeliğin korunmaya ihtiyacı olmazdı.
+- **d)** Yukarı itip passivity'ye götürmek **anodik** korumadır. En sık yapılan karışıklık bu.
+
+**S5 → b.** Immunity'de metal kendiliğinden güvendedir, film gerekmez. Passivity'de metal çözünmek ister ama film onu durdurur (s.44 ve s.46).
+
+- **a)** Karşılaştırma tablosundaki son satır: CP'de korozyon "practically stops", AP'de "continues, but very slowly". Yani farklı şeyler.
+- **c)** Tanımlar ters yazılmış.
+- **d)** Bölgeleri pH değil, **potansiyel** ayırır. Immunity diyagramın altında, passivity yukarısında.
+
+**S6 → d.** Slayttaki cümle: "The Pourbaix diagram tells us where to go (Week 4); the Evans diagram tells us how much current it takes (Week 7)." (s.44)
+
+- **a)** Görevler ters yazılmış.
+- **b)** Pourbaix bir **termodinamik** harita, hız göstermez. Hız ve akım Evans'tan okunur.
+- **c)** Oksidasyon için kullanılan diyagram Ellingham'dır (Week 11). Pourbaix sulu ortam içindir.
+
+**S7 → a.** Slayttaki cümle: "In both, the structure becomes the cathode of a cell; the only difference is where the electrons come from." (s.44)
+
+- **b)** İkisinde de yapı **katottur**. Yapı anot olsaydı korozyona uğrardı.
+- **c)** İkisi de her iki ortamda kullanılır: toprakta Mg anot, denizde büyük gemilerde ICCP var.
+- **d)** Defterdeki not "daha aktif bir metal sanırım" bu yanılgıydı. ICCP anotları **inerttir**, elektronu şebeke verir.
+
+**S8 → c.** Slayt: "No power supply needed; simple, no adjustment. Its driving voltage is small (≤ ~1 V), so the current it can give is limited." (s.44)
+
+- **a)** Rectifier ve ayarlanabilir voltaj **ICCP**'nin özelliği.
+- **b)** Tam tersi: voltaj küçük olduğu için akım sınırlı.
+- **d)** Elektrik tüketen ICCP'dir. Kurban anot kendi metalini tüketir.
+
+**S9 → a.** Slayt: "Driving voltage = potential difference between the anode and the protected steel; it pushes the current (I = ΔU/R)." (s.44)
+
+- **b)** Kurban anotta şebeke yok. Şebeke ICCP'ye ait.
+- **c)** Referans elektrot yapının **potansiyelini** ölçer (koruma kriteri). Sürücü voltaj ise iki metal arasındaki fark.
+- **d)** Sıcaklıkla ilgisi yok, elektriksel bir büyüklük.
+
+**S10 → d.** Tablo: "Zinc · reliable. Highest efficiency: ~95 %." (s.44)
+
+- **a)** Mg'nin verimi en **düşük** olanı (~%50). Kendi kendine en çok korozyona uğrayan o.
+- **b)** Al ~%85, Zn'den düşük.
+- **c)** Tabloda değerler açıkça farklı.
+
+**S11 → b.** Slayt altyazısı: "Capacity comes from Faraday's law; the anode also corrodes a little by itself, so the practical value is lower." (s.44)
+
+- **a)** Fark sistematik ve her anotta var. Verim sütunu bu farkı gösteriyor.
+- **c)** Genleşmenin kapasiteyle ilgisi yok.
+- **d)** Anotlar asla boyanmaz (s.44, gemi slaytı).
+
+**S12 → c.** Tablo: "Aluminium · most current. 1 kg Al = current of 3 kg Zn. Cheapest for large marine structures." (s.44)
+
+- **a)** Mg deniz suyunda çok çabuk tükenir: "Used up too fast in seawater."
+- **b)** Zn güvenilirdir ama ağırdır. Aynı akım için Al'un üç katı kütle gerekir.
+- **d)** Hurda çelik ICCP'de çözünen anot olarak kullanılır (s.45), kurban anot olarak değil. Korunan çelikle aynı metal olduğu için aralarında sürücü voltaj olmaz.
+
+**S13 → a.** I = ΔU / R. Toprakta R büyük olduğu için büyük ΔU gerekir. Mg'nin sürücü voltajı 0.65–0.9 V, Zn ve Al'un ise yaklaşık 0.25 V. Tablo: "Magnesium · strongest push. Large driving voltage: soil, fresh water." (s.44)
+
+- **b)** Ters: toprak deniz suyundan **daha az** iletkendir.
+- **c)** Al'un sürücü voltajı da Zn gibi küçük, toprakta yeterli akımı itemez.
+- **d)** Çalışır. Hemen yandaki slayt "A buried pipeline with a magnesium anode."
+
+**S14 → b.** Slayt: "Used up too fast in seawater." Sebep yine I = ΔU / R: R küçük ve ΔU büyük olunca I çok büyük olur (s.44).
+
+- **a)** Mg pasifleşmez. Sorun az akım değil, fazla akım.
+- **c)** Mg galvanik serinin en aktif ucundadır. Çeliğe karşı her zaman anot olur.
+- **d)** Tam tersi, çok hızlı çözünür.
+
+**S15 → d.** Slayt: "The Mg anode sits in a backfill (gypsum, bentonite) to stay moist." Nem, akımın topraktan geçmesini kolaylaştırır (s.44).
+
+- **a)** Yalıtırsa devre kopar ve koruma durur.
+- **b)** Slaytta böyle bir görev yazmıyor. Amaç nem.
+- **c)** Kurban anodun **çözünmesi gerekiyor**. Durdurmak korumayı bitirir.
+
+**S16 → a.** Slayt: "Electrons flow in the cable, ionic current in the soil." Devre bir halka: Mg → kablo → boru → toprak → Mg (s.44).
+
+- **b)** Metal kablo iyon taşıyamaz, toprak da serbest elektron taşımaz. Roller ters.
+- **c)** Toprak olmazsa halka kopar. Toprak elektrolittir.
+- **d)** Kablo olmazsa elektronun anottan boruya geçecek metal yolu olmaz.
+
+**S17 → b.** s.45'teki akım yoğunluğu slaytı: "Coating + cathodic protection: the coating protects most of the surface, cathodic protection only the defects in the coating." Kaplamalı çelik çıplağa göre binlerce kat daha az akım ister (s.44–45).
+
+- **a)** Mg'nin sürücü voltajı 0.65–0.9 V, yani sınırlı.
+- **c)** Anot yerinde durur. Yayılan şey topraktaki akım.
+- **d)** Kaplama mükemmel değildir. Delik ve çiziklerin akıma ihtiyacı var (0.01–0.1 mA/m²).
+
+**S18 → c.** Slayt: "The bronze propeller is nobler than steel and acts as a large cathode; so more anodes are placed around it." (s.44)
+
+- **a)** Derinlikle ilgisi yok. Sebep galvanik çift.
+- **b)** Pervane **bronzdan** yapılır, çelikten değil. Sorun tam da bu farklı metal.
+- **d)** Anotların mekanik bir görevi yok.
+
+**S19 → a.** Slayt: "Anodes are never painted: paint separates the anode from the water and it can no longer give current." (s.44)
+
+- **b)** Ağırlıkla ilgisi yok.
+- **c)** Boya çözünmeyi hızlandırmaz, tamamen durdurur. Sorun da bu.
+- **d)** Zn ya da Al boyalı olsa bile çelikten aktiftir. Sadece suyla teması kesildiği için devre dışı kalır.
+
+**S20 → d.** Slayt: "A rectifier converts mains AC into DC. The structure goes to the negative terminal, slowly consumed inert anodes to the positive." (s.44)
+
+- **a)** Bu ters bağlantı. Yapı anot olur ve hızla çürür (S22).
+- **b)** Aynı kutupta potansiyel farkı olmaz, akım akmaz.
+- **c)** Korozyon için DC gerekir. Şebekenin AC'si önce rectifier ile DC'ye çevrilmelidir.
+
+**S21 → c.** Slayt: "The anodes are inert: water or chloride is oxidized on them instead of the metal, so they wear very slowly." (s.44)
+
+- **a)** Kendi metali çözünen anot kurban anottur. (s.45'teki tabloda hurda çelik istisnası var, ama o "inert" değil "dissolving" grubunda.)
+- **b)** Yapı katottur. Katotta yükseltgenme değil indirgenme olur.
+- **d)** Devre kapanması için anotta mutlaka bir yükseltgenme olmalı. Elektronlar oradan çıkıyor.
+
+**S22 → a.** Slayt: "If the terminals are reversed, the structure becomes the anode and corrodes rapidly." (s.44)
+
+- **b)** DC'de yön her şeydir. Ters bağlamak korumayı saldırıya çevirir.
+- **c)** Anotlar artık katot olur. Asıl sorun yapının anot olması.
+- **d)** Ters bağlama potansiyeli **yukarı** iter, aşağı değil.
+
+**S23 → b.** Slayt: "Cables and their insulation must be sound: a damaged cable sends current to the wrong place and causes stray current (Week 10)." (s.44)
+
+- **a)** Hasarlı kablo akım için yeni bir çıkış noktası açar.
+- **c)** Rectifier her zaman DC verir. Hasar akımın yönünü değil yerini değiştirir.
+- **d)** Pasifleşmenin kablo hasarıyla ilgisi yok.
+
+**S24 → c.** Slayt: "Coke breeze packed around the anodes. Lowers the resistance between anode and soil. Part of the reaction happens on the coke, so the anode lasts longer." Defterdeki not: "anot ömrünü uzatıyor." (s.44)
+
+- **a)** Yalıtım devreyi koparır.
+- **b)** Kurumak direnci artırır. İstenen şeyin tam tersi.
+- **d)** Kok karbondur, anodu kimyasal olarak dönüştürmez.
+
+**S25 → a.** Slayt: "Deep bed: in a well tens of metres deep. Deep bed is chosen in cities and where the topsoil is dry." Şehirde yatay hendek için yer yoktur. Kuru üst toprak da akımı zor iletir (s.44).
+
+- **b)** Anot yatağı toprakta kurulur. Denizde anotlar doğrudan suya konur.
+- **c)** Anot yatağı ICCP'nin parçasıdır, kurban anotun değil.
+- **d)** Derinlik akım miktarına göre değil, yere ve toprağın durumuna göre seçilir.
+
+**S26 → b.** Slayt: "Current is raised as the coating ages." Kurban anotta ise yeni anot eklemek gerekir (s.44–45).
+
+- **a)** Gereksiz. ICCP'nin avantajı akımın ayarlanabilmesi.
+- **c)** Yaşlanan kaplamada delik ve çizik artar, yani akım ihtiyacı artar.
+- **d)** Korumayı tamamen bitirir.
+
+**S27 → d.** Slayttaki son cümle: "A sacrificial anode uses itself up to make the current; an impressed-current anode only passes it, and the energy comes from the grid." (s.44)
+
+- **a)** ICCP anodu inerttir, enerjiyi şebeke verir.
+- **b)** Roller ters yazılmış.
+- **c)** Kurban anot zamanla tükenir. Kontrol edilip değiştirilir.
+
+**S28 → c.** Hurda çelik "dissolving" (çözünen) gruptadır: kendisi Fe → Fe²⁺ + 2e⁻ ile çözünür, kurban anot gibi tükenir (s.45).
+
+- **a)** Platinli Ti en **az** tüketilen, "inert" grupta. Yüzeyinde sadece gaz çıkar.
+- **b)** Pb-Ag "semi-inert": PbO₂ filmi çözünmesini durdurur.
+- **d)** Fe-Si de "semi-inert": SiO₂ filmi anodu korur.
+
+**S29 → a.** Slayt: "Gas is evolved at the anode: O₂ in fresh water and soil, Cl₂ in seawater, CO₂ in coke backfill; in every case the area around the anode turns acidic." (s.45)
+
+- **b)** H₂ ve baz **katotta** oluşur, özellikle aşırı korumada (s.45).
+- **c)** Inert anotta yükseltgenen şey su ya da Cl⁻ olduğu için gaz çıkar.
+- **d)** CO₂ kok dolguda çıkar. Üstelik her durumda ortam asidikleşir, bazikleşmez.
+
+**S30 → d.** Slayttaki kural: "Small structure, conductive water → sacrificial anodes. Large structure, resistive soil, growing demand → impressed current." (s.45)
+
+- **a)** ICCP elektrik, rectifier ve bakım ister. Küçük yapıda gereksiz masraf.
+- **b)** AP güçlü asitler ve pasifleşebilen metaller içindir, deniz suyundaki bir yapı için değil.
+- **c)** Su ısıtıcısındaki Mg çubuk bile küçük bir yapıya uygulanan CP'dir (s.45).
+
+**S31 → b.** Tablo: "Interference with others: very low" (kurban anot), "possible; needs checks" (ICCP). Liman örneğinde de kurban anot seçilme sebeplerinden biri bu: "no effect on berthed ships." (s.45)
+
+- **a)** Yüksek risk ICCP'de, onlarca voltluk akım yüzünden.
+- **c)** Tabloda açıkça farklı yazıyor.
+- **d)** Ters: "Your CP can corrode your neighbour" slaytı bir ICCP sistemini anlatıyor.
+
+**S32 → a.** Slayt: "Steel in soil is protected when it reads −0.85 V or more negative against a Cu/CuSO₄ reference electrode." (s.45)
+
+- **b)** −0.5 V civarı topraktaki **çıplak**, yani korunmayan çeliğin değeri. Slayttaki ölçekte korozyon bölgesinde.
+- **c)** Pozitif bir değer koruma değil. Yönü de elektrodu da yanlış.
+- **d)** 0 V korunmuş bir değer değil.
+
+**S33 → c.** Slayt: "In seawater the same condition reads −0.80 V against Ag/AgCl." Koruma aynı, sayı farklı, çünkü referans elektrot farklı (s.45).
+
+- **a)** −0.85 V Cu/CuSO₄ değeri. Elektrot değişince sayı değişir.
+- **b)** Bu kadar negatif bir okuma aşırı koruma bölgesindedir.
+- **d)** Korunmamış çeliğe yakın bir değer.
+
+**S34 → d.** Slayt: "Too negative is not good either: below about −1.1 V hydrogen is evolved." (s.45)
+
+- **a)** Slayt başlığı: "Too much protection is also harmful."
+- **b)** Pasifleşme yukarıda olur, anodik koruma tarafında.
+- **c)** Çok negatif potansiyelde çelik fazlasıyla katottur, anot olmaz.
+
+**S35 → b.** Slayt: "A reading taken with the current on makes the pipe look better than it is; the reading at the instant of switch-off tells the truth." (s.45)
+
+- **a)** Okuma sıfır çıkmaz, sadece olduğundan daha negatif görünür.
+- **c)** Yön ters: daha **iyi** görünür. Tehlikeli olan da bu, çünkü sorun gizlenir.
+- **d)** Slaytta açıkça yanlış okuma olduğu yazıyor.
+
+**S36 → a.** Slayt: "Small bare steel pieces buried next to the pipe. They imitate what a coating defect experiences. IR-free potential, current and mass loss are measured." (s.45)
+
+- **b)** Kupon akım vermez, ölçüm içindir.
+- **c)** Rectifier kontrolü uzaktan izlemeyle (remote monitoring) yapılır.
+- **d)** Kupon bilerek **çıplak** bırakılır, çünkü kaplama hatasını taklit etmesi gerekir.
+
+**S37 → d.** I doğru: "More oxygen, more current." Akıntı daha çok O₂ getirir (100–200 ve 50–100 mA/m²). III doğru: "Concrete: alkaline, very little current needed" (2–20 mA/m²) (s.45).
+
+- **II neden yanlış:** Kaplama akımı kat kat **azaltır**. Topraktaki çıplak çelik 10–30, kaplamalı çelik 0.01–0.1 mA/m² ister.
+- Bu yüzden II'yi içeren a, b ve c şıkları yanlış.
+
+**S38 → c.** Aşırı korumada çelik fazlasıyla katottur, anot olmaz. Çeliğin anot olması kutupların ters bağlanmasıyla olur (S22) (s.45).
+
+- **a)** Slayt: "The gas and the alkali formed lift the coating off: cathodic disbondment." Doğru bir sonuç.
+- **b)** Slayt: "Hydrogen atoms enter the steel; high-strength steels can embrittle and crack (Week 10)." Doğru bir sonuç.
+- **d)** Slayt: "Amphoteric metals such as aluminium, zinc and lead corrode in this alkali." Doğru bir sonuç.
+
+**S39 → b.** Çok negatif potansiyelde su indirgenir. Çıkan H₂ gazı ve oluşan baz (OH⁻) kaplamanın altına girip onu kaldırır (s.45).
+
+- **a)** Demirin çözünmesi. CP'nin önlediği reaksiyon bu.
+- **c)** Kurban Mg anodun reaksiyonu. Kaplamayla ilgisi yok.
+- **d)** Bu ICCP'deki inert anodun **yükseltgenme** reaksiyonu. Katotta değil anotta olur.
+
+**S40 → a.** Slayt: "The current leaves B and returns to the soil where B crosses A; B corrodes exactly there." Akımın metalden çıktığı yer anottur (Week 10, stray current) (s.45).
+
+- **b)** Akımın girdiği yer katot olur ve korunur. Slayttaki şekilde "current enters B: protected here."
+- **c)** Saldırı lokaldir, kesişim noktasında yoğunlaşır.
+- **d)** B'nin bir kısmı korunur ama çıkış noktası çürür. Slayt başlığı: "Your CP can corrode your neighbour."
+
+**S41 → d.** Akımı artırmak B'ye kaçan akımı da artırır, sorunu büyütür. Slayttaki çareler: "bond the two pipes with a cable, coat B at the crossing, move the anode bed further away." (s.45)
+
+- **a)** Slaytta yazan tespit yöntemi ve çare.
+- **b)** Slaytta yazan bir çare: kaplama, akımın B'den çıkmasını engeller.
+- **c)** Slaytta yazan bir çare: anot yatağı uzaklaşınca B'ye daha az akım ulaşır.
+
+**S42 → d.** Slayttaki "Domestic" sütunu: "Water heaters: Mg rod. Galvanized steel: the zinc coating itself is the anode. Boat engines: Zn anodes." (s.45)
+
+- **a)** Korozyonla ilgisi yok.
+- **b)** Anodizing bir **dönüşüm kaplaması**dır (Blok 6). Akım vermez, CP değildir.
+- **c)** Krom **soy** bir kaplamadır. Çizilince korumaz, CP değildir (Blok 6).
+
+**S43 → b.** Slayt: "Example · salty bridge deck: titanium mesh anodes on the surface; 2–20 mA/m² is enough, and the concrete is saved without breaking it out." (s.45)
+
+- **a)** Slaytın vurguladığı nokta tam olarak betonu kırmaya **gerek kalmaması**.
+- **c)** Slayttaki beton sütununda yazan yöntem ICCP ve Ti ağ anotlar.
+- **d)** Slayt bir başarı örneği veriyor.
+
+**S44 → a.** Slayt: "What does it protect? Only the part that stays under water. The upper part, wetted and dried by waves and tide, is protected by paint." Akım sadece su içinden geçebilir (s.45).
+
+- **b)** Splash bölgesi sürekli suyun içinde değildir. Akım oraya ulaşamaz.
+- **c)** Ters. Su üstüne akım hiç ulaşmaz.
+- **d)** Çamur da korunur ama CP'nin kapsadığı alan sürekli suda kalan kısmın tamamı.
+
+**S45 → c.** Slayt: "All sheet piles are welded together, otherwise a pile without an anode is not protected." Elektronların anottan her kazığa ulaşması için metalik bir yol gerekir (s.45).
+
+- **a)** Mekanik bir faydası olabilir ama slayttaki sebep elektriksel bağlantı.
+- **b)** Slaytta böyle bir sebep yok.
+- **d)** Kaynak dikişi anot değildir. Anotlar Al-Zn-In bloklardır.
+
+**S46 → b.** Slayt: "Used only for metals that can passivate: carbon steel, stainless steel, titanium..." Pasif bölgesi olmayan bir metalin AP ile çıkarılacağı bir yer yoktur (s.46).
+
+- **a)** Bütün metallere uygulanabilen **katodik** korumadır. Tablo: CP "all metals", AP "only active-passive metals."
+- **c)** Soy metaller zaten korozyona uğramaz, korumaya gerek yok.
+- **d)** Mg ve Zn kurban anot olarak kullanılır, AP ile korunmazlar.
+
+**S47 → c.** Slayt: "At start-up a large anodic current, above the critical current i(crit), is applied to passivate the metal. Once the passive film forms, a potentiostat holds the potential inside the passive range." (s.46)
+
+- **a)** AP'de **anodik** akım verilir, katodik değil.
+- **b)** Immunity'ye indirmek katodik korumadır.
+- **d)** Transpasif bölgede film bozulur. Kaçınılması gereken bölge bu.
+
+**S48 → d.** Slayttaki altı çizili ifade: "corrosion does not stop, but becomes very slow." Tablo: "continues, but very slowly (passive current)." (s.46)
+
+- **a)** Korozyonun "pratikte durduğu" yöntem katodik korumadır (immunity). Tabloda altı çizili satır bu.
+- **b)** Metal anottur ama pasif bölgede tutulduğu için hızlanmaz, yavaşlar. Sınavda tuzak olabilir.
+- **c)** Slaytta böyle bir şey yok.
+
+**S49 → a.** Slayt: "If the potential falls too far the metal turns active; if it rises too far the film breaks down in the transpassive region." Defterdeki not: "anodik korumada potansiyel fark önemli." (s.46)
+
+- **b)** Pasif bölgenin hemen altı aktif bölgedir, immunity değil. Immunity çok daha aşağıda.
+- **c)** Çok yüksek potansiyelde film kalınlaşmaz, **bozulur** (transpasif).
+- **d)** AP'nin en büyük riski tam da bu: "loss of control → active corrosion."
+
+**S50 → b.** I doğru: slayt başlığı "Strong acids where cathodic protection would need enormous currents." II doğru: "the tank goes to the positive terminal, the cathode to the negative." (s.46)
+
+- **III neden yanlış:** Slayttaki sınırlama: "If the power fails, it turns active." Film kendi başına kalmaz.
+- **IV neden yanlış:** Slayttaki sınırlama: "Cannot stop pitting by chloride." Cl⁻ pasif filmi delip geçer (Blok 2).
+- Bu yüzden III ya da IV'ü içeren c ve d yanlış. a ise eksik, çünkü II de doğru.
