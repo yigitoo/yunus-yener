@@ -430,10 +430,10 @@ d) Mg deniz suyunda hiç çözünmez
 
 **S26.** Galvanik korozyonun oluşması için aşağıdakilerden hangileri aynı anda gereklidir?
 
-I. İki farklı metal
-II. Metaller arasında elektriksel temas
-III. Ortak bir elektrolit
-IV. Yüksek sıcaklık
+I. İki farklı metal  
+II. Metaller arasında elektriksel temas  
+III. Ortak bir elektrolit  
+IV. Yüksek sıcaklık  
 
 a) Yalnız I  
 b) I ve II  
@@ -561,9 +561,9 @@ d) Demir dezincification'a uğradı
 
 **S33.** Aşağıdaki ifadelerden hangisi ya da hangileri doğrudur?
 
-I. Tuzlu bir köprü tabliyesindeki donatı, yüzeye serilen titanyum ağ anotlarla ICCP uygulanarak beton kırılmadan korunabilir.
-II. Anodik koruma klorürün yaptığı pitting'i de durdurur.
-III. Kaplamalı çelik, çıplak çelikten çok daha az koruma akımı ister.
+I. Tuzlu bir köprü tabliyesindeki donatı, yüzeye serilen titanyum ağ anotlarla ICCP uygulanarak beton kırılmadan korunabilir.  
+II. Anodik koruma klorürün yaptığı pitting'i de durdurur.  
+III. Kaplamalı çelik, çıplak çelikten çok daha az koruma akımı ister.  
 
 a) Yalnız I  
 b) I ve II  
