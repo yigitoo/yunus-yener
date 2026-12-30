@@ -55,4 +55,5 @@
 - **2. vize** · Sıcaklık tanımlar: [CS (PDF)](sinavlar/cs-sicaklik.pdf)
 - **2. vize** · Cihazlar (resim + ne olduğu): [CS (PDF)](sinavlar/cs-cihazlar.pdf)
 - Lecture 9 (PDF 9) · Surface measurement saat kartları (İngilizce, 12 kart): [CS (PDF)](sinavlar/cs-lecture-9-surface.pdf)
+- Geçen yılın finali (15.01.2026), çözüm: [final-2026-01-15-cozum.md](sinavlar/final-2026-01-15-cozum.md)
 - Sık çıkan soru tipleri: hoca **varyans ve standart sapma** (Lecture 4–5) sorusu soracak (Yunus, 13.11.2026)
