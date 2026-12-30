@@ -38,14 +38,14 @@
 | # | Hedef | Cevap |
 |---|---|---|
 | 1 | Merkezde sıkı küme | **a) Accurate and precise** |
-| 2 | Aynı hedefin dağılımı | **a) Normal distribution** (Yunus d işaretlemiş; slaytta yok, aşağıya bak) |
+| 2 | Aynı hedefin dağılımı | **a) Normal distribution** (Yunus d işaretlemiş; aşağıya bak) |
 | 3 | Merkez etrafında dağınık | **b) High random error** |
 | 4 | Aynı operatör, parça ve cihazla repeatability | **c) Low** |
 | 5 | Merkez dışında sıkı küme | **b) Systematic error (bias)** |
 | 6 | Hem dağınık hem merkez dışında | **d) Both accuracy and precision are poor** |
 | 7 | Aynı hedefin dağılımı | **c) U-shaped** (noktalar kenarlarda yoğun); noktalar her yere eşit dağılmışsa **b) Rectangular** |
 
-Dağılım türleri (GUM Type B; bizim slaytlarda yok):
+Dağılım türleri: **rectangular / triangular / U-shaped adları slaytlarda yazmıyor**, ama Lecture 4–5 (PDF 4–5, ikinci parça) "Why Normal Distribution?" spinner örneğinde şekilleri var: original distribution düz (her değer p = 0.2 → rectangular), n = 2 için ortalamaların dağılımı üçgen (triangular), n = 3 ve 4 için normal dağılıma yaklaşıyor. Normal distribution ve bell curve Lecture 4–5'te ayrıntılı anlatılıyor.
 - **Normal**: değerler ortalamada yoğunlaşır, çan eğrisi.
 - **Rectangular (uniform)**: sınırlar içindeki her değer eşit olasılıklı.
 - **Triangular**: merkeze yakın değerler daha olası, kenarlara doğru doğrusal azalır.
