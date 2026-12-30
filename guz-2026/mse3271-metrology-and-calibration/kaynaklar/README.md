@@ -31,6 +31,7 @@
 | 7 | 7_micrometer.pdf | Lecture 7 (93 slayt): mikrometre türleri ve okuma (2–39), açı ölçümü ve verniyerli iletki (40–71), planimetre (72–79), sine bar, gönye, komparatör, klinometre (80–93) |
 | 8 | pressure.pdf | Basınç (27 slayt): birimler, statik/dinamik, Bourdon, strain/quartz/piezoresistive gage, manometreler |
 | 8 | 8_temperature.pdf | Sıcaklık (50 slayt): ısı transferi, tarihçe, sıcaklık ölçekleri, bimetal/sıvılı/dolgulu termometreler, pirometre, RTD, termistör (Steinhart-Hart), IC sensör, termokupl (Seebeck, buz banyosu) |
+| 9 | 9_MSE_3271_Lecture-9_NED_Surface.pdf | Lecture 9 (46 slayt): macro/micro geometry, surface roughness, yüzey türleri (geometric, actual, reference, measurable, required), surface texture (roughness, waviness, lay, flaw), P/R/W profilleri (EN ISO 4287), ölçüm yöntemleri (comparison, optical/interference microscope, profilometer), Ra ve Rt, CMM, nanometrik ölçüm (AFM, STM) |
 
 ## Makaleler / Standartlar
 
