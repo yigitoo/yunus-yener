@@ -58,5 +58,6 @@
 - **Q&A notları** (lab notları formatı, İngilizce, 64 soru): 2. vize konuları + Lecture 9: [PDF](sinavlar/qa-notlari-vize-2.pdf)
 - P / R / W profilleri görseli (Lecture 9, slayt 15–18): [PNG](sinavlar/cs-prw-profiles.png)
 - **4 deneme sınavı** (100 p, gerçek 2. vize formatı; 1. sınav gerçek vizenin yeniden kurulmuş hali; cevap anahtarı her sınavın sonunda): [PDF](sinavlar/deneme-sinavlari-4x100.pdf)
+- **Yazılı soru kartı:** thermocouple mekanizması + roughness/waviness/lay/flaw (çizimli): [PNG](sinavlar/cs-q3-q4-thermocouple-surface.png) · [PDF](sinavlar/cs-q3-q4-thermocouple-surface.pdf)
 - Geçen yılın finali (15.01.2026), çözüm: [final-2026-01-15-cozum.md](sinavlar/final-2026-01-15-cozum.md)
 - Sık çıkan soru tipleri: hoca **varyans ve standart sapma** (Lecture 4–5) sorusu soracak (Yunus, 13.11.2026)
