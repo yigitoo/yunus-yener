@@ -1,6 +1,6 @@
-# 2. Vize Cheat Sheet: Blok 1–6 (Week 9–12)
+# Final Cheat Sheet: Blok 1–7 (Week 9–13)
 
-> Sayfa numaraları 43 sayfalık defter PDF'ine göredir (2. vize s.28'den başlar).
+> Sayfa numaraları 46 sayfalık defter PDF'ine göredir (2. vize s.28'den başlar, Week 13 s.44–46).
 > 🔑 = kilit nokta · ⚠️ = sınav tuzağı · ↑ artar · ↓ azalır · → sonucu
 
 ## 0. Büyük resim
@@ -638,3 +638,151 @@
 - Havadaki CO₂ → çeliğin paslanmasını hızlandırmaz (ama betonda pH'ı düşürür).
 - Noble kaplama (Ni, Cr) → çizikte **korumaz** (küçük anot + büyük katot); Zn korur.
 - Tasarım kuralı **değildir** → bindirme bağlantı, keskin dirsek, yukarı açık U profil.
+
+# BLOK 7: Week 13, Cathodic and Anodic Protection, s.44–46
+
+> Defterde s.44 üstü "22 Aralık". ⚠️ **Hoca finalde CP/AP'den kesin bir soru soracağını söyledi.**
+> 🔑 Ezber cümlesi: **"CP: move down into immunity. AP: move up into passivity."**
+
+![Week 13 şeması](../kaynaklar/week13-sema.png)
+
+## Temel fikir (s.44, sol sütun)
+
+- **Cathodic protection (katodik koruma, CP):** bütün yapıyı **katot** yaparız. Elektronları dışarıdan biz veririz, metal elektron vermek zorunda kalmaz. Potansiyel E_corr'un **altına**, Pourbaix'te **immunity** bölgesine iner. Korozyon **pratikte durur**.
+- **Anodic protection (anodik koruma, AP):** potansiyeli **yukarı**, **passivity** bölgesine iteriz. Metal yine çözünmek ister ama pasif film onu durdurur. Korozyon **devam eder ama çok yavaştır** (pasif akım).
+- 🔑 İkisinde de yapı bir hücrenin katodudur (CP). Tek fark elektronların nereden geldiği: **kurban anottan** mı, **güç kaynağından** mı?
+- 🔑 "Pourbaix nereye gidileceğini, Evans ne kadar akım gerektiğini gösterir."
+- **Immunity ile passivity farkı:** immunity'de metal kendiliğinden güvendedir, film gerekmez. Passivity'de metal çözünmek ister, ama film onu durdurur.
+
+## CP yolu 1: Sacrificial anode (kurban anot) (s.44, sağ sütun 1–3. slayt)
+
+- Çelikten **daha aktif** bir metal bağlanır. Kendisi çözünür, verdiği elektronlarla çeliği korur. **Galvanik korozyonun bilerek kullanılması.**
+- Güç kaynağı gerekmez, basittir, ayar yoktur. Ama sürücü voltajı küçüktür (≤ ~1 V), yani verebileceği akım sınırlıdır.
+- **I = ΔU / R.** ΔU: sürücü voltaj (anot ile çelik arasındaki potansiyel farkı, V), R: ortamın direnci (Ω), I: koruma akımı (A).
+
+| Anot | Özelliği | Nerede? |
+|---|---|---|
+| **Mg** | **En güçlü itiş:** 0.65–0.9 V | **Toprak ve tatlı su** (R büyük, büyük ΔU gerekir). ⚠️ Deniz suyunda çok çabuk tükenir. |
+| **Zn** | **Güvenilir**, en yüksek verim (~%95), ΔU ≈ 0.25 V | **Deniz suyu**, gemi teknesi, tekne motoru |
+| **Al** | **En çok akım:** 1 kg Al = 3 kg Zn akımı | **Büyük deniz yapıları**, en ucuzu |
+
+- **Neden toprakta Mg?** Toprağın direnci büyük. Aynı akımı geçirmek için büyük bir voltaj gerekir, onu da Mg verir.
+- **Neden denizde Mg değil?** Deniz suyunun direnci küçük. Mg'nin büyük voltajıyla akım çok büyük olur ve anot hızla tükenir.
+- Toprakta Mg anot **backfill** (dolgu) içine konur (alçı, bentonit): nemli kalsın ve akım kolay geçsin.
+- Devre bir halkadır: **elektronlar kablodan** (anottan boruya), **iyonik akım topraktan** (borudan anoda) geçer.
+- **Kaplama + CP:** kaplama yüzeyin çoğunu korur, CP sadece kaplamadaki delik ve çiziklere akım verir. Kaplamalı çelik çıplağa göre yaklaşık **bin kat daha az** akım ister.
+- Gemide bronz pervane çelikten soydur ve büyük bir katot gibi davranır, bu yüzden etrafına daha çok anot konur.
+- ⚠️ **Anotlar asla boyanmaz.** Boya anodu sudan ayırır, akım veremez.
+- Kapasite Faraday yasasından gelir. Anot kendi kendine de biraz çözündüğü için pratik değer daha düşüktür.
+
+## CP yolu 2: ICCP, Impressed Current (dış akımlı koruma) (s.44 sağ sütun 4–5, s.45 sol sütun 1–2)
+
+![ICCP düzeneği](../kaynaklar/iccp-duzenek.png)
+
+- **Rectifier (doğrultucu)** şebekenin AC'sini DC'ye çevirir. **Yapı eksi (−) kutba**, yavaş tükenen anotlar **artı (+) kutba** bağlanır.
+- Rectifier toprağın dışındadır. Ama devrenin tamamlanması için akım anottan boruya **toprağın içinden** geçer. Toprak elektrolit görevi görür.
+- Anotta metal değil **su ya da Cl⁻** yükseltgenir, bu yüzden anotlar çok yavaş aşınır.
+- Anotta gaz çıkar: tatlı su ve toprakta **O₂**, deniz suyunda **Cl₂**, kok dolguda **CO₂**. Her durumda anodun etrafı **asidikleşir**.
+- ⚠️ **Kutuplar ters bağlanırsa yapı anot olur ve hızla korozyona uğrar.**
+- ⚠️ Hasarlı kablo akımı yanlış yere gönderir ve **stray current** (kaçak akım, Week 10) yapar.
+- **Coke breeze (kok dolgu):** anotların etrafına doldurulur. Anot ile toprak arasındaki direnci düşürür. Reaksiyonun bir kısmı kokta olduğu için **anot ömrünü uzatır.**
+- **Shallow bed (sığ yatak)** yatay hendekte. **Deep bed (derin yatak)** onlarca metrelik kuyuda: **şehirlerde** (hendeğe yer yok) ve **üst toprağın kuru olduğu yerlerde** (kuru toprak akımı iletmez).
+- Kaplama yaşlandıkça delikler artar, **akım rectifier'dan artırılır**. Kurban anotta ise yeni anot eklemek gerekir.
+- 🔑 "Kurban anot akımı üretmek için kendini harcar. ICCP anodu akımı sadece geçirir, enerji şebekeden gelir."
+
+**ICCP anot malzemeleri (s.45):**
+
+| Grup | Örnek | Tüketim (kg/A·yıl) | Neden? |
+|---|---|---|---|
+| **Dissolving (çözünen)** | Hurda çelik | ~9 | Kendisi Fe → Fe²⁺ ile çözünür |
+| **Semi-inert (yarı inert)** | Yüksek Si'li dökme demir, Pb-Ag | 0.2 ve 0.025 | SiO₂ ya da PbO₂ filmi anodu korur |
+| **Inert** | Platinli titanyum, MMO | ~0.01 | Yüzeyinde sadece gaz çıkar |
+
+## Kurban anot mu, ICCP mi? (s.45)
+
+| | Kurban anot | ICCP |
+|---|---|---|
+| Güç kaynağı | Gerekmez | Rectifier ve şebeke |
+| Sürücü voltaj ve akım | Küçük, sabit | Büyük, ayarlanabilir |
+| Uygun yer | **Küçük yapı, iletken su** | **Büyük yapı, dirençli toprak, artan akım ihtiyacı** |
+| Başkalarına girişim | Çok düşük | Mümkün, kontrol gerekir |
+| Bakım | Tükenen anot değiştirilir | Rectifier ve kablolar kontrol edilir |
+
+## Kriterler ve ölçüm (s.45, sol sütun 3–5)
+
+- **Toprakta:** çelik **Cu/CuSO₄'e göre −0.85 V** ya da daha negatif okuyorsa korunuyordur.
+- **Deniz suyunda:** aynı koşul **Ag/AgCl'ye göre −0.80 V**. Koruma aynı, sayı farklı, çünkü referans elektrot farklı (1. vize, s.6: CSE +0.316 V, Ag/AgCl +0.197 V SHE).
+- ⚠️ **Çok negatif de iyi değil:** yaklaşık **−1.1 V'un altında** hidrojen çıkar.
+- **IR drop:** akım açıkken alınan okuma boruyu olduğundan iyi gösterir. **Akımın kesildiği anda** alınan okuma doğruyu söyler.
+- **Coupons (kuponlar):** borunun yanına gömülen küçük çıplak çelik parçalar. Kaplama hatasının yaşadığını taklit ederler. IR'siz potansiyel, akım ve kütle kaybı ölçülür.
+
+**Akım yoğunluğu ihtiyacı (s.45):**
+
+| Ortam | mA/m² |
+|---|---|
+| Kaplamalı çelik | 0.01–0.1 |
+| Betondaki çelik (zaten pasif) | 2–20 |
+| Topraktaki çıplak çelik | 10–30 |
+| Durgun deniz suyu | 50–100 |
+| Akıntılı deniz suyu (taze O₂) | 100–200 |
+
+## Aşırı koruma ve girişim (s.45, sağ sütun)
+
+- **Over-protection (aşırı koruma), −1.1 V'un altı:** su indirgenir, **H₂ ve OH⁻** oluşur.
+  - Kaplamanın altına girip onu kaldırır: **cathodic disbondment (katodik ayrılma)**.
+  - Yüksek dayanımlı çelikte **hydrogen embrittlement (hidrojen gevrekliği, HE)**.
+  - OH⁻ amfoter Al'u çözer.
+  - ⚠️ Aşırı korumada çelik anot **olmaz**, fazlasıyla katottur. Çeliğin anot olması kutupların ters bağlanmasıyla olur.
+- **Interference (girişim):** korunan A borusunun akımı yakındaki korumasız B borusuna girer. Akım **B'nin A'yı kestiği yerde B'den çıkıp toprağa döner, B tam orada korozyona uğrar** (akımın metalden çıktığı yer anottur, stray current).
+  - Çareler: iki boruyu kabloyla bağlamak (bond), B'yi kesişim yerinde kaplamak, anot yatağını uzaklaştırmak.
+  - ⚠️ Akımı artırmak çare **değildir**, B'ye kaçan akımı da artırır.
+
+## Uygulamalar (s.45)
+
+- **Evde:** şofbende Mg çubuk. Galvanizli çelikte çinko kaplamanın kendisi anottur. Tekne motorunda Zn anot.
+- **Tuzlu köprü tabliyesi:** yüzeye **titanyum ağ anotlar**, ICCP, 2–20 mA/m² yeterli. Beton kırılmadan kurtarılır.
+- **Liman örneği (ISO 13174):** rıhtım duvarında kurban anotlar.
+  - **Sadece sürekli su altında kalan kısmı korur.** Dalga ve gelgitle ıslanıp kuruyan üst kısım **boyayla** korunur, çünkü akım sadece suyun içinden geçebilir.
+  - **Bütün kazık levhalar birbirine kaynaklanır**, yoksa anodu olmayan kazık korunmaz (elektronların her kazığa ulaşması için metalik yol gerekir).
+  - Kurban anot seçilme sebeplerinden biri: rıhtıma yanaşan gemilere girişim yapmaz.
+
+## Anodic protection (anodik koruma) (s.46) ⚠️ Hocanın vurguladığı konu
+
+![Anodik koruma eğrisi](../kaynaklar/anodik-koruma-egri.png)
+
+- **Sadece pasifleşebilen metaller** için: karbon çeliği, paslanmaz çelik, titanyum. Pasif bölgesi olmayan bir metalde AP ile gidilecek bir yer yoktur.
+- **Bağlantı:** **tank potentiostat'ın artı (+) kutbuna**, tankın içine daldırılan katot eksi (−) kutba. Tank anot olur.
+- **Başlangıç (start-up):** **i_crit'in üstünde** büyük bir anodik akım verilip metal pasifleştirilir. Film oluşunca **potentiostat** potansiyeli pasif aralıkta tutar. Referans elektrotla sürekli ölçülür.
+- **Çalışma akımı çok küçüktür** (pasif akım). **Throwing power çok yüksektir**: akım tankın uzak köşelerine de ulaşır.
+- **Nerede?** **Güçlü asitler**, örneğin derişik sülfürik asit tankları. Zayıftan çok agresife kadar ortamlarda çalışır.
+- **Sınırlamalar:**
+  - Potansiyel çok düşerse metal **aktif** olur. Çok yükselirse **transpasif** bölgede film bozulur. İki durumda da hızlı korozyon başlar. Defter: "anodik korumada potansiyel fark önemli."
+  - ⚠️ **Elektrik kesilirse** potansiyel düşer, metal aktif olur ve hızla çözünür. Film kendi başına kalıcı değildir.
+  - ⚠️ **Klorürün yaptığı pitting'i durduramaz.** Cl⁻ filmi yer yer deler, AP o noktayı koruyamaz.
+- **Kimyasal yol:** alaşıma az miktarda **Pd ya da Pt** eklemek. Bu soy metaller üstünde katot reaksiyonu kolaylaşır, katodik akım i_crit'i aşar ve metal **kendiliğinden pasifleşir** (1. vize, s.26). Güç kaynağı gerekmez.
+
+## CP ve AP karşılaştırma tablosu (s.46)
+
+| | Cathodic protection | Anodic protection |
+|---|---|---|
+| Potansiyel | **Aşağı**, immunity | **Yukarı**, passivity |
+| Metaller | Bütün metaller | Sadece aktif-pasif metaller |
+| Ortam | Zayıf ile orta arası (toprak, deniz suyu) | Zayıftan çok agresife (güçlü asitler) |
+| Yapının rolü | **Katot** (− kutba) | **Anot** (+ kutba) |
+| Çalışma akımı | Genelde büyük | Çok küçük (pasif akım) |
+| Throwing power | Düşük ile orta arası | Çok yüksek |
+| Ekipman | Kurban anot ya da rectifier | Potentiostat, referans elektrot, katot |
+| Ana risk | Aşırı koruma: H₂, kaplamanın kalkması, HE | Kontrol kaybı: metal aktif olur |
+| Korozyon | **Pratikte durur** | **Devam eder, çok yavaş** |
+
+## Week 13 "hangisi doğru değildir?" kalıpları
+
+- CP'de yapı **anot olmaz**, katottur. AP'de ise yapı anottur.
+- Toprakta **Zn** ve denizde **Mg** tercih edilmez (Mg denizde çabuk tükenir, Zn toprakta yeterince itemez).
+- Kurban anotlar **boyanmaz**.
+- ICCP'de yapı **artı kutba bağlanmaz** (eksi kutba).
+- Aşırı korumanın sonucu çeliğin anot olması **değildir** (H₂, OH⁻, disbondment, HE).
+- Girişimin çaresi akımı artırmak **değildir**.
+- Liman duvarında splash bölgesi CP ile **korunmaz** (boya ile korunur).
+- AP elektrik kesilince **korumaya devam etmez**, Cl⁻ pitting'ini **durdurmaz**, korozyonu **tamamen durdurmaz**.
+- AP pasifleşmeyen metallere **uygulanmaz**.
