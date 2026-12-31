@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CS Lecture 9 Surface</title>
+<style>
+:root{
+  --ink:#1b2430; --muted:#5b6673; --line:#dfe5ea; --card:#ffffff; --soft:#f4f7f9;
+  --acc:#b3261e; --acc2:#7f1d1d; --accSoft:#fdecea; --warn:#b4471b; --warnSoft:#fdf1ea; --star:#b3261e;
+}
+@page{size:A4;margin:11mm 10mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Inter","Inter Display",system-ui,sans-serif;font-size:8.6pt;line-height:1.38;color:var(--ink);background:#fff}
+.hero{background:linear-gradient(120deg,var(--acc2),var(--acc));color:#fff;border-radius:9px;padding:11px 15px 10px;margin-bottom:9px}
+.hero .kick{font-size:7.2pt;letter-spacing:.14em;opacity:.85;text-transform:uppercase}
+.hero h1{font-family:"Inter Display","Inter",sans-serif;font-size:19pt;margin:2px 0 3px;font-weight:800}
+.hero .src{font-size:8pt;opacity:.92}
+.sec{display:flex;align-items:center;gap:7px;margin:11px 0 6px;border-bottom:1px solid var(--line);padding-bottom:3px;break-after:avoid}
+.sec .b{background:var(--acc);color:#fff;font-weight:800;font-size:8pt;width:17px;height:17px;border-radius:4px;display:flex;align-items:center;justify-content:center}
+.sec h2{font-family:"Inter Display","Inter",sans-serif;font-size:11.5pt;margin:0;color:var(--acc2)}
+.star{color:var(--star)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.span{grid-column:1/-1}
+.card{border:1px solid var(--line);border-radius:7px;padding:6px 8px 6px;background:var(--card);break-inside:avoid}
+.card.top{border-top:3px solid var(--acc)}
+.card h3{font-size:8.9pt;margin:0 0 4px;color:var(--acc);display:flex;align-items:baseline;gap:5px}
+.card h3 .ref{margin-left:auto;font-weight:500;color:var(--muted);font-size:7.2pt;white-space:nowrap}
+p{margin:2px 0}
+ul{margin:2px 0;padding-left:14px} li{margin:1px 0}
+table{width:100%;border-collapse:collapse;margin:3px 0}
+th{background:var(--accSoft);color:var(--acc2);text-align:left;font-weight:700;padding:2.5px 5px;font-size:8pt}
+td{padding:2.5px 5px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.kv td:first-child{width:23%;font-weight:700;color:var(--acc2);font-size:7.6pt;text-transform:uppercase;letter-spacing:.02em}
+.tree{font-family:"DejaVu Sans Mono",monospace;font-size:7.4pt;background:var(--soft);border-radius:5px;padding:5px 7px;white-space:pre;line-height:1.3;margin:3px 0}
+.f{font-family:"DejaVu Sans Mono",monospace;font-size:7.9pt;background:var(--soft);border-left:3px solid var(--acc);border-radius:3px;padding:4px 7px;margin:3px 0;white-space:pre-wrap}
+.tpl{font-family:"DejaVu Sans Mono",monospace;font-size:7.5pt;background:#fff;border:1px dashed #b9c6cf;border-radius:4px;padding:4px 7px;margin:3px 0;white-space:pre}
+.note{background:var(--warnSoft);border-left:3px solid var(--warn);border-radius:3px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.tip{background:var(--accSoft);border-radius:4px;padding:4px 7px;margin:4px 0;font-size:8pt}
+.trap{border:1px solid #f0c8b3;background:var(--warnSoft);border-radius:7px;padding:6px 9px;break-inside:avoid}
+.trap h3{color:var(--warn);margin:0 0 3px;font-size:9pt}
+.quiz ol{padding-left:17px;margin:2px 0} .quiz li{margin:2.5px 0}
+.ans td:first-child{width:18px;font-weight:800;color:var(--acc)}
+b{font-weight:700}
+.pb{break-before:page}
+.foot{margin-top:7px;text-align:center;color:var(--muted);font-size:7pt}
+sub,sup{font-size:.72em}
+</style>
+<style>body{font-size:7.3pt;line-height:1.25}.hero{padding:8px 13px 7px;margin-bottom:6px}.hero h1{font-size:16pt}.card{padding:5px 7px}.card h3{margin-bottom:2px}.cols{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;grid-auto-flow:column;gap:6px;align-items:stretch}.cols>.card{margin:0;break-inside:avoid}td{padding:1.5px 4px}.split{break-inside:auto!important}td.th{width:54px;padding:2px;text-align:center;vertical-align:middle}td.th img{max-width:52px;max-height:24px;display:block;margin:1px auto;border-radius:3px}.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:6px}.galt{grid-column:1/-1;font-weight:700;color:var(--acc);font-size:8pt;border-top:1px solid var(--line);padding-top:4px}.gal figure{margin:0;text-align:center;border:1px solid var(--line);border-radius:4px;padding:2px}.gal img{max-width:100%;height:46px;object-fit:contain;display:block;margin:0 auto}.gal figcaption{font-size:6.8pt;font-weight:700;color:var(--acc2)}</style></head><body><style>
+body{font-size:9.3pt;line-height:1.36}.card{padding:7px 9px}.kv td:first-child{font-size:8.4pt}th{font-size:9pt}.f{font-size:8.8pt}.tip,.note{font-size:9pt}
+.cols{grid-template-rows:auto auto!important}
+.page{break-after:page}.page:last-child{break-after:auto}
+.card h3{font-size:10.8pt}
+.tr{color:var(--muted);font-weight:500;font-size:7.4pt}
+.pic{display:flex;gap:5px;justify-content:center;align-items:center;margin:4px 0 2px}
+.pic img{max-height:130px;max-width:48%;object-fit:contain;border:1px solid var(--line);border-radius:4px;padding:2px;background:#fff}
+.pic.big img{max-height:150px;max-width:96%}
+.kw{color:var(--acc2);font-weight:700}
+.num{display:inline-block;background:var(--acc);color:#fff;border-radius:3px;font-weight:800;font-size:7pt;padding:0 4px;margin-right:3px}
+.ptitle{font-weight:800;color:var(--acc2);font-size:9pt;margin:8px 0 5px;border-bottom:1px solid var(--line);padding-bottom:2px}
+</style></head><body>
+<div class="hero"><div class="kick">MSE3271 Metrology and Calibration · Lecture 9 (PDF 9) · 46 slides</div>
+<h1>Surface Measurement — Clock Cards</h1>
+<div class="src">Macro/micro geometry · surface types · surface texture · P/R/W profiles · measurement methods · Ra, Rt · CMM · nanometric control</div></div>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+<div class="ptitle">Part 1 — Basics</div>
+<div class="cols">
+
+<div class="card top"><h3>1 · Macro &amp; Micro Geometry <span class="tr">(makro / mikro geometri)</span><span class="ref">slides 2–5</span></h3>
+<table class="kv">
+<tr><td>Macro geometry</td><td>Measurement and evaluation of the <b>total surface</b> of a component; the <b>integration of micro geometries</b>.</td></tr>
+<tr><td>Micro geometry</td><td>Measurement of a <b>1 mm²</b> area of the total surface with an accuracy of <b>10⁻⁶ m</b> (1 µm).</td></tr>
+</table>
+<p style="margin-top:5px"><b class="kw">Surface roughness</b> <span class="tr">(yüzey pürüzlülüğü)</span></p>
+<ul>
+<li>A measure of the <b>texture</b> of a surface.</li>
+<li>Quantified by the <b>vertical deviations</b> of a real surface from its <b>ideal form</b>.</li>
+<li><b>Large</b> deviations → <b>rough</b>; <b>small</b> deviations → <b>smooth</b>.</li>
+<li>Roughness = the <b>high frequency, short wavelength</b> component of a measured surface.</li>
+</ul>
+</div>
+
+<div class="card top"><h3>2 · Types of Surfaces — 5 types <span class="tr">(yüzey türleri)</span><span class="ref">slides 6–11</span></h3>
+<p class="tip">Order: <b>G A R M R</b> = Geometric, Actual, Reference, Measurable, Required</p>
+<table class="kv">
+<tr><td><span class="num">1</span>Geometric</td><td><b>Intended</b> surface contour defined in the <b>engineering drawing</b> with <b>nominal dimensions</b>; <b>geometrically perfect</b> (straight lines, ideal circles). Shows flatness, straightness, roundness. Defined by the <b>design department</b>.</td></tr>
+<tr><td><span class="num">2</span>Actual (real)</td><td>The surface resulting from the <b>manufacturing process</b>; carries the <b>lay of roughness</b> left by the <b>furrows of tools</b> (takım izleri).</td></tr>
+<tr><td><span class="num">3</span>Reference</td><td>Used to describe <b>roughness terminology</b>. <b>Same shape</b> as the geometric surface, but <b>different position</b>. Calculated by the <b>least square method</b>; analysed by taking <b>virtual sections</b>.</td></tr>
+<tr><td><span class="num">4</span>Measurable</td><td>The surface evaluated by <b>measurement techniques</b>; generally <b>same as the real surface</b>, but results <b>vary with the technique</b>.</td></tr>
+<tr><td><span class="num">5</span>Required</td><td>The <b>expected</b> surface limited by <b>symbols and signs</b> in the technical drawing.</td></tr>
+</table>
+</div>
+
+<div class="card top"><h3>3 · Surface Texture — 4 elements <span class="tr">(yüzey dokusu)</span><span class="ref">slides 12–14</span></h3>
+<p class="tip">Memory code: <b>R W L F</b> = Roughness, Waviness, Lay, Flaw</p>
+<table class="kv">
+<tr><td><span class="num">1</span>Roughness</td><td><b>Tiny irregularities</b> on surfaces, order of <b>microns (µm)</b>.</td></tr>
+<tr><td><span class="num">2</span>Waviness</td><td>More <b>regular</b> valleys and troughs, order of <b>millimeters (mm)</b>. Roughness is <b>superimposed</b> on waviness.</td></tr>
+<tr><td><span class="num">3</span>Lay</td><td>The <b>direction</b> of the predominant surface pattern.</td></tr>
+<tr><td><span class="num">4</span>Flaw</td><td>Any <b>recognizable defect</b> on a surface.</td></tr>
+</table>
+<p style="margin-top:4px"><b class="kw">Why control roughness? (2 reasons)</b></p>
+<ul>
+<li>To <b>reduce friction</b> and <b>control wear</b> → affect <b>service life</b> and <b>performance quality</b>.</li>
+<li>Fine resolution <b>cannot be detected on a rough surface</b>.</li>
+<li>The <b>designer</b> specifies the surface finish for functionality at <b>minimum cost</b>.</li>
+</ul>
+</div>
+
+<div class="card top"><h3>4 · Surface Texture Profiles — 3 types <span class="tr">(profiller)</span><span class="ref">slides 15–18</span></h3>
+<p class="tip">Standard: <b>EN ISO 4287</b> · λ = <b>cutoff wavelength</b> (filter limit)</p>
+<table class="kv">
+<tr><td><span class="num">P</span>Primary</td><td>From the <b>measured profile</b> with a <b>low-pass filter λs</b> → removes the <b>shortest</b> wavelengths (no relevance). <b>Basis</b> of primary parameters.</td></tr>
+<tr><td><span class="num">R</span>Roughness</td><td>From the <b>primary profile</b> with a <b>high-pass filter λc</b> → suppresses the <b>longer</b> wavelengths.</td></tr>
+<tr><td><span class="num">W</span>Waviness</td><td>From the <b>primary profile</b> with a <b>band-pass filter</b> → removes wavelengths <b>above λf</b> and <b>below λc</b> (long-wave <b>Gaussian</b> filter).</td></tr>
+</table>
+<div class="note"><b>Trap:</b> Roughness = short waves → <b>high-pass</b>. Waviness = middle waves → <b>band-pass</b>. Primary = <b>low-pass λs</b>. R and W both come <b>from P</b>.</div>
+</div>
+
+</div></div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+<div class="ptitle">Part 2 — Measurement Methods &amp; Instruments</div>
+<div class="cols">
+
+<div class="card top"><h3>5 · Roughness Measurement Types — 7 <span class="tr">(ölçüm yöntemleri)</span><span class="ref">slides 19–21</span></h3>
+<table class="kv">
+<tr><td>Methods</td><td><span class="num">1</span><b>Donut type</b> <span class="num">2</span><b>Light (optical) microscope</b> <span class="num">3</span><b>Electron microscope</b> <span class="num">4</span><b>AFM</b> <span class="num">5</span><b>Surface comparison</b> <span class="num">6</span><b>Electrical</b> <span class="num">7</span><b>Pneumatic</b></td></tr>
+</table>
+<p style="margin-top:4px"><b class="kw">Standard sample surfaces</b> <span class="tr">(standart numune yüzeyler)</span></p>
+<ul>
+<li>Part quality is controlled by <b>comparing</b> it to a <b>standard sample surface</b>.</li>
+<li>Widely used in <b>small shop-floor</b>.</li>
+<li>Samples are produced by companies and carry <b>Ra and Rt</b> values.</li>
+<li>Controlled by the <b>worker</b> (<b>eye control or hand</b>).</li>
+</ul>
+<div class="pic"><img src="cs-img/su-donut.jpg"><img src="cs-img/su-sample.jpg"></div>
+<p style="text-align:center;font-size:7pt;color:var(--muted)">Donut type (slide 20) · standard sample surfaces (slide 21)</p>
+</div>
+
+<div class="card top"><h3>6 · Light (Optical) Microscope <span class="tr">(ışık mikroskobu)</span><span class="ref">slides 22–23</span></h3>
+<p>Uses <b>visible light</b> and a <b>system of lenses</b> to magnify small samples: <b>5x, 10x, 20x, 50x, 100x</b>. Complex designs improve <b>resolution</b> and <b>contrast</b>.</p>
+<div style="display:flex;gap:6px;align-items:center">
+<table class="kv" style="flex:1">
+<tr><td>1</td><td><b>Eyepiece</b> (ocular lens)</td></tr>
+<tr><td>2</td><td><b>Objective turret</b> / revolver</td></tr>
+<tr><td>3</td><td><b>Objective lenses</b></td></tr>
+<tr><td>4 · 5</td><td>Focus knobs: <b>coarse</b> · <b>fine</b> adjustment</td></tr>
+<tr><td>6</td><td><b>Stage</b> (holds specimen)</td></tr>
+<tr><td>7</td><td><b>Light source</b> (light or mirror)</td></tr>
+<tr><td>8</td><td><b>Diaphragm and condenser</b></td></tr>
+<tr><td>9</td><td><b>Mechanical stage</b></td></tr>
+</table>
+<img src="cs-img/su-micro.jpg" style="max-height:200px;max-width:40%;border:1px solid var(--line);border-radius:4px">
+</div>
+</div>
+
+<div class="card top"><h3>7 · Interference Microscope <span class="tr">(girişim mikroskobu)</span><span class="ref">slides 24–26</span></h3>
+<ul>
+<li>Also: <b>quantitative interference microscopy</b>; uses <b>two separate light beams</b> with greater lateral separation than <b>phase contrast</b> or <b>DIC</b> (differential interference contrast).</li>
+<li>= <b>bright field</b> light microscope + <b>polarizer</b> (between light source and condenser) + <b>DIC beam-splitting prism</b> + <b>DIC beam-combining prism</b> + <b>analyzer</b>.</li>
+<li>Manipulating the <b>prism</b> changes beam separation → changes <b>contrast</b>.</li>
+<li>Beams through the <b>same material</b> → <b>no interference</b>; through <b>different material</b> (edges) → <b>alteration</b>.</li>
+</ul>
+<div class="pic big"><img src="cs-img/su-interf.jpg"></div>
+</div>
+
+<div class="card top"><h3>8 · Profilometer <span class="tr">(profilometre)</span><span class="ref">slides 27–31</span></h3>
+<p>Measures a surface’s <b>profile</b> to <b>quantify its roughness</b>.</p>
+<ul>
+<li>A <b>diamond stylus</b> moves <b>vertically in contact</b> with the sample, then <b>laterally</b> across it (specified distance and contact force).</li>
+<li>Stylus height → <b>analog signal</b> → <b>digital signal</b> → stored, analyzed, displayed.</li>
+</ul>
+<table>
+<tr><th>Property</th><th>Value</th></tr>
+<tr><td>Vertical feature height</td><td><b>10 nm – 1 mm</b></td></tr>
+<tr><td>Stylus radius</td><td><b>20 nm – 50 µm</b></td></tr>
+<tr><td>Tracking force</td><td><b>&lt; 1 – 50 mg</b></td></tr>
+<tr><td>Horizontal resolution</td><td><b>scan speed</b> + <b>sampling rate</b></td></tr>
+</table>
+<div class="pic"><img src="cs-img/su-profilo.jpg"><img src="cs-img/su-profilo2.jpg"></div>
+</div>
+
+</div></div>
+
+<!-- ============ PAGE 3 ============ -->
+<div class="page">
+<div class="ptitle">Part 3 — Parameters, CMM, Nanometric Control</div>
+<div class="cols">
+
+<div class="card top"><h3>9 · Roughness Parameters: Ra, Rt <span class="tr">(pürüzlülük parametreleri)</span><span class="ref">slides 32–34</span></h3>
+<p>Letter code: <b>P / R / W</b> = profile (primary, roughness, waviness) · <b>a</b> = average · <b>p</b> = peak · <b>v</b> = valley · <b>t</b> = total. Sets: <b>Pa, Ra, Wa · Pp, Rp, Wp · Pv, Rv, Wv · Pt, Rt, Wt</b>.</p>
+<table class="kv">
+<tr><td>Ra</td><td><b>Arithmetic mean deviation</b> of the profile from the <b>mean line</b>:</td></tr>
+</table>
+<div class="f">Pa, Ra, Wa = (1/l) ∫₀ˡ |Z(x)| dx      l = measurement length, Z(x) = height</div>
+<table class="kv">
+<tr><td>Rt</td><td><b>Total height</b>: highest peak + deepest valley:</td></tr>
+</table>
+<div class="f">Rt = Zv + Zp      Zp = max peak height, Zv = max valley depth</div>
+<div class="pic"><img src="cs-img/su-rough.jpg"><img src="cs-img/su-rt.jpg"></div>
+<p style="text-align:center;font-size:7pt;color:var(--muted)">Peak line · mean line · valley line · sampling length lr (slide 32) · Rt (slide 34)</p>
+</div>
+
+<div class="card top"><h3>10 · Coordinate Measuring Machine (CMM) <span class="tr">(koordinat ölçüm makinesi)</span><span class="ref">slides 35–37</span></h3>
+<ul>
+<li>A device for measuring the <b>physical geometrical characteristics</b> of an object.</li>
+<li>Takes readings in <b>six degrees of freedom</b> and displays them in <b>mathematical form</b>.</li>
+<li><b>Manually</b> controlled by an operator or <b>computer controlled</b>.</li>
+<li>Measurement by a <b>probe</b> attached to the <b>third moving axis</b>.</li>
+<li>Probes: <b>mechanical, optical, laser, white light</b>.</li>
+</ul>
+<p><b class="kw">Main parts (6):</b> mechanic section · moving parts · control unit · measurement system · detector system · computer</p>
+<div class="pic"><img src="cs-img/su-cmm.jpg"><img src="cs-img/su-cal.jpg"></div>
+</div>
+
+<div class="card top"><h3>11 · CMM: Environment &amp; Comparison <span class="tr">(ortam koşulları / karşılaştırma)</span><span class="ref">slides 38–41</span></h3>
+<ul>
+<li>Tolerances are valid at a <b>defined and constant temperature</b>.</li>
+<li>Some CMMs have <b>temperature variation compensation</b>, but the building should have <b>no heat source</b> and <b>no vibration</b>.</li>
+<li>Slide 38: <b>portable measurement arm</b> · slide 39: <b>calibration of CMM</b> (reference sphere) — images only.</li>
+</ul>
+<table>
+<tr><th>Conventional metrology</th><th>Coordinate metrology</th></tr>
+<tr><td>Replacing workpiece is <b>time consuming</b></td><td><b>No order</b> needed for workpiece placement</td></tr>
+<tr><td><b>Difficult adaptation</b> of equipment to different places</td><td><b>Easy adaptation</b> due to <b>software</b></td></tr>
+<tr><td>Comparison with <b>measurement blocks</b> / kinematic standards</td><td>Comparison with <b>mathematical &amp; numeric modeling</b></td></tr>
+<tr><td>Tolerances determined in <b>different machines</b></td><td><b>One set-up</b> for dimension, shape, position tolerances</td></tr>
+</table>
+</div>
+
+<div class="card top"><h3>12 · Nanometric Surface Control <span class="tr">(nanometrik yüzey kontrolü)</span><span class="ref">slides 42–46</span></h3>
+<ul>
+<li>Needed for <b>small parts</b>, e.g. <b>MEMS</b> (micro electro mechanical systems).</li>
+<li>Instruments: <b>electron microscope</b>, <b>AFM</b> (atomic force microscope), <b>STM</b> (scanning tunneling microscope).</li>
+<li>STM: <b>tunneling current</b> between the <b>tip</b> and the <b>sample</b>; tip moved by a <b>piezoelectric tube</b>.</li>
+<li>Slide 46: precision over years — normal, precision, ultra-precision machining. Caliper ~0.1 mm → dial gauge ~0.01 mm → optical / electronic comparator ~1 µm → laser ~0.1–0.01 µm → <b>SEM, STM, AFM ~1–0.3 nm</b>.</li>
+</ul>
+<div class="pic"><img src="cs-img/su-stm.jpg"><img src="cs-img/su-chart.jpg"></div>
+</div>
+
+</div></div>
+</body></html>
